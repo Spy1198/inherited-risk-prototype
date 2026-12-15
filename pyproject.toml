@@ -1,0 +1,16 @@
+[project]
+name = "inherited-risk-prototype"
+version = "0.1.0"
+description = "Join a Python project's dependency tree with OpenSSF Scorecard and OSV data"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]

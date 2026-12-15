@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/pypi/packages/pillow/versions/13.0.0:dependencies", "method": "GET", "status": 200, "body": {"nodes": [{"versionKey": {"system": "PYPI", "name": "pillow", "version": "13.0.0"}, "bundled": false, "relation": "SELF", "errors": []}], "edges": [], "error": ""}}

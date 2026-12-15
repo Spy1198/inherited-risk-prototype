@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/pypi/packages/lxml/versions/6.2.1:dependencies", "method": "GET", "status": 200, "body": {"nodes": [{"versionKey": {"system": "PYPI", "name": "lxml", "version": "6.2.1"}, "bundled": false, "relation": "SELF", "errors": []}], "edges": [], "error": ""}}

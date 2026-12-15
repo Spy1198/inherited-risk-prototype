@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fabstractumbra%2Faudioop", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/abstractumbra/audioop"}, "openIssuesCount": 0, "starsCount": 59, "forksCount": 6, "license": "non-standard", "description": "An LTS port of Python's `audioop` module.", "homepage": ""}}

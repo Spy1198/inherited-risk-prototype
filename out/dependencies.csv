@@ -1,0 +1,23 @@
+package,version,relation,depth,pulled_in_by,source_repo,repo_from,scorecard_score,scorecard_date,scorecard_source,low_checks,osv_ids,osv_count,depsdev_advisories,weak,gaps
+beautifulsoup4,4.15.0,direct,1,beautifulsoup4==4.15.0,,none,,,none,,,0,,unknown: no Scorecard,"no source repository in deps.dev metadata (links: https://www.crummy.com/software/BeautifulSoup/bs4/) | no GitHub repository, so no Scorecard"
+discord-py,2.7.1,direct,1,discord.py==2.7.1,github.com/Rapptz/discord.py,link,3.7,2026-11-30,scorecard-api,Branch-Protection;CII-Best-Practices;Fuzzing;Pinned-Dependencies;SAST;Security-Policy;Token-Permissions,,0,,yes: Scorecard < 5,
+lxml,6.2.1,direct,1,lxml==6.2.1,github.com/lxml/lxml,link,5.7,2026-11-23,scorecard-api,CII-Best-Practices;Code-Review;SAST;Signed-Releases;Token-Permissions,,0,,no,
+openpyxl,3.1.5,direct,1,openpyxl==3.1.5,,none,,,none,,,0,,unknown: no Scorecard,"no source repository in deps.dev metadata (links: https://openpyxl.readthedocs.io/en/stable/) | no GitHub repository, so no Scorecard"
+pillow,13.0.0,direct,1,pillow==13.0.0,github.com/python-pillow/Pillow,link,6.9,2026-11-30,scorecard-api,Branch-Protection;Pinned-Dependencies;SAST;Signed-Releases,,0,,no,
+requests,2.34.2,direct,1,requests==2.34.2,github.com/psf/requests,link,7.7,2026-11-30,scorecard-api,CII-Best-Practices;Maintained;Signed-Releases,,0,,no,
+aiohttp,3.14.5,transitive,2,discord.py==2.7.1,github.com/aio-libs/aiohttp,link,6.7,2026-11-30,scorecard-api,Branch-Protection;CII-Best-Practices;Code-Review;Pinned-Dependencies;Token-Permissions,,0,,no,
+audioop-lts,0.2.2,transitive,2,discord.py==2.7.1,github.com/AbstractUmbra/audioop,link,,,none,,,0,,unknown: no Scorecard,Scorecard API: HTTP 404 for github.com/AbstractUmbra/audioop | Scorecard API: HTTP 404 for github.com/abstractumbra/audioop | no Scorecard result in deps.dev either
+certifi,2026.11.20,transitive,2,requests==2.34.2,github.com/certifi/python-certifi,link,6.3,2026-08-24,deps.dev,Branch-Protection;CII-Best-Practices;Code-Review;Fuzzing;SAST,,0,,no,Scorecard API: HTTP 404 for github.com/certifi/python-certifi
+charset-normalizer,3.5.3,transitive,2,requests==2.34.2,github.com/jawah/charset_normalizer,link,9,2026-12-15T07:29:57Z,scorecard-api,Code-Review,,0,,no,
+et-xmlfile,2.0.0,transitive,2,openpyxl==3.1.5,,none,,,none,,,0,,unknown: no Scorecard,"no source repository in deps.dev metadata (links: https://openpyxl.pages.heptapod.net/et_xmlfile/) | no GitHub repository, so no Scorecard"
+idna,3.22.0,transitive,2,discord.py==2.7.1;requests==2.34.2,github.com/kjd/idna,link,8.7,2026-12-10T23:10:57Z,scorecard-api,CII-Best-Practices;Code-Review,,0,,no,
+soupsieve,4.1.5,transitive,2,beautifulsoup4==4.15.0,github.com/facelessuser/soupsieve,link,6.4,2026-12-14,scorecard-api,Branch-Protection;CII-Best-Practices;Pinned-Dependencies;SAST;Token-Permissions,,0,,no,
+typing-extensions,4.16.0,transitive,2,beautifulsoup4==4.15.0,github.com/python/typing_extensions,link,8.7,2026-11-23,scorecard-api,CII-Best-Practices;SAST,,0,,no,
+urllib3,2.8.0,transitive,2,requests==2.34.2,github.com/urllib3/urllib3,link,8.6,2026-12-15T06:54:42Z,scorecard-api,Signed-Releases,,0,,no,
+aiohappyeyeballs,2.7.1,transitive,3,discord.py==2.7.1,github.com/aio-libs/aiohappyeyeballs,link,,,none,,,0,,unknown: no Scorecard,Scorecard API: HTTP 404 for github.com/aio-libs/aiohappyeyeballs | no Scorecard result in deps.dev either
+aiosignal,1.4.0,transitive,3,discord.py==2.7.1,github.com/aio-libs/aiosignal,link,6.4,2026-11-30,scorecard-api,Branch-Protection;CII-Best-Practices;Fuzzing;Pinned-Dependencies;Signed-Releases;Token-Permissions,,0,,no,
+attrs,26.1.0,transitive,3,discord.py==2.7.1,github.com/python-attrs/attrs,link,8.4,2026-11-23,scorecard-api,Code-Review;Pinned-Dependencies,,0,,no,
+frozenlist,1.8.0,transitive,3,discord.py==2.7.1,github.com/aio-libs/frozenlist,link,6.7,2026-11-30,scorecard-api,Branch-Protection;CII-Best-Practices;Fuzzing;Pinned-Dependencies;Token-Permissions,,0,,no,
+multidict,7.2.1,transitive,3,discord.py==2.7.1,github.com/aio-libs/multidict,link,6.6,2026-11-30,scorecard-api,Branch-Protection;CII-Best-Practices;Code-Review;Pinned-Dependencies;Token-Permissions,,0,,no,
+propcache,0.5.4,transitive,3,discord.py==2.7.1,github.com/aio-libs/propcache,link,,,none,,,0,,unknown: no Scorecard,Scorecard API: HTTP 404 for github.com/aio-libs/propcache | no Scorecard result in deps.dev either
+yarl,1.25.1,transitive,3,discord.py==2.7.1,github.com/aio-libs/yarl,link,6.8,2026-11-30,scorecard-api,Branch-Protection;CII-Best-Practices;Pinned-Dependencies;Token-Permissions,,0,,no,

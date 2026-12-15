@@ -1,0 +1,25 @@
+{
+  "roots": [
+    "discord.py[speed]==2.7.1 (requirements-bot.txt)",
+    "requests==unpinned (README.md)",
+    "beautifulsoup4==unpinned (README.md)",
+    "lxml==unpinned (README.md)",
+    "openpyxl==unpinned (README.md)",
+    "pillow==unpinned (imported-not-declared)"
+  ],
+  "packages": 22,
+  "weak_threshold": 5.0,
+  "with_scorecard": 16,
+  "with_osv_vulns": 0,
+  "weak": 1,
+  "unknown": 6,
+  "run_gaps": [
+    "discord.py[speed]: deps.dev resolves without extras, so packages only the 'speed' extra pulls in are missing",
+    "requests: unpinned in README.md; used deps.dev default version 2.34.2",
+    "beautifulsoup4: unpinned in README.md; used deps.dev default version 4.15.0",
+    "lxml: unpinned in README.md; used deps.dev default version 6.2.1",
+    "openpyxl: unpinned in README.md; used deps.dev default version 3.1.5",
+    "pillow: unpinned in imported-not-declared; used deps.dev default version 13.0.0"
+  ],
+  "live_requests": 0
+}
