@@ -34,12 +34,17 @@ class FakeClient:
 
 
 def test_parse_requirements_keeps_pins_and_extras_and_skips_options():
-    text = "# comment\ndiscord.py[speed]==2.7.1\n-r other.txt\nrequests\n\nlxml>=5 ; python_version>'3'\n"
+    text = (
+        "# comment\ndiscord.py[speed]==2.7.1\n-r other.txt\nrequests\n\nlxml>=5 ; python_version>'3'\n"
+        "attrs===26.1.0\nidna==3.*\n"
+    )
     roots = pipeline.parse_requirements(text, "req.txt")
     assert [(r.name, r.version, r.extras) for r in roots] == [
         ("discord.py", "2.7.1", "speed"),
         ("requests", None, ""),
         ("lxml", None, ""),  # a range is not a pin
+        ("attrs", "26.1.0", ""),  # === is an exact pin
+        ("idna", None, ""),  # a wildcard is a range
     ]
 
 
@@ -84,9 +89,22 @@ def test_source_repo_link_keeps_case_and_beats_related_project():
 
 
 def test_missing_scorecard_is_unknown_not_safe():
-    row = pipeline.Row("p", "1", sc=sources.Scorecard(None, None, "none", [], []))
+    row = pipeline.Row("p", "1", sc=sources.Scorecard(None, None, "none", [], []), osv_checked=True)
     assert pipeline.is_weak(row, 5.0) == "unknown: no Scorecard"
     row.osv_ids = ["PYSEC-1"]
+    assert pipeline.is_weak(row, 5.0) == "yes: known vulnerability"
+
+
+def test_missing_osv_answer_is_unknown_not_safe():
+    row = pipeline.Row("p", "1", sc=sources.Scorecard(9.0, "2026-12-01", "scorecard-api", [], []))
+    assert pipeline.is_weak(row, 5.0) == "unknown: no OSV answer"
+    row.osv_checked = True
+    assert pipeline.is_weak(row, 5.0) == "no"
+
+
+def test_depsdev_advisory_counts_as_known_vulnerability():
+    row = pipeline.Row("p", "1", sc=sources.Scorecard(9.0, None, "scorecard-api", [], []), osv_checked=True)
+    row.advisories = ["GHSA-x"]
     assert pipeline.is_weak(row, 5.0) == "yes: known vulnerability"
 
 

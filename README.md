@@ -26,7 +26,7 @@ python -m inherited_risk.pipeline \
     --unpinned lxml@README.md --unpinned openpyxl@README.md \
     --unpinned pillow@imported-not-declared \
     --out out --cache cache
-python -m pytest -q tests        # 11 offline tests
+python -m pytest -q tests        # 13 offline tests
 ```
 
 - One request at a time, 1 s apart, with a User-Agent that says what it is.
@@ -42,11 +42,13 @@ line; and `pillow`, which the code imports (`sheet_render.py`) but nothing decla
 **22 packages**: 6 direct, 16 transitive, up to depth 3.
 Full table: `out/dependencies.csv`; gaps: `out/summary.json`.
 
-**Scouter scored 6.3 in my own Scorecard run. Its Discord library, discord.py,
-scores 3.7** (Scorecard API, scan of 30 Nov 2026), with 7 checks at 0–3:
+**Scouter scored 6.3 on Scorecard; its Discord library, discord.py, scores
+3.7** (Scorecard API, scan of 30 Nov 2026), with 7 checks at 0–3:
 Branch-Protection, CII-Best-Practices, Fuzzing, Pinned-Dependencies, SAST,
-Security-Policy and Token-Permissions. So, yes:
-on this one project the answer to the BEAR question is yes, by Scorecard score.
+Security-Policy and Token-Permissions. (Scouter's 6.3 is from my own earlier
+run; it isn't in the public Scorecard API and this pipeline didn't fetch it.)
+So on this one project the answer to the BEAR question is yes, by Scorecard
+score.
 
 | Weak if Scorecard below | Packages | Which |
 |---|---|---|
@@ -73,7 +75,7 @@ This is the mentorship's "Thresholds" question, live.
 ## Data gaps (all kept in the output, none hidden)
 
 - **6 of 22 packages (27%) have no Scorecard result**, and the pipeline marks
-  them `unknown`, never safe:
+  them `unknown`, never safe (a package with no OSV answer is `unknown` too):
   - beautifulsoup4, openpyxl, et-xmlfile: deps.dev records no source repository,
     only a homepage (crummy.com, readthedocs.io, heptapod.net), so there is no
     GitHub repo for Scorecard to look up;
@@ -91,7 +93,11 @@ This is the mentorship's "Thresholds" question, live.
   extra, so its packages are missing, and it ignores environment markers:
   `audioop-lts` is only needed on Python ≥ 3.13 but appears anyway.
 - **Unpinned versions** are assumed to be deps.dev's default (latest) version,
-  and each one is listed in `run_gaps`.
+  and each one is listed in `run_gaps`. A range (`>=5`, `==1.*`) is treated the
+  same way, so the version used may not even satisfy it.
+- **Names.** The pipeline sends PEP 503 names (`discord-py`). OSV accepts them:
+  `Flask-Cors`, `flask-cors` and `flask_cors` 3.0.8 each return the same 12
+  advisories.
 - **Scouter itself is not in the public Scorecard API** (404). Its 6.3 is from my
   own run, not something this pipeline fetched.
 

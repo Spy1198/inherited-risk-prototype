@@ -14,7 +14,7 @@ from pathlib import Path
 from . import sources
 from .http import Client
 
-REQ_LINE = re.compile(r"^\s*([A-Za-z0-9][A-Za-z0-9._-]*)(\[[^\]]*\])?\s*(?:==\s*([^\s;#]+))?")
+REQ_LINE = re.compile(r"^\s*([A-Za-z0-9][A-Za-z0-9._-]*)(\[[^\]]*\])?\s*(?:===?\s*([^\s;#,]+))?")
 
 COLUMNS = [
     "package", "version", "relation", "depth", "pulled_in_by",
@@ -45,7 +45,10 @@ def parse_requirements(text: str, declared_in: str) -> list[Root]:
             continue
         m = REQ_LINE.match(line)
         if m:
-            roots.append(Root(m.group(1), m.group(3), (m.group(2) or "").strip("[]"), declared_in))
+            version = m.group(3)
+            if version and "*" in version:  # ==1.* is a range, not a pin
+                version = None
+            roots.append(Root(m.group(1), version, (m.group(2) or "").strip("[]"), declared_in))
     return roots
 
 
@@ -60,6 +63,7 @@ class Row:
     repo_from: str = "none"
     sc: sources.Scorecard | None = None
     osv_ids: list[str] = field(default_factory=list)
+    osv_checked: bool = False
     advisories: list[str] = field(default_factory=list)
     gaps: list[str] = field(default_factory=list)
     weak: str = ""
@@ -126,6 +130,7 @@ def collect(client: Client, roots: list[Root], weak_below: float = 5.0) -> tuple
     for key, row in rows.items():
         if key in osv:
             row.osv_ids = osv[key]
+            row.osv_checked = True
         else:
             row.gaps.append("no OSV answer")
 
@@ -136,16 +141,21 @@ def collect(client: Client, roots: list[Root], weak_below: float = 5.0) -> tuple
 
 
 def is_weak(row: Row, weak_below: float) -> str:
-    """'yes', 'no' or 'unknown'. Unknown is never counted as safe."""
+    """'yes', 'no' or 'unknown'. Missing data is never counted as safe."""
     reasons = []
-    if row.osv_ids:
+    if row.osv_ids or row.advisories:
         reasons.append("known vulnerability")
     if row.sc and row.sc.score is not None and row.sc.score < weak_below:
         reasons.append(f"Scorecard < {weak_below:g}")
     if reasons:
         return "yes: " + ", ".join(reasons)
+    missing = []
     if row.sc is None or row.sc.score is None:
-        return "unknown: no Scorecard"
+        missing.append("no Scorecard")
+    if not row.osv_checked:
+        missing.append("no OSV answer")
+    if missing:
+        return "unknown: " + ", ".join(missing)
     return "no"
 
 
