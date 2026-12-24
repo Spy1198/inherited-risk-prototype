@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fpycalendar%2Ficalendar", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/pycalendar/icalendar"}, "openIssuesCount": 285, "starsCount": 1199, "forksCount": 564, "license": "non-standard", "description": "icalendar parser library for Python", "homepage": "https://icalendar.readthedocs.io/en/stable/"}}

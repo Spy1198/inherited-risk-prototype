@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fbetter-auth%2Fbetter-auth", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/better-auth/better-auth"}, "openIssuesCount": 1051, "starsCount": 31140, "forksCount": 3203, "license": "MIT", "description": "The most comprehensive authentication framework", "homepage": "https://better-auth.com"}}

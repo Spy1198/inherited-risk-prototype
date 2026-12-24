@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fmistralai%2Fclient-python", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/mistralai/client-python"}, "openIssuesCount": 7, "starsCount": 785, "forksCount": 211, "license": "Apache-2.0", "description": "Python client library for Mistral AI platform", "homepage": ""}}

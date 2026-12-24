@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fanthropics%2Fanthropic-sdk-python", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/anthropics/anthropic-sdk-python"}, "openIssuesCount": 288, "starsCount": 4205, "forksCount": 976, "license": "Apache-2.0", "description": "", "homepage": ""}}

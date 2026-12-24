@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fbrowserify%2Fpbkdf2", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/browserify/pbkdf2"}, "openIssuesCount": 3, "starsCount": 203, "forksCount": 62, "license": "MIT", "description": "PBKDF2 with any supported hashing algorithm in Node", "homepage": ""}}

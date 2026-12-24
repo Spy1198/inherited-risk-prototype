@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fgooglechromelabs%2Fintersection-observer", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/googlechromelabs/intersection-observer"}, "openIssuesCount": 0, "starsCount": 81, "forksCount": 14, "license": "", "description": "A polyfill for IntersectionObserver", "homepage": ""}}

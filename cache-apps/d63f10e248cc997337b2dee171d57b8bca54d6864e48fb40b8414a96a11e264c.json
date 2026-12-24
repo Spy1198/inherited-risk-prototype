@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Flouislam%2Fuptime-kuma", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/louislam/uptime-kuma"}, "openIssuesCount": 888, "starsCount": 95466, "forksCount": 8941, "license": "MIT", "description": "A fancy self-hosted monitoring tool", "homepage": "https://uptime.kuma.pet"}}

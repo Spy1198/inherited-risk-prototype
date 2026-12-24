@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fsamchungy%2Fzod-openapi", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/samchungy/zod-openapi"}, "openIssuesCount": 13, "starsCount": 658, "forksCount": 37, "license": "MIT", "description": "Use Zod Schemas to create OpenAPI v3.x documentation", "homepage": ""}}

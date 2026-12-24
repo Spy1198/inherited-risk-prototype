@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 534" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#191919" role="img" aria-label="Scorecard score of each app next to the median score of its direct dependencies">
+<rect width="860" height="534" fill="#ffffff"/>
+<text x="16" y="26" font-size="17" font-weight="bold">Most apps score higher than their typical dependency</text>
+<text x="16" y="47" fill="#666666">OpenSSF Scorecard score out of 10, on the same 14 checks</text>
+<circle cx="480" cy="42" r="5.5" fill="#257de0"/><text x="491" y="47">the app itself</text>
+<circle cx="596" cy="42" r="5.5" fill="#f47230"/><text x="607" y="47">its median direct dependency</text>
+<text x="150" y="80" font-weight="bold">Python</text>
+<line x1="150.0" y1="90" x2="150.0" y2="488" stroke="#e4e4e4"/>
+<text x="150.0" y="506" text-anchor="middle" fill="#666666">3</text>
+<line x1="191.7" y1="90" x2="191.7" y2="488" stroke="#e4e4e4"/>
+<text x="191.7" y="506" text-anchor="middle" fill="#666666">4</text>
+<line x1="233.3" y1="90" x2="233.3" y2="488" stroke="#e4e4e4"/>
+<text x="233.3" y="506" text-anchor="middle" fill="#666666">5</text>
+<line x1="275.0" y1="90" x2="275.0" y2="488" stroke="#e4e4e4"/>
+<text x="275.0" y="506" text-anchor="middle" fill="#666666">6</text>
+<line x1="316.7" y1="90" x2="316.7" y2="488" stroke="#e4e4e4"/>
+<text x="316.7" y="506" text-anchor="middle" fill="#666666">7</text>
+<line x1="358.3" y1="90" x2="358.3" y2="488" stroke="#e4e4e4"/>
+<text x="358.3" y="506" text-anchor="middle" fill="#666666">8</text>
+<line x1="400.0" y1="90" x2="400.0" y2="488" stroke="#e4e4e4"/>
+<text x="400.0" y="506" text-anchor="middle" fill="#666666">9</text>
+<text x="138" y="108" text-anchor="end">saleor</text>
+<line x1="366.7" y1="104" x2="293.8" y2="104" stroke="#b8b8b8" stroke-width="2"/>
+<circle cx="293.8" cy="104" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="366.7" cy="104" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="138" y="134" text-anchor="end">mealie</text>
+<line x1="345.8" y1="130" x2="262.5" y2="130" stroke="#b8b8b8" stroke-width="2"/>
+<circle cx="262.5" cy="130" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="345.8" cy="130" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="138" y="160" text-anchor="end">romm</text>
+<line x1="345.8" y1="156" x2="283.3" y2="156" stroke="#b8b8b8" stroke-width="2"/>
+<circle cx="283.3" cy="156" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="345.8" cy="156" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="138" y="186" text-anchor="end">open-webui</text>
+<line x1="295.8" y1="182" x2="266.7" y2="182" stroke="#b8b8b8" stroke-width="2"/>
+<circle cx="266.7" cy="182" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="295.8" cy="182" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="138" y="212" text-anchor="end">paperless-ngx</text>
+<line x1="291.7" y1="208" x2="256.2" y2="208" stroke="#b8b8b8" stroke-width="2"/>
+<circle cx="256.2" cy="208" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="291.7" cy="208" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="138" y="238" text-anchor="end">beets</text>
+<line x1="279.2" y1="234" x2="291.7" y2="234" stroke="#b8b8b8" stroke-width="2"/>
+<circle cx="291.7" cy="234" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="279.2" cy="234" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="138" y="264" text-anchor="end">mitmproxy</text>
+<line x1="270.8" y1="260" x2="272.9" y2="260" stroke="#b8b8b8" stroke-width="2"/>
+<circle cx="272.9" cy="260" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="270.8" cy="260" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="138" y="290" text-anchor="end">redash</text>
+<line x1="262.5" y1="286" x2="241.7" y2="286" stroke="#b8b8b8" stroke-width="2"/>
+<circle cx="241.7" cy="286" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="262.5" cy="286" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="138" y="316" text-anchor="end">ArchiveBox</text>
+<line x1="254.2" y1="312" x2="235.4" y2="312" stroke="#b8b8b8" stroke-width="2"/>
+<circle cx="235.4" cy="312" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="254.2" cy="312" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="138" y="342" text-anchor="end">wger</text>
+<line x1="245.8" y1="338" x2="225.0" y2="338" stroke="#b8b8b8" stroke-width="2"/>
+<circle cx="225.0" cy="338" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="245.8" cy="338" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="138" y="368" text-anchor="end">posting</text>
+<line x1="220.8" y1="364" x2="270.8" y2="364" stroke="#b8b8b8" stroke-width="2"/>
+<circle cx="270.8" cy="364" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="220.8" cy="364" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="138" y="394" text-anchor="end">linkding</text>
+<line x1="216.7" y1="390" x2="214.6" y2="390" stroke="#b8b8b8" stroke-width="2"/>
+<circle cx="214.6" cy="390" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="216.7" cy="390" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="138" y="420" text-anchor="end">pretalx</text>
+<line x1="208.3" y1="416" x2="220.8" y2="416" stroke="#b8b8b8" stroke-width="2"/>
+<circle cx="220.8" cy="416" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="208.3" cy="416" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="138" y="446" text-anchor="end">harlequin</text>
+<line x1="183.3" y1="442" x2="241.7" y2="442" stroke="#b8b8b8" stroke-width="2"/>
+<circle cx="241.7" cy="442" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="183.3" cy="442" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="138" y="472" text-anchor="end">posthog</text>
+<line x1="179.2" y1="468" x2="266.7" y2="468" stroke="#b8b8b8" stroke-width="2"/>
+<circle cx="266.7" cy="468" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="179.2" cy="468" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="580" y="80" font-weight="bold">npm</text>
+<line x1="580.0" y1="90" x2="580.0" y2="488" stroke="#e4e4e4"/>
+<text x="580.0" y="506" text-anchor="middle" fill="#666666">3</text>
+<line x1="621.7" y1="90" x2="621.7" y2="488" stroke="#e4e4e4"/>
+<text x="621.7" y="506" text-anchor="middle" fill="#666666">4</text>
+<line x1="663.3" y1="90" x2="663.3" y2="488" stroke="#e4e4e4"/>
+<text x="663.3" y="506" text-anchor="middle" fill="#666666">5</text>
+<line x1="705.0" y1="90" x2="705.0" y2="488" stroke="#e4e4e4"/>
+<text x="705.0" y="506" text-anchor="middle" fill="#666666">6</text>
+<line x1="746.7" y1="90" x2="746.7" y2="488" stroke="#e4e4e4"/>
+<text x="746.7" y="506" text-anchor="middle" fill="#666666">7</text>
+<line x1="788.3" y1="90" x2="788.3" y2="488" stroke="#e4e4e4"/>
+<text x="788.3" y="506" text-anchor="middle" fill="#666666">8</text>
+<line x1="830.0" y1="90" x2="830.0" y2="488" stroke="#e4e4e4"/>
+<text x="830.0" y="506" text-anchor="middle" fill="#666666">9</text>
+<text x="568" y="108" text-anchor="end">homebridge</text>
+<line x1="742.5" y1="104" x2="675.8" y2="104" stroke="#b8b8b8" stroke-width="2"/>
+<circle cx="675.8" cy="104" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="742.5" cy="104" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="568" y="134" text-anchor="end">nextcloud</text>
+<line x1="738.3" y1="130" x2="650.8" y2="130" stroke="#b8b8b8" stroke-width="2"/>
+<circle cx="650.8" cy="130" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="738.3" cy="130" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="568" y="160" text-anchor="end">jellyfin-web</text>
+<line x1="721.7" y1="156" x2="613.3" y2="156" stroke="#b8b8b8" stroke-width="2"/>
+<circle cx="613.3" cy="156" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="721.7" cy="156" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="568" y="186" text-anchor="end">MagicMirror</text>
+<line x1="721.7" y1="182" x2="688.3" y2="182" stroke="#b8b8b8" stroke-width="2"/>
+<circle cx="688.3" cy="182" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="721.7" cy="182" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="568" y="212" text-anchor="end">uptime-kuma</text>
+<line x1="705.0" y1="208" x2="671.7" y2="208" stroke="#b8b8b8" stroke-width="2"/>
+<circle cx="671.7" cy="208" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="705.0" cy="208" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="568" y="238" text-anchor="end">node-red</text>
+<line x1="696.7" y1="234" x2="655.0" y2="234" stroke="#b8b8b8" stroke-width="2"/>
+<circle cx="655.0" cy="234" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="696.7" cy="234" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="568" y="264" text-anchor="end">SillyTavern</text>
+<line x1="692.5" y1="260" x2="650.8" y2="260" stroke="#b8b8b8" stroke-width="2"/>
+<circle cx="650.8" cy="260" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="692.5" cy="260" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="568" y="290" text-anchor="end">habitica</text>
+<line x1="680.0" y1="286" x2="642.5" y2="286" stroke="#b8b8b8" stroke-width="2"/>
+<circle cx="642.5" cy="286" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="680.0" cy="286" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="568" y="316" text-anchor="end">audiobookshelf</text>
+<line x1="675.8" y1="312" x2="688.3" y2="312" stroke="#b8b8b8" stroke-width="2"/>
+<circle cx="688.3" cy="312" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="675.8" cy="312" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="568" y="342" text-anchor="end">drawio-desktop</text>
+<line x1="650.8" y1="338" x2="617.5" y2="338" stroke="#b8b8b8" stroke-width="2"/>
+<circle cx="617.5" cy="338" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="650.8" cy="338" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="568" y="368" text-anchor="end">wekan</text>
+<line x1="646.7" y1="364" x2="663.3" y2="364" stroke="#b8b8b8" stroke-width="2"/>
+<circle cx="663.3" cy="364" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="646.7" cy="364" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="568" y="394" text-anchor="end">webtorrent-desktop</text>
+<line x1="638.3" y1="390" x2="588.3" y2="390" stroke="#b8b8b8" stroke-width="2"/>
+<circle cx="588.3" cy="390" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="638.3" cy="390" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="568" y="420" text-anchor="end">easyappointments</text>
+<line x1="634.2" y1="416" x2="613.3" y2="416" stroke="#b8b8b8" stroke-width="2"/>
+<circle cx="613.3" cy="416" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="634.2" cy="416" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="568" y="446" text-anchor="end">dockge</text>
+<line x1="617.5" y1="442" x2="642.5" y2="442" stroke="#b8b8b8" stroke-width="2"/>
+<circle cx="642.5" cy="442" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="617.5" cy="442" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="568" y="472" text-anchor="end">kutt</text>
+<line x1="613.3" y1="468" x2="692.5" y2="468" stroke="#b8b8b8" stroke-width="2"/>
+<circle cx="692.5" cy="468" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="613.3" cy="468" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+</svg>

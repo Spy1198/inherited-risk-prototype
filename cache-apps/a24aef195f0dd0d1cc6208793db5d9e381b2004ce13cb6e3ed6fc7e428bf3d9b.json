@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fzaczero%2Fpkgs", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/zaczero/pkgs"}, "openIssuesCount": 0, "starsCount": 3, "forksCount": 2, "license": "", "description": "All my packages, one repo", "homepage": ""}}

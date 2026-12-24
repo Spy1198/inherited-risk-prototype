@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Flukerenton%2Ffree-email-domain-list", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/lukerenton/free-email-domain-list"}, "openIssuesCount": 0, "starsCount": 8, "forksCount": 0, "license": "MIT", "description": "List of free email domains", "homepage": ""}}

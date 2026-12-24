@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fsaleor%2Fsaleor", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/saleor/saleor"}, "openIssuesCount": 351, "starsCount": 23662, "forksCount": 6250, "license": "BSD-3-Clause", "description": "Saleor Core: the high performance, composable, headless commerce API.", "homepage": "https://saleor.io"}}

@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fborisbabic%2Fbrowser_cookie3", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/borisbabic/browser_cookie3"}, "openIssuesCount": 48, "starsCount": 1088, "forksCount": 170, "license": "LGPL-3.0", "description": "This is a fork of browser_cookie", "homepage": ""}}

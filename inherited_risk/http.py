@@ -37,6 +37,7 @@ class Client:
         self.offline = offline
         self._last = 0.0
         self.live_requests = 0
+        self.failures = 0  # live answers that were not final, so a rerun will retry them
 
     def _key(self, method: str, url: str, payload: object | None) -> Path:
         raw = json.dumps([method, url, payload], sort_keys=True).encode()
@@ -80,5 +81,10 @@ class Client:
         except json.JSONDecodeError:
             body = None
         if status in CACHEABLE:
-            path.write_text(json.dumps({"url": url, "method": method, "status": status, "body": body}))
+            # Write then rename, so an interrupted run never leaves half a cache file.
+            tmp = path.with_suffix(".tmp")
+            tmp.write_text(json.dumps({"url": url, "method": method, "status": status, "body": body}))
+            tmp.replace(path)
+        else:
+            self.failures += 1
         return Response(status, body)

@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fstumpylog%2Ftika-client", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/stumpylog/tika-client"}, "openIssuesCount": 0, "starsCount": 24, "forksCount": 5, "license": "non-standard", "description": "A modern Python REST client for Apache Tika server", "homepage": ""}}

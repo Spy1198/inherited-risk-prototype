@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fwiselibs%2Fbetter-sqlite3", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/wiselibs/better-sqlite3"}, "openIssuesCount": 81, "starsCount": 7575, "forksCount": 496, "license": "MIT", "description": "The fastest and simplest library for SQLite3 in Node.js.", "homepage": ""}}

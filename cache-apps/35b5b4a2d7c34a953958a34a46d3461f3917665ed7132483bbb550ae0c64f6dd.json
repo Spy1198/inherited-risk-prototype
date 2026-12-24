@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fun33k%2Fpython-ipware", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/un33k/python-ipware"}, "openIssuesCount": 0, "starsCount": 43, "forksCount": 4, "license": "MIT", "description": "Returns the best matched IP address from a given HTTP(s) header in Python", "homepage": ""}}

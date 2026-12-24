@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fjellyfin%2Fjavascriptsubtitlesoctopus", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/jellyfin/javascriptsubtitlesoctopus"}, "openIssuesCount": 5, "starsCount": 24, "forksCount": 16, "license": "MIT", "description": "Display Subtitles via JavaScript", "homepage": ""}}

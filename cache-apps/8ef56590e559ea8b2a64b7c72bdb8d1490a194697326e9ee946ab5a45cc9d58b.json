@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fsillytavern%2Fsillytavern", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/sillytavern/sillytavern"}, "openIssuesCount": 629, "starsCount": 36792, "forksCount": 6861, "license": "AGPL-3.0", "description": "LLM Frontend for Power Users.", "homepage": "https://sillytavern.app"}}

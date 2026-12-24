@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fnode-saml%2Fnode-saml", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/node-saml/node-saml"}, "openIssuesCount": 51, "starsCount": 135, "forksCount": 77, "license": "MIT", "description": "A SAML library not dependent on any frameworks that runs in Node.", "homepage": ""}}

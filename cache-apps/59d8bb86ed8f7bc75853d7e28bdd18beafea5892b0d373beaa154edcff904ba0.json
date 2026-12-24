@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fdatabricks%2Fdatabricks-sql-python", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/databricks/databricks-sql-python"}, "openIssuesCount": 192, "starsCount": 236, "forksCount": 168, "license": "Apache-2.0", "description": "Databricks SQL Connector for Python", "homepage": ""}}

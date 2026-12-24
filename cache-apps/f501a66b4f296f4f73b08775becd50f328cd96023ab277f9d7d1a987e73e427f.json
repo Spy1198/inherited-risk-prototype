@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fderekstride%2Ftree-sitter-sql", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/derekstride/tree-sitter-sql"}, "openIssuesCount": 35, "starsCount": 250, "forksCount": 131, "license": "MIT", "description": "SQL grammar for tree-sitter", "homepage": "http://derek.stride.host/tree-sitter-sql/"}}

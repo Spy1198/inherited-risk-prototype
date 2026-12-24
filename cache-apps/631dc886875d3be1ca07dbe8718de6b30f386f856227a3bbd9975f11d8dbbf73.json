@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fpillarjs%2Ficonv-lite", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/pillarjs/iconv-lite"}, "openIssuesCount": 21, "starsCount": 3190, "forksCount": 305, "license": "MIT", "description": "Convert character encodings in pure javascript.", "homepage": ""}}

@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Ffastify%2Fbusboy", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/fastify/busboy"}, "openIssuesCount": 16, "starsCount": 142, "forksCount": 38, "license": "MIT", "description": "A streaming parser for HTML form data for node.js", "homepage": "https://npmjs.com/package/@fastify/busboy"}}

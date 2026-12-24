@@ -1,0 +1,3826 @@
+{
+  "weak_below": 5.0,
+  "all_scorecards": false,
+  "apps": [
+    {
+      "app": "paperless-ngx/paperless-ngx",
+      "purpose": "document archive",
+      "system": "pypi",
+      "app_score": null,
+      "direct": 66,
+      "direct_exact_pins": 1,
+      "direct_scored": 48,
+      "direct_no_scorecard": 18,
+      "direct_below": {
+        "4": 16,
+        "5": 20,
+        "6": 27,
+        "7": 36
+      },
+      "direct_below_app": null,
+      "lowest_direct": {
+        "package": "langdetect",
+        "score": 2.7
+      },
+      "runtime_packages": 194,
+      "runtime_with_advisories": 2,
+      "direct_with_advisories": 0,
+      "transitive_with_advisories": 2,
+      "runtime_no_osv_answer": 0,
+      "lockfile_gaps": [
+        "microsoft-python-type-stubs: not from a package registry (git), skipped",
+        "psycopg-c: not from a package registry (url), skipped",
+        "psycopg-c: not from a package registry (url), skipped",
+        "psycopg-c: not from a package registry (url), skipped",
+        "psycopg-c: not from a package registry (url), skipped",
+        "sqlite-vec: not from a package registry (url), skipped",
+        "sqlite-vec: not from a package registry (url), skipped",
+        "sqlite-vec: not from a package registry (url), skipped"
+      ],
+      "comparison": {
+        "own": 6.4,
+        "scored": 48,
+        "median": 5.55,
+        "below_own": 30,
+        "two_or_more_below_own": 16,
+        "weak": 20,
+        "own_reported": 6.4,
+        "own_date": "2026-12-23"
+      }
+    },
+    {
+      "app": "mealie-recipes/mealie",
+      "purpose": "recipe manager",
+      "system": "pypi",
+      "app_score": null,
+      "direct": 48,
+      "direct_exact_pins": 48,
+      "direct_scored": 35,
+      "direct_no_scorecard": 13,
+      "direct_below": {
+        "4": 5,
+        "5": 10,
+        "6": 20,
+        "7": 29
+      },
+      "direct_below_app": null,
+      "lowest_direct": {
+        "package": "text-unidecode",
+        "score": 2.2
+      },
+      "runtime_packages": 111,
+      "runtime_with_advisories": 2,
+      "direct_with_advisories": 2,
+      "transitive_with_advisories": 0,
+      "runtime_no_osv_answer": 0,
+      "lockfile_gaps": [],
+      "comparison": {
+        "own": 7.7,
+        "scored": 35,
+        "median": 5.7,
+        "below_own": 29,
+        "two_or_more_below_own": 19,
+        "weak": 10,
+        "own_reported": 7.4,
+        "own_date": "2026-12-23"
+      }
+    },
+    {
+      "app": "sissbruecker/linkding",
+      "purpose": "bookmark manager",
+      "system": "pypi",
+      "app_score": null,
+      "direct": 12,
+      "direct_exact_pins": 0,
+      "direct_scored": 10,
+      "direct_no_scorecard": 2,
+      "direct_below": {
+        "4": 4,
+        "5": 6,
+        "6": 7,
+        "7": 9
+      },
+      "direct_below_app": null,
+      "lowest_direct": {
+        "package": "bleach-allowlist",
+        "score": 2.1
+      },
+      "runtime_packages": 28,
+      "runtime_with_advisories": 1,
+      "direct_with_advisories": 0,
+      "transitive_with_advisories": 1,
+      "runtime_no_osv_answer": 0,
+      "lockfile_gaps": [],
+      "comparison": {
+        "own": 4.6,
+        "scored": 10,
+        "median": 4.55,
+        "below_own": 5,
+        "two_or_more_below_own": 1,
+        "weak": 6,
+        "own_reported": 4.9,
+        "own_date": "2026-12-23"
+      }
+    },
+    {
+      "app": "wger-project/wger",
+      "purpose": "workout tracker",
+      "system": "pypi",
+      "app_score": 5.6,
+      "direct": 39,
+      "direct_exact_pins": 1,
+      "direct_scored": 32,
+      "direct_no_scorecard": 7,
+      "direct_below": {
+        "4": 10,
+        "5": 17,
+        "6": 20,
+        "7": 26
+      },
+      "direct_below_app": 19,
+      "lowest_direct": {
+        "package": "fontawesomefree",
+        "score": 2.7
+      },
+      "runtime_packages": 99,
+      "runtime_with_advisories": 2,
+      "direct_with_advisories": 2,
+      "transitive_with_advisories": 0,
+      "runtime_no_osv_answer": 0,
+      "lockfile_gaps": [],
+      "comparison": {
+        "own": 5.3,
+        "scored": 32,
+        "median": 4.8,
+        "below_own": 17,
+        "two_or_more_below_own": 4,
+        "weak": 17,
+        "own_reported": 5.6,
+        "own_date": "2026-12-23"
+      }
+    },
+    {
+      "app": "darrenburns/posting",
+      "purpose": "terminal API client",
+      "system": "pypi",
+      "app_score": null,
+      "direct": 13,
+      "direct_exact_pins": 3,
+      "direct_scored": 8,
+      "direct_no_scorecard": 5,
+      "direct_below": {
+        "4": 1,
+        "5": 2,
+        "6": 4,
+        "7": 7
+      },
+      "direct_below_app": null,
+      "lowest_direct": {
+        "package": "pyperclip",
+        "score": 2.6
+      },
+      "runtime_packages": 52,
+      "runtime_with_advisories": 7,
+      "direct_with_advisories": 1,
+      "transitive_with_advisories": 6,
+      "runtime_no_osv_answer": 0,
+      "lockfile_gaps": [],
+      "comparison": {
+        "own": 4.7,
+        "scored": 8,
+        "median": 5.9,
+        "below_own": 2,
+        "two_or_more_below_own": 1,
+        "weak": 2,
+        "own_reported": 4.0,
+        "own_date": "2026-12-23"
+      }
+    },
+    {
+      "app": "louislam/uptime-kuma",
+      "purpose": "uptime monitor",
+      "system": "npm",
+      "app_score": null,
+      "direct": 88,
+      "direct_exact_pins": 1,
+      "direct_scored": 72,
+      "direct_no_scorecard": 16,
+      "direct_below": {
+        "4": 28,
+        "5": 32,
+        "6": 49,
+        "7": 65
+      },
+      "direct_below_app": null,
+      "lowest_direct": {
+        "package": "express-basic-auth",
+        "score": 1.9
+      },
+      "runtime_packages": 551,
+      "runtime_with_advisories": 15,
+      "direct_with_advisories": 7,
+      "transitive_with_advisories": 8,
+      "runtime_no_osv_answer": 0,
+      "lockfile_gaps": [],
+      "comparison": {
+        "own": 6.0,
+        "scored": 72,
+        "median": 5.2,
+        "below_own": 50,
+        "two_or_more_below_own": 28,
+        "weak": 32,
+        "own_reported": 6.0,
+        "own_date": "2026-12-23"
+      }
+    },
+    {
+      "app": "advplyr/audiobookshelf",
+      "purpose": "audiobook server",
+      "system": "npm",
+      "app_score": null,
+      "direct": 20,
+      "direct_exact_pins": 0,
+      "direct_scored": 19,
+      "direct_no_scorecard": 1,
+      "direct_below": {
+        "4": 7,
+        "5": 9,
+        "6": 10,
+        "7": 14
+      },
+      "direct_below_app": null,
+      "lowest_direct": {
+        "package": "passport",
+        "score": 2.8
+      },
+      "runtime_packages": 253,
+      "runtime_with_advisories": 34,
+      "direct_with_advisories": 5,
+      "transitive_with_advisories": 29,
+      "runtime_no_osv_answer": 0,
+      "lockfile_gaps": [],
+      "comparison": {
+        "own": 5.3,
+        "scored": 19,
+        "median": 5.6,
+        "below_own": 9,
+        "two_or_more_below_own": 4,
+        "weak": 9,
+        "own_reported": 4.7,
+        "own_date": "2026-12-23"
+      }
+    },
+    {
+      "app": "thedevs-network/kutt",
+      "purpose": "link shortener",
+      "system": "npm",
+      "app_score": 3.5,
+      "direct": 32,
+      "direct_exact_pins": 32,
+      "direct_scored": 29,
+      "direct_no_scorecard": 3,
+      "direct_below": {
+        "4": 6,
+        "5": 13,
+        "6": 17,
+        "7": 25
+      },
+      "direct_below_app": 5,
+      "lowest_direct": {
+        "package": "passport-local",
+        "score": 2.0
+      },
+      "runtime_packages": 243,
+      "runtime_with_advisories": 4,
+      "direct_with_advisories": 2,
+      "transitive_with_advisories": 2,
+      "runtime_no_osv_answer": 0,
+      "lockfile_gaps": [],
+      "comparison": {
+        "own": 3.8,
+        "scored": 29,
+        "median": 5.7,
+        "below_own": 6,
+        "two_or_more_below_own": 0,
+        "weak": 13,
+        "own_reported": 4.5,
+        "own_date": "2026-12-23"
+      }
+    },
+    {
+      "app": "MagicMirrorOrg/MagicMirror",
+      "purpose": "smart mirror display",
+      "system": "npm",
+      "app_score": null,
+      "direct": 24,
+      "direct_exact_pins": 0,
+      "direct_scored": 19,
+      "direct_no_scorecard": 5,
+      "direct_below": {
+        "4": 1,
+        "5": 6,
+        "6": 11,
+        "7": 16
+      },
+      "direct_below_app": null,
+      "lowest_direct": {
+        "package": "@fortawesome/fontawesome-free",
+        "score": 2.7
+      },
+      "runtime_packages": 221,
+      "runtime_with_advisories": 12,
+      "direct_with_advisories": 3,
+      "transitive_with_advisories": 9,
+      "runtime_no_osv_answer": 0,
+      "lockfile_gaps": [],
+      "comparison": {
+        "own": 6.4,
+        "scored": 19,
+        "median": 5.6,
+        "below_own": 13,
+        "two_or_more_below_own": 3,
+        "weak": 6,
+        "own_reported": 6.1,
+        "own_date": "2026-12-23"
+      }
+    },
+    {
+      "app": "jgraph/drawio-desktop",
+      "purpose": "desktop diagram editor",
+      "system": "npm",
+      "app_score": 4.6,
+      "direct": 9,
+      "direct_exact_pins": 0,
+      "direct_scored": 8,
+      "direct_no_scorecard": 1,
+      "direct_below": {
+        "4": 4,
+        "5": 5,
+        "6": 5,
+        "7": 7
+      },
+      "direct_below_app": 5,
+      "lowest_direct": {
+        "package": "electron-context-menu",
+        "score": 3.4
+      },
+      "runtime_packages": 80,
+      "runtime_with_advisories": 1,
+      "direct_with_advisories": 0,
+      "transitive_with_advisories": 1,
+      "runtime_no_osv_answer": 0,
+      "lockfile_gaps": [],
+      "comparison": {
+        "own": 4.7,
+        "scored": 8,
+        "median": 3.9,
+        "below_own": 5,
+        "two_or_more_below_own": 0,
+        "weak": 5,
+        "own_reported": 4.9,
+        "own_date": "2026-12-23"
+      }
+    },
+    {
+      "app": "open-webui/open-webui",
+      "purpose": "AI chat interface",
+      "system": "pypi",
+      "app_score": null,
+      "direct": 79,
+      "direct_exact_pins": 79,
+      "direct_scored": 58,
+      "direct_no_scorecard": 21,
+      "direct_below": {
+        "4": 7,
+        "5": 17,
+        "6": 30,
+        "7": 42
+      },
+      "direct_below_app": null,
+      "lowest_direct": {
+        "package": "msoffcrypto-tool",
+        "score": 2.4
+      },
+      "runtime_packages": 248,
+      "runtime_with_advisories": 25,
+      "direct_with_advisories": 9,
+      "transitive_with_advisories": 16,
+      "runtime_no_osv_answer": 0,
+      "lockfile_gaps": [],
+      "comparison": {
+        "own": 6.5,
+        "scored": 58,
+        "median": 5.8,
+        "below_own": 37,
+        "two_or_more_below_own": 13,
+        "weak": 17,
+        "own_reported": 6.4,
+        "own_date": "2026-12-24"
+      }
+    },
+    {
+      "app": "pretalx/pretalx",
+      "purpose": "conference planning",
+      "system": "pypi",
+      "app_score": 3.1,
+      "direct": 33,
+      "direct_exact_pins": 3,
+      "direct_scored": 29,
+      "direct_no_scorecard": 4,
+      "direct_below": {
+        "4": 11,
+        "5": 17,
+        "6": 21,
+        "7": 25
+      },
+      "direct_below_app": 3,
+      "lowest_direct": {
+        "package": "django-context-decorator",
+        "score": 1.6
+      },
+      "runtime_packages": 61,
+      "runtime_with_advisories": 2,
+      "direct_with_advisories": 1,
+      "transitive_with_advisories": 1,
+      "runtime_no_osv_answer": 0,
+      "lockfile_gaps": [
+        "classify: not from a package registry (git), skipped"
+      ],
+      "comparison": {
+        "own": 4.4,
+        "scored": 29,
+        "median": 4.7,
+        "below_own": 11,
+        "two_or_more_below_own": 1,
+        "weak": 17,
+        "own_reported": 5.0,
+        "own_date": "2026-12-24"
+      }
+    },
+    {
+      "app": "rommapp/romm",
+      "purpose": "game library",
+      "system": "pypi",
+      "app_score": null,
+      "direct": 47,
+      "direct_exact_pins": 0,
+      "direct_scored": 34,
+      "direct_no_scorecard": 13,
+      "direct_below": {
+        "4": 3,
+        "5": 4,
+        "6": 15,
+        "7": 26
+      },
+      "direct_below_app": null,
+      "lowest_direct": {
+        "package": "python-magic",
+        "score": 3.4
+      },
+      "runtime_packages": 122,
+      "runtime_with_advisories": 2,
+      "direct_with_advisories": 1,
+      "transitive_with_advisories": 1,
+      "runtime_no_osv_answer": 0,
+      "lockfile_gaps": [],
+      "comparison": {
+        "own": 7.7,
+        "scored": 34,
+        "median": 6.2,
+        "below_own": 26,
+        "two_or_more_below_own": 13,
+        "weak": 4,
+        "own_reported": 7.4,
+        "own_date": "2026-12-24"
+      }
+    },
+    {
+      "app": "tconbeer/harlequin",
+      "purpose": "terminal SQL editor",
+      "system": "pypi",
+      "app_score": null,
+      "direct": 18,
+      "direct_exact_pins": 6,
+      "direct_scored": 11,
+      "direct_no_scorecard": 7,
+      "direct_below": {
+        "4": 1,
+        "5": 5,
+        "6": 7,
+        "7": 7
+      },
+      "direct_below_app": null,
+      "lowest_direct": {
+        "package": "pyperclip",
+        "score": 2.6
+      },
+      "runtime_packages": 47,
+      "runtime_with_advisories": 0,
+      "direct_with_advisories": 0,
+      "transitive_with_advisories": 0,
+      "runtime_no_osv_answer": 0,
+      "lockfile_gaps": [
+        "pytest-textual-snapshot: not from a package registry (git), skipped"
+      ],
+      "comparison": {
+        "own": 3.8,
+        "scored": 11,
+        "median": 5.2,
+        "below_own": 1,
+        "two_or_more_below_own": 0,
+        "weak": 5,
+        "own_reported": 4.1,
+        "own_date": "2026-12-24"
+      }
+    },
+    {
+      "app": "ArchiveBox/ArchiveBox",
+      "purpose": "web archive",
+      "system": "pypi",
+      "app_score": 5.4,
+      "direct": 44,
+      "direct_exact_pins": 5,
+      "direct_scored": 34,
+      "direct_no_scorecard": 10,
+      "direct_below": {
+        "4": 9,
+        "5": 17,
+        "6": 21,
+        "7": 28
+      },
+      "direct_below_app": 20,
+      "lowest_direct": {
+        "package": "base32-crockford",
+        "score": 2.0
+      },
+      "runtime_packages": 121,
+      "runtime_with_advisories": 3,
+      "direct_with_advisories": 1,
+      "transitive_with_advisories": 2,
+      "runtime_no_osv_answer": 0,
+      "lockfile_gaps": [],
+      "comparison": {
+        "own": 5.5,
+        "scored": 34,
+        "median": 5.05,
+        "below_own": 20,
+        "two_or_more_below_own": 5,
+        "weak": 17,
+        "own_reported": 5.6,
+        "own_date": "2026-12-24"
+      }
+    },
+    {
+      "app": "mitmproxy/mitmproxy",
+      "purpose": "traffic inspector",
+      "system": "pypi",
+      "app_score": 6.4,
+      "direct": 26,
+      "direct_exact_pins": 0,
+      "direct_scored": 22,
+      "direct_no_scorecard": 4,
+      "direct_below": {
+        "4": 4,
+        "5": 9,
+        "6": 11,
+        "7": 17
+      },
+      "direct_below_app": 13,
+      "lowest_direct": {
+        "package": "pyperclip",
+        "score": 2.6
+      },
+      "runtime_packages": 45,
+      "runtime_with_advisories": 2,
+      "direct_with_advisories": 1,
+      "transitive_with_advisories": 1,
+      "runtime_no_osv_answer": 0,
+      "lockfile_gaps": [],
+      "comparison": {
+        "own": 5.9,
+        "scored": 22,
+        "median": 5.95,
+        "below_own": 10,
+        "two_or_more_below_own": 4,
+        "weak": 9,
+        "own_reported": 6.0,
+        "own_date": "2026-12-24"
+      }
+    },
+    {
+      "app": "beetbox/beets",
+      "purpose": "music library",
+      "system": "pypi",
+      "app_score": 6.1,
+      "direct": 14,
+      "direct_exact_pins": 0,
+      "direct_scored": 12,
+      "direct_no_scorecard": 2,
+      "direct_below": {
+        "4": 2,
+        "5": 4,
+        "6": 6,
+        "7": 6
+      },
+      "direct_below_app": 6,
+      "lowest_direct": {
+        "package": "mediafile",
+        "score": 3.7
+      },
+      "runtime_packages": 21,
+      "runtime_with_advisories": 0,
+      "direct_with_advisories": 0,
+      "transitive_with_advisories": 0,
+      "runtime_no_osv_answer": 0,
+      "lockfile_gaps": [],
+      "comparison": {
+        "own": 6.1,
+        "scored": 12,
+        "median": 6.4,
+        "below_own": 6,
+        "two_or_more_below_own": 4,
+        "weak": 4,
+        "own_reported": 5.4,
+        "own_date": "2026-12-24"
+      }
+    },
+    {
+      "app": "getredash/redash",
+      "purpose": "data dashboards",
+      "system": "pypi",
+      "app_score": 6.0,
+      "direct": 68,
+      "direct_exact_pins": 64,
+      "direct_scored": 55,
+      "direct_no_scorecard": 13,
+      "direct_below": {
+        "4": 12,
+        "5": 23,
+        "6": 38,
+        "7": 44
+      },
+      "direct_below_app": 38,
+      "lowest_direct": {
+        "package": "maxminddb-geolite2",
+        "score": 1.9
+      },
+      "runtime_packages": 104,
+      "runtime_with_advisories": 12,
+      "direct_with_advisories": 5,
+      "transitive_with_advisories": 7,
+      "runtime_no_osv_answer": 0,
+      "lockfile_gaps": [],
+      "comparison": {
+        "own": 5.7,
+        "scored": 55,
+        "median": 5.2,
+        "below_own": 33,
+        "two_or_more_below_own": 11,
+        "weak": 23,
+        "own_reported": 5.8,
+        "own_date": "2026-12-24"
+      }
+    },
+    {
+      "app": "PostHog/posthog",
+      "purpose": "product analytics",
+      "system": "pypi",
+      "app_score": 3.9,
+      "direct": 205,
+      "direct_exact_pins": 122,
+      "direct_scored": 160,
+      "direct_no_scorecard": 45,
+      "direct_below": {
+        "4": 29,
+        "5": 49,
+        "6": 87,
+        "7": 111
+      },
+      "direct_below_app": 24,
+      "lowest_direct": {
+        "package": "lzstring",
+        "score": 2.3
+      },
+      "runtime_packages": 459,
+      "runtime_with_advisories": 42,
+      "direct_with_advisories": 18,
+      "transitive_with_advisories": 24,
+      "runtime_no_osv_answer": 0,
+      "lockfile_gaps": [
+        "hogli: not from a package registry (editable), skipped",
+        "infi-clickhouse-orm: not from a package registry (git), skipped",
+        "owners-yaml: not from a package registry (editable), skipped",
+        "personhog-proto: not from a package registry (editable), skipped",
+        "pytest-split: not from a package registry (git), skipped"
+      ],
+      "comparison": {
+        "own": 3.7,
+        "scored": 160,
+        "median": 5.8,
+        "below_own": 20,
+        "two_or_more_below_own": 0,
+        "weak": 49,
+        "own_reported": 4.0,
+        "own_date": "2026-12-24"
+      }
+    },
+    {
+      "app": "saleor/saleor",
+      "purpose": "online shop backend",
+      "system": "pypi",
+      "app_score": null,
+      "direct": 72,
+      "direct_exact_pins": 2,
+      "direct_scored": 62,
+      "direct_no_scorecard": 10,
+      "direct_below": {
+        "4": 16,
+        "5": 23,
+        "6": 28,
+        "7": 38
+      },
+      "direct_below_app": null,
+      "lowest_direct": {
+        "package": "text-unidecode",
+        "score": 2.2
+      },
+      "runtime_packages": 147,
+      "runtime_with_advisories": 3,
+      "direct_with_advisories": 2,
+      "transitive_with_advisories": 1,
+      "runtime_no_osv_answer": 0,
+      "lockfile_gaps": [],
+      "comparison": {
+        "own": 8.2,
+        "scored": 62,
+        "median": 6.45,
+        "below_own": 48,
+        "two_or_more_below_own": 28,
+        "weak": 23,
+        "own_reported": 7.8,
+        "own_date": "2026-12-24"
+      }
+    },
+    {
+      "app": "node-red/node-red",
+      "purpose": "automation editor",
+      "system": "npm",
+      "app_score": 5.7,
+      "direct": 57,
+      "direct_exact_pins": 55,
+      "direct_scored": 56,
+      "direct_no_scorecard": 1,
+      "direct_below": {
+        "4": 21,
+        "5": 29,
+        "6": 40,
+        "7": 49
+      },
+      "direct_below_app": 38,
+      "lowest_direct": {
+        "package": "cronosjs",
+        "score": 2.0
+      },
+      "runtime_packages": 411,
+      "runtime_with_advisories": 10,
+      "direct_with_advisories": 1,
+      "transitive_with_advisories": 9,
+      "runtime_no_osv_answer": 0,
+      "lockfile_gaps": [
+        "jsdoc-nr-template: not from the npm registry (git+ssh://git@github.com/node-red/jsdoc-nr-template.git), skipped"
+      ],
+      "comparison": {
+        "own": 5.8,
+        "scored": 56,
+        "median": 4.8,
+        "below_own": 38,
+        "two_or_more_below_own": 20,
+        "weak": 29,
+        "own_reported": 5.9,
+        "own_date": "2026-12-24"
+      }
+    },
+    {
+      "app": "jellyfin/jellyfin-web",
+      "purpose": "media server web client",
+      "system": "npm",
+      "app_score": 6.4,
+      "direct": 60,
+      "direct_exact_pins": 60,
+      "direct_scored": 44,
+      "direct_no_scorecard": 16,
+      "direct_below": {
+        "4": 22,
+        "5": 27,
+        "6": 31,
+        "7": 36
+      },
+      "direct_below_app": 34,
+      "lowest_direct": {
+        "package": "element-closest-polyfill",
+        "score": 1.5
+      },
+      "runtime_packages": 357,
+      "runtime_with_advisories": 14,
+      "direct_with_advisories": 3,
+      "transitive_with_advisories": 11,
+      "runtime_no_osv_answer": 0,
+      "lockfile_gaps": [
+        "classlist.js: not from the npm registry (https://github.com/eligrey/classList.js/archive/1.2.20180112.tar.gz), skipped"
+      ],
+      "comparison": {
+        "own": 6.4,
+        "scored": 44,
+        "median": 3.8,
+        "below_own": 34,
+        "two_or_more_below_own": 25,
+        "weak": 27,
+        "own_reported": 6.2,
+        "own_date": "2026-12-24"
+      }
+    },
+    {
+      "app": "wekan/wekan",
+      "purpose": "kanban board",
+      "system": "npm",
+      "app_score": 5.2,
+      "direct": 64,
+      "direct_exact_pins": 12,
+      "direct_scored": 55,
+      "direct_no_scorecard": 9,
+      "direct_below": {
+        "4": 17,
+        "5": 27,
+        "6": 33,
+        "7": 48
+      },
+      "direct_below_app": 28,
+      "lowest_direct": {
+        "package": "qrcode-generator",
+        "score": 2.0
+      },
+      "runtime_packages": 599,
+      "runtime_with_advisories": 0,
+      "direct_with_advisories": 0,
+      "transitive_with_advisories": 0,
+      "runtime_no_osv_answer": 0,
+      "lockfile_gaps": [],
+      "comparison": {
+        "own": 4.6,
+        "scored": 55,
+        "median": 5.0,
+        "below_own": 25,
+        "two_or_more_below_own": 3,
+        "weak": 27,
+        "own_reported": 4.8,
+        "own_date": "2026-12-24"
+      }
+    },
+    {
+      "app": "homebridge/homebridge",
+      "purpose": "smart home bridge",
+      "system": "npm",
+      "app_score": 6.1,
+      "direct": 9,
+      "direct_exact_pins": 9,
+      "direct_scored": 7,
+      "direct_no_scorecard": 2,
+      "direct_below": {
+        "4": 2,
+        "5": 3,
+        "6": 5,
+        "7": 5
+      },
+      "direct_below_app": 5,
+      "lowest_direct": {
+        "package": "qrcode-terminal",
+        "score": 2.1
+      },
+      "runtime_packages": 51,
+      "runtime_with_advisories": 0,
+      "direct_with_advisories": 0,
+      "transitive_with_advisories": 0,
+      "runtime_no_osv_answer": 0,
+      "lockfile_gaps": [],
+      "comparison": {
+        "own": 6.9,
+        "scored": 7,
+        "median": 5.3,
+        "below_own": 5,
+        "two_or_more_below_own": 3,
+        "weak": 3,
+        "own_reported": 7.4,
+        "own_date": "2026-12-24"
+      }
+    },
+    {
+      "app": "alextselegidis/easyappointments",
+      "purpose": "appointment booking",
+      "system": "npm",
+      "app_score": 4.1,
+      "direct": 14,
+      "direct_exact_pins": 0,
+      "direct_scored": 14,
+      "direct_no_scorecard": 0,
+      "direct_below": {
+        "4": 8,
+        "5": 11,
+        "6": 11,
+        "7": 12
+      },
+      "direct_below_app": 8,
+      "lowest_direct": {
+        "package": "jquery-jeditable",
+        "score": 2.0
+      },
+      "runtime_packages": 21,
+      "runtime_with_advisories": 0,
+      "direct_with_advisories": 0,
+      "transitive_with_advisories": 0,
+      "runtime_no_osv_answer": 0,
+      "lockfile_gaps": [],
+      "comparison": {
+        "own": 4.3,
+        "scored": 14,
+        "median": 3.8,
+        "below_own": 8,
+        "two_or_more_below_own": 2,
+        "weak": 11,
+        "own_reported": 5.2,
+        "own_date": "2026-12-24"
+      }
+    },
+    {
+      "app": "HabitRPG/habitica",
+      "purpose": "habit tracker",
+      "system": "npm",
+      "app_score": 5.4,
+      "direct": 70,
+      "direct_exact_pins": 1,
+      "direct_scored": 69,
+      "direct_no_scorecard": 1,
+      "direct_below": {
+        "4": 29,
+        "5": 36,
+        "6": 45,
+        "7": 60
+      },
+      "direct_below_app": 38,
+      "lowest_direct": {
+        "package": "csv-stringify",
+        "score": 1.5
+      },
+      "runtime_packages": 1455,
+      "runtime_with_advisories": 89,
+      "direct_with_advisories": 8,
+      "transitive_with_advisories": 81,
+      "runtime_no_osv_answer": 0,
+      "lockfile_gaps": [
+        "in-app-purchase: not from the npm registry (git+ssh://git@github.com/HabitRPG/in-app-purchase.git), skipped",
+        "moment-recur: not from the npm registry (git+ssh://git@github.com/HabitRPG/moment-recur.git), skipped"
+      ],
+      "comparison": {
+        "own": 5.4,
+        "scored": 69,
+        "median": 4.5,
+        "below_own": 38,
+        "two_or_more_below_own": 27,
+        "weak": 36,
+        "own_reported": 5.6,
+        "own_date": "2026-12-24"
+      }
+    },
+    {
+      "app": "SillyTavern/SillyTavern",
+      "purpose": "chat front end for language models",
+      "system": "npm",
+      "app_score": null,
+      "direct": 96,
+      "direct_exact_pins": 1,
+      "direct_scored": 63,
+      "direct_no_scorecard": 33,
+      "direct_below": {
+        "4": 26,
+        "5": 34,
+        "6": 46,
+        "7": 56
+      },
+      "direct_below_app": null,
+      "lowest_direct": {
+        "package": "seedrandom",
+        "score": 1.5
+      },
+      "runtime_packages": 614,
+      "runtime_with_advisories": 14,
+      "direct_with_advisories": 1,
+      "transitive_with_advisories": 13,
+      "runtime_no_osv_answer": 0,
+      "lockfile_gaps": [],
+      "comparison": {
+        "own": 5.7,
+        "scored": 63,
+        "median": 4.7,
+        "below_own": 43,
+        "two_or_more_below_own": 25,
+        "weak": 34,
+        "own_reported": 5.8,
+        "own_date": "2026-12-24"
+      }
+    },
+    {
+      "app": "webtorrent/webtorrent-desktop",
+      "purpose": "torrent client",
+      "system": "npm",
+      "app_score": 4.0,
+      "direct": 37,
+      "direct_exact_pins": 34,
+      "direct_scored": 37,
+      "direct_no_scorecard": 0,
+      "direct_below": {
+        "4": 21,
+        "5": 25,
+        "6": 30,
+        "7": 32
+      },
+      "direct_below_app": 21,
+      "lowest_direct": {
+        "package": "winreg",
+        "score": 1.5
+      },
+      "runtime_packages": 567,
+      "runtime_with_advisories": 33,
+      "direct_with_advisories": 2,
+      "transitive_with_advisories": 31,
+      "runtime_no_osv_answer": 0,
+      "lockfile_gaps": [
+        "airplay-protocol: not from the npm registry (git+ssh://git@github.com/webtorrent/airplay-protocol.git), skipped",
+        "airplayer: not from the npm registry (git+ssh://git@github.com/webtorrent/airplayer.git), skipped"
+      ],
+      "comparison": {
+        "own": 4.4,
+        "scored": 37,
+        "median": 3.2,
+        "below_own": 22,
+        "two_or_more_below_own": 11,
+        "weak": 25,
+        "own_reported": 4.6,
+        "own_date": "2026-12-24"
+      }
+    },
+    {
+      "app": "nextcloud/server",
+      "purpose": "file sync server",
+      "system": "npm",
+      "app_score": 5.3,
+      "direct": 39,
+      "direct_exact_pins": 0,
+      "direct_scored": 21,
+      "direct_no_scorecard": 18,
+      "direct_below": {
+        "4": 7,
+        "5": 11,
+        "6": 14,
+        "7": 17
+      },
+      "direct_below_app": 12,
+      "lowest_direct": {
+        "package": "@mdi/js",
+        "score": 1.9
+      },
+      "runtime_packages": 415,
+      "runtime_with_advisories": 4,
+      "direct_with_advisories": 0,
+      "transitive_with_advisories": 4,
+      "runtime_no_osv_answer": 0,
+      "lockfile_gaps": [],
+      "comparison": {
+        "own": 6.8,
+        "scored": 21,
+        "median": 4.7,
+        "below_own": 16,
+        "two_or_more_below_own": 11,
+        "weak": 11,
+        "own_reported": 6.7,
+        "own_date": "2026-12-24"
+      }
+    },
+    {
+      "app": "louislam/dockge",
+      "purpose": "container manager",
+      "system": "npm",
+      "app_score": null,
+      "direct": 29,
+      "direct_exact_pins": 1,
+      "direct_scored": 24,
+      "direct_no_scorecard": 5,
+      "direct_below": {
+        "4": 10,
+        "5": 15,
+        "6": 17,
+        "7": 23
+      },
+      "direct_below_app": null,
+      "lowest_direct": {
+        "package": "promisify-child-process",
+        "score": 2.0
+      },
+      "runtime_packages": 473,
+      "runtime_with_advisories": 22,
+      "direct_with_advisories": 3,
+      "transitive_with_advisories": 19,
+      "runtime_no_osv_answer": 0,
+      "lockfile_gaps": [],
+      "comparison": {
+        "own": 3.9,
+        "scored": 24,
+        "median": 4.5,
+        "below_own": 10,
+        "two_or_more_below_own": 0,
+        "weak": 15,
+        "own_reported": 3.4,
+        "own_date": "2026-12-24"
+      }
+    }
+  ],
+  "shared": {
+    "weak_repos": [
+      {
+        "name": "github.com/component/escape-html",
+        "score": 2.0,
+        "packages": [
+          "escape-html"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "MagicMirrorOrg/MagicMirror",
+          "SillyTavern/SillyTavern",
+          "advplyr/audiobookshelf",
+          "jellyfin/jellyfin-web",
+          "louislam/dockge",
+          "louislam/uptime-kuma",
+          "nextcloud/server",
+          "node-red/node-red",
+          "thedevs-network/kutt",
+          "webtorrent/webtorrent-desktop",
+          "wekan/wekan"
+        ]
+      },
+      {
+        "name": "github.com/tartley/colorama",
+        "score": 4.1,
+        "packages": [
+          "colorama"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "beetbox/beets",
+          "darrenburns/posting",
+          "mealie-recipes/mealie",
+          "open-webui/open-webui",
+          "paperless-ngx/paperless-ngx",
+          "pretalx/pretalx",
+          "rommapp/romm",
+          "saleor/saleor",
+          "sissbruecker/linkding",
+          "tconbeer/harlequin",
+          "wger-project/wger"
+        ]
+      },
+      {
+        "name": "github.com/feross/simple-concat",
+        "score": 2.1,
+        "packages": [
+          "simple-concat"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "SillyTavern/SillyTavern",
+          "advplyr/audiobookshelf",
+          "jellyfin/jellyfin-web",
+          "louislam/dockge",
+          "louislam/uptime-kuma",
+          "thedevs-network/kutt",
+          "webtorrent/webtorrent-desktop",
+          "wekan/wekan"
+        ]
+      },
+      {
+        "name": "github.com/python-hyper/h11",
+        "score": 4.4,
+        "packages": [
+          "h11"
+        ],
+        "apps": [
+          "ArchiveBox/ArchiveBox",
+          "PostHog/posthog",
+          "darrenburns/posting",
+          "mealie-recipes/mealie",
+          "mitmproxy/mitmproxy",
+          "open-webui/open-webui",
+          "paperless-ngx/paperless-ngx",
+          "rommapp/romm",
+          "saleor/saleor"
+        ]
+      },
+      {
+        "name": "github.com/visionmedia/bytes.js",
+        "score": 2.8,
+        "packages": [
+          "bytes"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "MagicMirrorOrg/MagicMirror",
+          "SillyTavern/SillyTavern",
+          "advplyr/audiobookshelf",
+          "jgraph/drawio-desktop",
+          "louislam/dockge",
+          "louislam/uptime-kuma",
+          "node-red/node-red",
+          "thedevs-network/kutt"
+        ]
+      },
+      {
+        "name": "github.com/feross/simple-get",
+        "score": 3.2,
+        "packages": [
+          "simple-get"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "SillyTavern/SillyTavern",
+          "advplyr/audiobookshelf",
+          "louislam/dockge",
+          "louislam/uptime-kuma",
+          "thedevs-network/kutt",
+          "webtorrent/webtorrent-desktop",
+          "wekan/wekan"
+        ]
+      },
+      {
+        "name": "github.com/tootallnate/node-https-proxy-agent",
+        "score": 3.9,
+        "packages": [
+          "https-proxy-agent"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "SillyTavern/SillyTavern",
+          "advplyr/audiobookshelf",
+          "jellyfin/jellyfin-web",
+          "louislam/dockge",
+          "nextcloud/server",
+          "node-red/node-red",
+          "wekan/wekan"
+        ]
+      },
+      {
+        "name": "github.com/feross/buffer",
+        "score": 3.7,
+        "packages": [
+          "buffer"
+        ],
+        "apps": [
+          "SillyTavern/SillyTavern",
+          "homebridge/homebridge",
+          "jgraph/drawio-desktop",
+          "louislam/uptime-kuma",
+          "node-red/node-red",
+          "webtorrent/webtorrent-desktop",
+          "wekan/wekan"
+        ]
+      },
+      {
+        "name": "github.com/chalk/chalk",
+        "score": 4.1,
+        "packages": [
+          "chalk"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "SillyTavern/SillyTavern",
+          "homebridge/homebridge",
+          "louislam/dockge",
+          "node-red/node-red",
+          "thedevs-network/kutt"
+        ]
+      },
+      {
+        "name": "github.com/form-data/form-data",
+        "score": 4.2,
+        "packages": [
+          "form-data"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "SillyTavern/SillyTavern",
+          "jellyfin/jellyfin-web",
+          "louislam/uptime-kuma",
+          "nextcloud/server",
+          "node-red/node-red"
+        ]
+      },
+      {
+        "name": "github.com/leonidas-from-xiv/node-xml2js",
+        "score": 3.3,
+        "packages": [
+          "xml2js"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "SillyTavern/SillyTavern",
+          "advplyr/audiobookshelf",
+          "homebridge/homebridge",
+          "node-red/node-red",
+          "wekan/wekan"
+        ]
+      },
+      {
+        "name": "github.com/psycopg/psycopg",
+        "score": 3.9,
+        "packages": [
+          "psycopg"
+        ],
+        "apps": [
+          "ArchiveBox/ArchiveBox",
+          "PostHog/posthog",
+          "open-webui/open-webui",
+          "rommapp/romm",
+          "saleor/saleor",
+          "wger-project/wger"
+        ]
+      },
+      {
+        "name": "github.com/broofa/mime",
+        "score": 4.3,
+        "packages": [
+          "mime"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "SillyTavern/SillyTavern",
+          "node-red/node-red",
+          "webtorrent/webtorrent-desktop",
+          "wekan/wekan"
+        ]
+      },
+      {
+        "name": "github.com/carltongibson/django-filter",
+        "score": 3.3,
+        "packages": [
+          "django-filter"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "paperless-ngx/paperless-ngx",
+          "pretalx/pretalx",
+          "saleor/saleor",
+          "wger-project/wger"
+        ]
+      },
+      {
+        "name": "github.com/gweis/isodate",
+        "score": 3.8,
+        "packages": [
+          "isodate"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "mealie-recipes/mealie",
+          "open-webui/open-webui",
+          "paperless-ngx/paperless-ngx",
+          "saleor/saleor"
+        ]
+      },
+      {
+        "name": "github.com/isaacs/rimraf",
+        "score": 4.9,
+        "packages": [
+          "rimraf"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "advplyr/audiobookshelf",
+          "jellyfin/jellyfin-web",
+          "louislam/dockge",
+          "webtorrent/webtorrent-desktop"
+        ]
+      },
+      {
+        "name": "github.com/pvorb/node-clone",
+        "score": 3.3,
+        "packages": [
+          "clone"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "nextcloud/server",
+          "node-red/node-red",
+          "webtorrent/webtorrent-desktop",
+          "wekan/wekan"
+        ]
+      },
+      {
+        "name": "github.com/dcodeio/bcrypt.js",
+        "score": 3.0,
+        "packages": [
+          "bcryptjs"
+        ],
+        "apps": [
+          "louislam/dockge",
+          "louislam/uptime-kuma",
+          "node-red/node-red",
+          "thedevs-network/kutt"
+        ]
+      },
+      {
+        "name": "github.com/django/asgiref",
+        "score": 4.4,
+        "packages": [
+          "asgiref"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "mitmproxy/mitmproxy",
+          "saleor/saleor",
+          "wger-project/wger"
+        ]
+      },
+      {
+        "name": "github.com/invertase/denque",
+        "score": 3.0,
+        "packages": [
+          "denque"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "louislam/dockge",
+          "node-red/node-red",
+          "thedevs-network/kutt"
+        ]
+      },
+      {
+        "name": "github.com/jaredhanson/passport",
+        "score": 2.8,
+        "packages": [
+          "passport"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "advplyr/audiobookshelf",
+          "node-red/node-red",
+          "thedevs-network/kutt"
+        ]
+      },
+      {
+        "name": "github.com/lincolnloop/python-qrcode",
+        "score": 3.3,
+        "packages": [
+          "qrcode"
+        ],
+        "apps": [
+          "open-webui/open-webui",
+          "paperless-ngx/paperless-ngx",
+          "pretalx/pretalx",
+          "wger-project/wger"
+        ]
+      },
+      {
+        "name": "github.com/mrabarnett/mrab-regex",
+        "score": 4.9,
+        "packages": [
+          "regex"
+        ],
+        "apps": [
+          "ArchiveBox/ArchiveBox",
+          "getredash/redash",
+          "open-webui/open-webui",
+          "paperless-ngx/paperless-ngx"
+        ]
+      },
+      {
+        "name": "github.com/python-hyper/hyperframe",
+        "score": 3.3,
+        "packages": [
+          "hyperframe"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "mitmproxy/mitmproxy",
+          "open-webui/open-webui",
+          "paperless-ngx/paperless-ngx"
+        ]
+      },
+      {
+        "name": "github.com/requests/requests-oauthlib",
+        "score": 4.3,
+        "packages": [
+          "requests-oauthlib"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "mealie-recipes/mealie",
+          "open-webui/open-webui",
+          "rommapp/romm"
+        ]
+      },
+      {
+        "name": "github.com/sindresorhus/escape-string-regexp",
+        "score": 3.6,
+        "packages": [
+          "escape-string-regexp"
+        ],
+        "apps": [
+          "jgraph/drawio-desktop",
+          "louislam/dockge",
+          "nextcloud/server",
+          "wekan/wekan"
+        ]
+      },
+      {
+        "name": "github.com/tootallnate/proxy-agents",
+        "score": 2.8,
+        "packages": [
+          "agent-base",
+          "http-proxy-agent",
+          "https-proxy-agent",
+          "proxy-agent",
+          "socks-proxy-agent"
+        ],
+        "apps": [
+          "SillyTavern/SillyTavern",
+          "louislam/uptime-kuma",
+          "node-red/node-red",
+          "wekan/wekan"
+        ]
+      },
+      {
+        "name": "github.com/101arrowz/fflate",
+        "score": 3.5,
+        "packages": [
+          "fflate"
+        ],
+        "apps": [
+          "SillyTavern/SillyTavern",
+          "jgraph/drawio-desktop",
+          "wekan/wekan"
+        ]
+      },
+      {
+        "name": "github.com/ahupp/python-magic",
+        "score": 3.4,
+        "packages": [
+          "python-magic"
+        ],
+        "apps": [
+          "paperless-ngx/paperless-ngx",
+          "rommapp/romm",
+          "saleor/saleor"
+        ]
+      },
+      {
+        "name": "github.com/ajv-validator/ajv",
+        "score": 4.8,
+        "packages": [
+          "ajv"
+        ],
+        "apps": [
+          "SillyTavern/SillyTavern",
+          "jgraph/drawio-desktop",
+          "node-red/node-red"
+        ]
+      },
+      {
+        "name": "github.com/asweigart/pyperclip",
+        "score": 2.6,
+        "packages": [
+          "pyperclip"
+        ],
+        "apps": [
+          "darrenburns/posting",
+          "mitmproxy/mitmproxy",
+          "tconbeer/harlequin"
+        ]
+      },
+      {
+        "name": "github.com/django-extensions/django-extensions",
+        "score": 3.8,
+        "packages": [
+          "django-extensions"
+        ],
+        "apps": [
+          "ArchiveBox/ArchiveBox",
+          "PostHog/posthog",
+          "paperless-ngx/paperless-ngx"
+        ]
+      },
+      {
+        "name": "github.com/evanw/node-source-map-support",
+        "score": 2.3,
+        "packages": [
+          "source-map-support"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "SillyTavern/SillyTavern",
+          "homebridge/homebridge"
+        ]
+      },
+      {
+        "name": "github.com/feross/run-parallel",
+        "score": 3.1,
+        "packages": [
+          "run-parallel"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "louislam/dockge",
+          "webtorrent/webtorrent-desktop"
+        ]
+      },
+      {
+        "name": "github.com/fortawesome/font-awesome",
+        "score": 2.7,
+        "packages": [
+          "@fortawesome/fontawesome-free",
+          "fontawesomefree"
+        ],
+        "apps": [
+          "MagicMirrorOrg/MagicMirror",
+          "alextselegidis/easyappointments",
+          "wger-project/wger"
+        ]
+      },
+      {
+        "name": "github.com/grahamdumpleton/wrapt",
+        "score": 3.8,
+        "packages": [
+          "wrapt"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "rommapp/romm",
+          "saleor/saleor"
+        ]
+      },
+      {
+        "name": "github.com/iamkun/dayjs",
+        "score": 4.8,
+        "packages": [
+          "dayjs"
+        ],
+        "apps": [
+          "louislam/dockge",
+          "louislam/uptime-kuma",
+          "wekan/wekan"
+        ]
+      },
+      {
+        "name": "github.com/isaacs/json-stringify-safe",
+        "score": 2.4,
+        "packages": [
+          "json-stringify-safe"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "node-red/node-red",
+          "webtorrent/webtorrent-desktop"
+        ]
+      },
+      {
+        "name": "github.com/jschneier/django-storages",
+        "score": 3.7,
+        "packages": [
+          "django-storages"
+        ],
+        "apps": [
+          "ArchiveBox/ArchiveBox",
+          "saleor/saleor",
+          "wger-project/wger"
+        ]
+      },
+      {
+        "name": "github.com/knex/knex",
+        "score": 4.6,
+        "packages": [
+          "knex"
+        ],
+        "apps": [
+          "louislam/dockge",
+          "louislam/uptime-kuma",
+          "thedevs-network/kutt"
+        ]
+      },
+      {
+        "name": "github.com/mathisonian/command-exists",
+        "score": 2.1,
+        "packages": [
+          "command-exists"
+        ],
+        "apps": [
+          "SillyTavern/SillyTavern",
+          "louislam/dockge",
+          "louislam/uptime-kuma"
+        ]
+      },
+      {
+        "name": "github.com/messense/nh3",
+        "score": 4.7,
+        "packages": [
+          "nh3"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "saleor/saleor",
+          "wger-project/wger"
+        ]
+      },
+      {
+        "name": "github.com/mishoo/uglifyjs",
+        "score": 2.7,
+        "packages": [
+          "uglify-js"
+        ],
+        "apps": [
+          "SillyTavern/SillyTavern",
+          "node-red/node-red",
+          "thedevs-network/kutt"
+        ]
+      },
+      {
+        "name": "github.com/moment/moment-timezone",
+        "score": 4.7,
+        "packages": [
+          "moment-timezone"
+        ],
+        "apps": [
+          "MagicMirrorOrg/MagicMirror",
+          "alextselegidis/easyappointments",
+          "node-red/node-red"
+        ]
+      },
+      {
+        "name": "github.com/mozilla/bleach",
+        "score": 4.9,
+        "packages": [
+          "bleach"
+        ],
+        "apps": [
+          "ArchiveBox/ArchiveBox",
+          "pretalx/pretalx",
+          "sissbruecker/linkding"
+        ]
+      },
+      {
+        "name": "github.com/node-fetch/node-fetch",
+        "score": 4.9,
+        "packages": [
+          "node-fetch"
+        ],
+        "apps": [
+          "SillyTavern/SillyTavern",
+          "nextcloud/server",
+          "wekan/wekan"
+        ]
+      },
+      {
+        "name": "github.com/openai/tiktoken",
+        "score": 4.1,
+        "packages": [
+          "tiktoken"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "open-webui/open-webui",
+          "paperless-ngx/paperless-ngx"
+        ]
+      },
+      {
+        "name": "github.com/popperjs/popper-core",
+        "score": 4.7,
+        "packages": [
+          "@popperjs/core"
+        ],
+        "apps": [
+          "SillyTavern/SillyTavern",
+          "alextselegidis/easyappointments",
+          "jellyfin/jellyfin-web"
+        ]
+      },
+      {
+        "name": "github.com/regebro/tzlocal",
+        "score": 3.3,
+        "packages": [
+          "tzlocal"
+        ],
+        "apps": [
+          "ArchiveBox/ArchiveBox",
+          "getredash/redash",
+          "pretalx/pretalx"
+        ]
+      },
+      {
+        "name": "github.com/sindresorhus/env-paths",
+        "score": 3.6,
+        "packages": [
+          "env-paths"
+        ],
+        "apps": [
+          "MagicMirrorOrg/MagicMirror",
+          "SillyTavern/SillyTavern",
+          "jgraph/drawio-desktop"
+        ]
+      },
+      {
+        "name": "github.com/supervisor/supervisor",
+        "score": 3.2,
+        "packages": [
+          "supervisor"
+        ],
+        "apps": [
+          "ArchiveBox/ArchiveBox",
+          "getredash/redash",
+          "sissbruecker/linkding"
+        ]
+      },
+      {
+        "name": "github.com/tfranzel/drf-spectacular",
+        "score": 3.3,
+        "packages": [
+          "drf-spectacular"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "paperless-ngx/paperless-ngx",
+          "wger-project/wger"
+        ]
+      },
+      {
+        "name": "github.com/tfranzel/drf-spectacular-sidecar",
+        "score": 2.9,
+        "packages": [
+          "drf-spectacular-sidecar"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "paperless-ngx/paperless-ngx",
+          "wger-project/wger"
+        ]
+      },
+      {
+        "name": "github.com/wayfind/is-utf8",
+        "score": 2.1,
+        "packages": [
+          "is-utf8"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "node-red/node-red",
+          "webtorrent/webtorrent-desktop"
+        ]
+      },
+      {
+        "name": "github.com/acornjs/acorn",
+        "score": 4.8,
+        "packages": [
+          "acorn",
+          "acorn-walk"
+        ],
+        "apps": [
+          "node-red/node-red",
+          "wekan/wekan"
+        ]
+      },
+      {
+        "name": "github.com/alisaifee/limits",
+        "score": 4.0,
+        "packages": [
+          "limits"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "getredash/redash"
+        ]
+      },
+      {
+        "name": "github.com/archiverjs/node-archiver",
+        "score": 3.5,
+        "packages": [
+          "archiver"
+        ],
+        "apps": [
+          "SillyTavern/SillyTavern",
+          "wekan/wekan"
+        ]
+      },
+      {
+        "name": "github.com/cannatag/ldap3",
+        "score": 3.4,
+        "packages": [
+          "ldap3"
+        ],
+        "apps": [
+          "mitmproxy/mitmproxy",
+          "open-webui/open-webui"
+        ]
+      },
+      {
+        "name": "github.com/date-fns/date-fns",
+        "score": 4.5,
+        "packages": [
+          "date-fns"
+        ],
+        "apps": [
+          "jellyfin/jellyfin-web",
+          "thedevs-network/kutt"
+        ]
+      },
+      {
+        "name": "github.com/davidmarkclements/rfdc",
+        "score": 3.3,
+        "packages": [
+          "rfdc"
+        ],
+        "apps": [
+          "louislam/uptime-kuma",
+          "node-red/node-red"
+        ]
+      },
+      {
+        "name": "github.com/express-validator/express-validator",
+        "score": 4.5,
+        "packages": [
+          "express-validator"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "thedevs-network/kutt"
+        ]
+      },
+      {
+        "name": "github.com/feross/arch",
+        "score": 2.5,
+        "packages": [
+          "arch"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "webtorrent/webtorrent-desktop"
+        ]
+      },
+      {
+        "name": "github.com/gevent/gevent",
+        "score": 4.0,
+        "packages": [
+          "gevent"
+        ],
+        "apps": [
+          "getredash/redash",
+          "wger-project/wger"
+        ]
+      },
+      {
+        "name": "github.com/grncdr/merge-stream",
+        "score": 2.5,
+        "packages": [
+          "merge-stream"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "SillyTavern/SillyTavern"
+        ]
+      },
+      {
+        "name": "github.com/gtanner/qrcode-terminal",
+        "score": 2.1,
+        "packages": [
+          "qrcode-terminal"
+        ],
+        "apps": [
+          "homebridge/homebridge",
+          "node-red/node-red"
+        ]
+      },
+      {
+        "name": "github.com/html-to-text/node-html-to-text",
+        "score": 4.5,
+        "packages": [
+          "html-to-text"
+        ],
+        "apps": [
+          "MagicMirrorOrg/MagicMirror",
+          "wekan/wekan"
+        ]
+      },
+      {
+        "name": "github.com/i18next/i18next",
+        "score": 4.6,
+        "packages": [
+          "i18next"
+        ],
+        "apps": [
+          "node-red/node-red",
+          "wekan/wekan"
+        ]
+      },
+      {
+        "name": "github.com/ijl/orjson",
+        "score": 4.1,
+        "packages": [
+          "orjson"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "mealie-recipes/mealie"
+        ]
+      },
+      {
+        "name": "github.com/isaacs/sax-js",
+        "score": 3.6,
+        "packages": [
+          "sax"
+        ],
+        "apps": [
+          "node-red/node-red",
+          "wekan/wekan"
+        ]
+      },
+      {
+        "name": "github.com/jazzband/django-redis",
+        "score": 4.6,
+        "packages": [
+          "django-redis"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "wger-project/wger"
+        ]
+      },
+      {
+        "name": "github.com/jfromaniello/url-join",
+        "score": 4.2,
+        "packages": [
+          "url-join"
+        ],
+        "apps": [
+          "SillyTavern/SillyTavern",
+          "nextcloud/server"
+        ]
+      },
+      {
+        "name": "github.com/jmcnamara/xlsxwriter",
+        "score": 4.5,
+        "packages": [
+          "xlsxwriter"
+        ],
+        "apps": [
+          "getredash/redash",
+          "pretalx/pretalx"
+        ]
+      },
+      {
+        "name": "github.com/kmike/text-unidecode",
+        "score": 2.2,
+        "packages": [
+          "text-unidecode"
+        ],
+        "apps": [
+          "mealie-recipes/mealie",
+          "saleor/saleor"
+        ]
+      },
+      {
+        "name": "github.com/kornelski/http-cache-semantics",
+        "score": 2.9,
+        "packages": [
+          "http-cache-semantics"
+        ],
+        "apps": [
+          "louislam/uptime-kuma",
+          "node-red/node-red"
+        ]
+      },
+      {
+        "name": "github.com/lionc/express-basic-auth",
+        "score": 1.9,
+        "packages": [
+          "express-basic-auth"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "louislam/uptime-kuma"
+        ]
+      },
+      {
+        "name": "github.com/litl/backoff",
+        "score": 3.4,
+        "packages": [
+          "backoff"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "getredash/redash"
+        ]
+      },
+      {
+        "name": "github.com/localforage/localforage",
+        "score": 3.2,
+        "packages": [
+          "localforage"
+        ],
+        "apps": [
+          "SillyTavern/SillyTavern",
+          "jellyfin/jellyfin-web"
+        ]
+      },
+      {
+        "name": "github.com/louislam/redbean-node",
+        "score": 2.3,
+        "packages": [
+          "redbean-node"
+        ],
+        "apps": [
+          "louislam/dockge",
+          "louislam/uptime-kuma"
+        ]
+      },
+      {
+        "name": "github.com/masterkale/simplewebauthn",
+        "score": 3.8,
+        "packages": [
+          "@simplewebauthn/browser",
+          "@simplewebauthn/server"
+        ],
+        "apps": [
+          "nextcloud/server",
+          "wekan/wekan"
+        ]
+      },
+      {
+        "name": "github.com/mdevils/html-entities",
+        "score": 3.3,
+        "packages": [
+          "html-entities"
+        ],
+        "apps": [
+          "SillyTavern/SillyTavern",
+          "wekan/wekan"
+        ]
+      },
+      {
+        "name": "github.com/mher/flower",
+        "score": 4.6,
+        "packages": [
+          "flower"
+        ],
+        "apps": [
+          "paperless-ngx/paperless-ngx",
+          "wger-project/wger"
+        ]
+      },
+      {
+        "name": "github.com/mikenicholson/passport-jwt",
+        "score": 3.2,
+        "packages": [
+          "passport-jwt"
+        ],
+        "apps": [
+          "advplyr/audiobookshelf",
+          "thedevs-network/kutt"
+        ]
+      },
+      {
+        "name": "github.com/motdotla/dotenv",
+        "score": 4.7,
+        "packages": [
+          "dotenv"
+        ],
+        "apps": [
+          "louislam/dockge",
+          "thedevs-network/kutt"
+        ]
+      },
+      {
+        "name": "github.com/mysqljs/sqlstring",
+        "score": 3.4,
+        "packages": [
+          "sqlstring"
+        ],
+        "apps": [
+          "louislam/dockge",
+          "louislam/uptime-kuma"
+        ]
+      },
+      {
+        "name": "github.com/omichelsen/compare-versions",
+        "score": 3.3,
+        "packages": [
+          "compare-versions"
+        ],
+        "apps": [
+          "louislam/dockge",
+          "louislam/uptime-kuma"
+        ]
+      },
+      {
+        "name": "github.com/omnilib/aiosqlite",
+        "score": 4.7,
+        "packages": [
+          "aiosqlite"
+        ],
+        "apps": [
+          "open-webui/open-webui",
+          "paperless-ngx/paperless-ngx"
+        ]
+      },
+      {
+        "name": "github.com/pahaz/sshtunnel",
+        "score": 4.2,
+        "packages": [
+          "sshtunnel"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "getredash/redash"
+        ]
+      },
+      {
+        "name": "github.com/psycopg/psycopg2",
+        "score": 4.6,
+        "packages": [
+          "psycopg2-binary"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "getredash/redash"
+        ]
+      },
+      {
+        "name": "github.com/pypa/setuptools",
+        "score": 4.7,
+        "packages": [
+          "setuptools"
+        ],
+        "apps": [
+          "ArchiveBox/ArchiveBox",
+          "paperless-ngx/paperless-ngx"
+        ]
+      },
+      {
+        "name": "github.com/python-greenlet/greenlet",
+        "score": 4.7,
+        "packages": [
+          "greenlet"
+        ],
+        "apps": [
+          "getredash/redash",
+          "wger-project/wger"
+        ]
+      },
+      {
+        "name": "github.com/python-hyper/h2",
+        "score": 4.1,
+        "packages": [
+          "h2"
+        ],
+        "apps": [
+          "mitmproxy/mitmproxy",
+          "paperless-ngx/paperless-ngx"
+        ]
+      },
+      {
+        "name": "github.com/python-hyper/wsproto",
+        "score": 3.7,
+        "packages": [
+          "wsproto"
+        ],
+        "apps": [
+          "mitmproxy/mitmproxy",
+          "open-webui/open-webui"
+        ]
+      },
+      {
+        "name": "github.com/python-openxml/python-docx",
+        "score": 2.6,
+        "packages": [
+          "python-docx"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "mealie-recipes/mealie"
+        ]
+      },
+      {
+        "name": "github.com/rbarrois/python-semanticversion",
+        "score": 3.1,
+        "packages": [
+          "semantic-version"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "saleor/saleor"
+        ]
+      },
+      {
+        "name": "github.com/samthor/fast-text-encoding",
+        "score": 3.0,
+        "packages": [
+          "fast-text-encoding"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "jellyfin/jellyfin-web"
+        ]
+      },
+      {
+        "name": "github.com/sebhildebrandt/http-graceful-shutdown",
+        "score": 3.4,
+        "packages": [
+          "http-graceful-shutdown"
+        ],
+        "apps": [
+          "louislam/dockge",
+          "louislam/uptime-kuma"
+        ]
+      },
+      {
+        "name": "github.com/selwin/python-user-agents",
+        "score": 3.0,
+        "packages": [
+          "user-agents"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "getredash/redash"
+        ]
+      },
+      {
+        "name": "github.com/sortablejs/sortable",
+        "score": 2.5,
+        "packages": [
+          "sortablejs"
+        ],
+        "apps": [
+          "jellyfin/jellyfin-web",
+          "nextcloud/server"
+        ]
+      },
+      {
+        "name": "github.com/stranger6667/css-inline",
+        "score": 4.9,
+        "packages": [
+          "css-inline"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "pretalx/pretalx"
+        ]
+      },
+      {
+        "name": "github.com/stub42/pytz",
+        "score": 4.6,
+        "packages": [
+          "pytz"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "getredash/redash"
+        ]
+      },
+      {
+        "name": "github.com/textualize/textual",
+        "score": 4.2,
+        "packages": [
+          "textual"
+        ],
+        "apps": [
+          "darrenburns/posting",
+          "tconbeer/harlequin"
+        ]
+      },
+      {
+        "name": "github.com/tkoenig89/express-static-gzip",
+        "score": 3.7,
+        "packages": [
+          "express-static-gzip"
+        ],
+        "apps": [
+          "louislam/dockge",
+          "louislam/uptime-kuma"
+        ]
+      },
+      {
+        "name": "github.com/uiri/toml",
+        "score": 4.7,
+        "packages": [
+          "toml"
+        ],
+        "apps": [
+          "ArchiveBox/ArchiveBox",
+          "PostHog/posthog"
+        ]
+      },
+      {
+        "name": "github.com/uuidjs/uuid",
+        "score": 4.3,
+        "packages": [
+          "uuid"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "SillyTavern/SillyTavern"
+        ]
+      },
+      {
+        "name": "github.com/woltapp/blurhash",
+        "score": 4.1,
+        "packages": [
+          "blurhash"
+        ],
+        "apps": [
+          "jellyfin/jellyfin-web",
+          "nextcloud/server"
+        ]
+      }
+    ],
+    "packages_with_advisories": [
+      {
+        "name": "npm:semver",
+        "versions": [
+          "5.0.3",
+          "5.7.2",
+          "6.3.1",
+          "7.3.8",
+          "7.5.4",
+          "7.6.0",
+          "7.6.2",
+          "7.6.3",
+          "7.7.1",
+          "7.7.4",
+          "7.8.5"
+        ],
+        "ids": [
+          "GHSA-c2qf-rxjj-qqgw",
+          "GHSA-rfgr-cjwv-66j6"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "MagicMirrorOrg/MagicMirror",
+          "advplyr/audiobookshelf",
+          "jellyfin/jellyfin-web",
+          "jgraph/drawio-desktop",
+          "louislam/dockge",
+          "louislam/uptime-kuma",
+          "nextcloud/server",
+          "node-red/node-red",
+          "webtorrent/webtorrent-desktop"
+        ]
+      },
+      {
+        "name": "npm:minimatch",
+        "versions": [
+          "10.2.5",
+          "10.2.6",
+          "11.0.3",
+          "3.0.8",
+          "3.1.2",
+          "5.1.6",
+          "8.0.4",
+          "9.0.9"
+        ],
+        "ids": [
+          "GHSA-23c5-xmqv-rm74",
+          "GHSA-3ppc-4f35-3m26",
+          "GHSA-7r86-cg39-jmmj",
+          "GHSA-c859-jr93-m5j4",
+          "GHSA-cf2h-pxjq-68xw",
+          "GHSA-g3hv-75wg-m249",
+          "GHSA-hqmv-qgp3-jx75"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "MagicMirrorOrg/MagicMirror",
+          "SillyTavern/SillyTavern",
+          "jellyfin/jellyfin-web",
+          "louislam/dockge",
+          "louislam/uptime-kuma",
+          "nextcloud/server",
+          "node-red/node-red",
+          "webtorrent/webtorrent-desktop"
+        ]
+      },
+      {
+        "name": "pypi:pillow",
+        "versions": [
+          "13.0.0"
+        ],
+        "ids": [
+          "GHSA-rr9w-vmjp-9cg9"
+        ],
+        "apps": [
+          "ArchiveBox/ArchiveBox",
+          "PostHog/posthog",
+          "mealie-recipes/mealie",
+          "open-webui/open-webui",
+          "paperless-ngx/paperless-ngx",
+          "pretalx/pretalx",
+          "rommapp/romm",
+          "saleor/saleor",
+          "wger-project/wger"
+        ]
+      },
+      {
+        "name": "npm:axios",
+        "versions": [
+          "0.21.4",
+          "0.27.2",
+          "0.34.0",
+          "1.20.0",
+          "1.21.0",
+          "1.21.1",
+          "1.3.4",
+          "1.6.8"
+        ],
+        "ids": [
+          "GHSA-26pv-57r2-4g6r",
+          "GHSA-35jp-ww65-95wh",
+          "GHSA-3g43-6gmg-66jw",
+          "GHSA-3p68-rc4w-qgx5",
+          "GHSA-3w6x-2g7m-8v23",
+          "GHSA-42h9-826w-cgv3",
+          "GHSA-43fc-jf86-j433",
+          "GHSA-445q-vr5w-6q77",
+          "GHSA-4hjh-wcwx-xvwj",
+          "GHSA-5c9x-8gcm-mpgx",
+          "GHSA-62hf-57xw-28j9",
+          "GHSA-6746-99mh-37fc",
+          "GHSA-6chq-wfr3-2hj9",
+          "GHSA-7q8q-rj6j-mhjq",
+          "GHSA-898c-q2cr-xwhg",
+          "GHSA-8hc4-vh64-cxmj",
+          "GHSA-9fr6-4gfg-395g",
+          "GHSA-fvcv-3m26-pcqx",
+          "GHSA-hfxv-24rg-xrqf",
+          "GHSA-j5f8-grm9-p9fc",
+          "GHSA-j8rh-479h-cp32",
+          "GHSA-jr5f-v2jv-69x6",
+          "GHSA-m7pr-hjqh-92cm",
+          "GHSA-mmx7-hfxf-jppx",
+          "GHSA-p92q-9vqr-4j8v",
+          "GHSA-pf86-5x62-jrwf",
+          "GHSA-pjwm-pj3p-43mv",
+          "GHSA-pmv8-rq9r-6j72",
+          "GHSA-pmwg-cvhr-8vh7",
+          "GHSA-q8qp-cvcw-x6jj",
+          "GHSA-vf2m-468p-8v99",
+          "GHSA-w9j2-pvgh-6h63",
+          "GHSA-wf5p-g6vw-rhxx",
+          "GHSA-xhjh-pmcv-23jw",
+          "GHSA-xx6v-rp6x-q39c"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "SillyTavern/SillyTavern",
+          "advplyr/audiobookshelf",
+          "jellyfin/jellyfin-web",
+          "louislam/uptime-kuma",
+          "nextcloud/server",
+          "node-red/node-red"
+        ]
+      },
+      {
+        "name": "npm:domutils",
+        "versions": [
+          "1.7.0",
+          "3.0.1",
+          "3.2.2"
+        ],
+        "ids": [
+          "GHSA-42h4-gpjh-8xhf",
+          "GHSA-5pwf-qwq7-cwxj",
+          "GHSA-67qx-9g9r-35qr",
+          "GHSA-f3vc-4w2g-4762",
+          "GHSA-pvqx-4ghw-x6gp",
+          "GHSA-qx47-vpjg-465w"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "MagicMirrorOrg/MagicMirror",
+          "SillyTavern/SillyTavern",
+          "advplyr/audiobookshelf",
+          "louislam/uptime-kuma",
+          "node-red/node-red"
+        ]
+      },
+      {
+        "name": "npm:tar",
+        "versions": [
+          "6.1.15",
+          "6.2.1",
+          "7.5.22",
+          "7.5.24"
+        ],
+        "ids": [
+          "GHSA-23hp-3jrh-7fpw",
+          "GHSA-25mm-r35j-6hgm",
+          "GHSA-343g-5v7x-x325",
+          "GHSA-34x7-hfp2-rc4v",
+          "GHSA-3wwj-8j6r-q339",
+          "GHSA-4pf9-5fpx-xmr6",
+          "GHSA-5qxq-cgm8-6j7r",
+          "GHSA-6wwr-g865-f46r",
+          "GHSA-72fp-85cc-g945",
+          "GHSA-7c32-79xj-j3jp",
+          "GHSA-83g3-92jg-28cx",
+          "GHSA-8qq5-rm4j-mr97",
+          "GHSA-8x88-c5mf-7j5w",
+          "GHSA-9239-v992-p74f",
+          "GHSA-98v3-7xjr-fg83",
+          "GHSA-9hmx-4f52-v64x",
+          "GHSA-9ppj-qmqm-q256",
+          "GHSA-f5x3-32g6-xq36",
+          "GHSA-ffhw-4r4q-5cwv",
+          "GHSA-gvrf-jx37-rjv5",
+          "GHSA-gvwx-54wh-qm9j",
+          "GHSA-hqgx-p3r3-2cfg",
+          "GHSA-jmj2-9c5q-vw73",
+          "GHSA-mhqm-9wj8-w7r4",
+          "GHSA-mpg7-vg3p-wc3m",
+          "GHSA-p96f-8xj2-g85p",
+          "GHSA-ph3c-p786-j4rp",
+          "GHSA-qffp-2rhf-9h96",
+          "GHSA-qv2w-fc3h-pm27",
+          "GHSA-r292-9mhp-454m",
+          "GHSA-r6q2-hw4h-h46w",
+          "GHSA-rgjp-p5j7-w36x",
+          "GHSA-vmf3-w455-68vh",
+          "GHSA-w8wr-v893-vjvp",
+          "GHSA-wpwg-r92p-fjjh",
+          "GHSA-xm6h-2993-3ch9"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "advplyr/audiobookshelf",
+          "jellyfin/jellyfin-web",
+          "louislam/dockge",
+          "louislam/uptime-kuma",
+          "node-red/node-red"
+        ]
+      },
+      {
+        "name": "pypi:sqlparse",
+        "versions": [
+          "0.5.4",
+          "0.6.0"
+        ],
+        "ids": [
+          "GHSA-3496-9g83-7v6x",
+          "GHSA-cfqr-cjx5-5jcm",
+          "GHSA-f2ff-p2ww-7p4p",
+          "GHSA-prg7-hcfm-mfcr",
+          "GHSA-pwgv-4x5q-6m9f",
+          "GHSA-xmww-55xg-h3vc",
+          "PYSEC-2026-3696",
+          "PYSEC-2026-3697",
+          "PYSEC-2026-3698",
+          "PYSEC-2026-3699",
+          "PYSEC-2026-3923"
+        ],
+        "apps": [
+          "ArchiveBox/ArchiveBox",
+          "PostHog/posthog",
+          "getredash/redash",
+          "pretalx/pretalx",
+          "saleor/saleor",
+          "sissbruecker/linkding"
+        ]
+      },
+      {
+        "name": "npm:brace-expansion",
+        "versions": [
+          "1.1.11",
+          "1.1.12",
+          "1.1.14",
+          "2.0.1",
+          "2.0.2",
+          "2.1.0"
+        ],
+        "ids": [
+          "GHSA-3jxr-9vmj-r5cp",
+          "GHSA-6j4f-fj2g-mc7p",
+          "GHSA-f886-m6hf-6m8v",
+          "GHSA-mh99-v99m-4gvg",
+          "GHSA-q2hr-2g5m-vwhr",
+          "GHSA-qhr7-859c-m2p7",
+          "GHSA-rgw5-rvv9-x895",
+          "GHSA-v6h2-p8h4-qcjw"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "advplyr/audiobookshelf",
+          "jellyfin/jellyfin-web",
+          "louislam/dockge",
+          "webtorrent/webtorrent-desktop"
+        ]
+      },
+      {
+        "name": "npm:glob",
+        "versions": [
+          "10.3.16",
+          "10.5.0",
+          "13.0.6",
+          "13.0.7",
+          "9.3.5"
+        ],
+        "ids": [
+          "GHSA-3g3m-2fjr-6pw4",
+          "GHSA-5j98-mcp5-4vw2",
+          "GHSA-qxr8-q827-836c"
+        ],
+        "apps": [
+          "SillyTavern/SillyTavern",
+          "louislam/dockge",
+          "louislam/uptime-kuma",
+          "node-red/node-red",
+          "webtorrent/webtorrent-desktop"
+        ]
+      },
+      {
+        "name": "npm:http-cache-semantics",
+        "versions": [
+          "3.8.1",
+          "4.1.1"
+        ],
+        "ids": [
+          "GHSA-f27v-pv5m-c5g6",
+          "GHSA-rc47-6667-2j5j"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "SillyTavern/SillyTavern",
+          "advplyr/audiobookshelf",
+          "louislam/dockge",
+          "webtorrent/webtorrent-desktop"
+        ]
+      },
+      {
+        "name": "npm:qs",
+        "versions": [
+          "6.11.0",
+          "6.11.2",
+          "6.13.0",
+          "6.14.4",
+          "6.16.0",
+          "6.5.3"
+        ],
+        "ids": [
+          "GHSA-4mjr-xmp4-gh2g",
+          "GHSA-6pq8-jhm2-2vcw",
+          "GHSA-6rw7-vpxm-498p",
+          "GHSA-q8mj-m7cp-5q26",
+          "GHSA-w7fw-mjwx-w883",
+          "GHSA-x5fp-wj9c-mxmx"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "MagicMirrorOrg/MagicMirror",
+          "SillyTavern/SillyTavern",
+          "advplyr/audiobookshelf",
+          "louislam/dockge"
+        ]
+      },
+      {
+        "name": "npm:ws",
+        "versions": [
+          "7.5.9",
+          "8.11.0",
+          "8.17.1",
+          "8.21.3"
+        ],
+        "ids": [
+          "GHSA-37g9-w4hg-h9qr",
+          "GHSA-3h5v-q93c-6h6q",
+          "GHSA-58qx-3vcg-4xpx",
+          "GHSA-96hv-2xvq-fx4p"
+        ],
+        "apps": [
+          "MagicMirrorOrg/MagicMirror",
+          "advplyr/audiobookshelf",
+          "louislam/dockge",
+          "louislam/uptime-kuma",
+          "webtorrent/webtorrent-desktop"
+        ]
+      },
+      {
+        "name": "npm:body-parser",
+        "versions": [
+          "1.20.1",
+          "1.20.3",
+          "2.3.0"
+        ],
+        "ids": [
+          "GHSA-27r3-jxmh-p828",
+          "GHSA-qwcr-r2fm-qrc7",
+          "GHSA-v422-hmwv-36x6"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "MagicMirrorOrg/MagicMirror",
+          "advplyr/audiobookshelf",
+          "louislam/dockge"
+        ]
+      },
+      {
+        "name": "npm:cross-spawn",
+        "versions": [
+          "5.1.0",
+          "6.0.5",
+          "7.0.3",
+          "7.0.6"
+        ],
+        "ids": [
+          "GHSA-3xgq-45jj-v275",
+          "GHSA-ghv9-86vm-4v8m",
+          "GHSA-m6qr-m48x-3xhh",
+          "GHSA-w3gc-668g-rf8f"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "MagicMirrorOrg/MagicMirror",
+          "louislam/dockge",
+          "webtorrent/webtorrent-desktop"
+        ]
+      },
+      {
+        "name": "npm:css-what",
+        "versions": [
+          "3.4.2",
+          "6.2.2"
+        ],
+        "ids": [
+          "GHSA-2xp8-p559-r942",
+          "GHSA-4x64-245j-54h4",
+          "GHSA-9j36-46c5-8qff"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "SillyTavern/SillyTavern",
+          "louislam/uptime-kuma",
+          "node-red/node-red"
+        ]
+      },
+      {
+        "name": "npm:lodash",
+        "versions": [
+          "4.17.21",
+          "4.17.23"
+        ],
+        "ids": [
+          "GHSA-f23m-r3pf-42rh",
+          "GHSA-r5fr-rjxr-66jc",
+          "GHSA-xxjr-mmjv-4gpg"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "advplyr/audiobookshelf",
+          "louislam/dockge",
+          "webtorrent/webtorrent-desktop"
+        ]
+      },
+      {
+        "name": "npm:uuid",
+        "versions": [
+          "11.1.0",
+          "3.4.0",
+          "8.3.2",
+          "9.0.1"
+        ],
+        "ids": [
+          "GHSA-w5hq-g745-h8pq"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "SillyTavern/SillyTavern",
+          "advplyr/audiobookshelf",
+          "thedevs-network/kutt"
+        ]
+      },
+      {
+        "name": "npm:@tootallnate/once",
+        "versions": [
+          "1.1.2",
+          "2.0.0"
+        ],
+        "ids": [
+          "GHSA-vpq2-c234-7xj6"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "advplyr/audiobookshelf",
+          "louislam/dockge"
+        ]
+      },
+      {
+        "name": "npm:engine.io",
+        "versions": [
+          "6.5.4",
+          "6.6.10",
+          "6.6.4"
+        ],
+        "ids": [
+          "GHSA-2gc4-cqfq-p2gv",
+          "GHSA-c8pq-854x-25q2",
+          "GHSA-gr94-w7qr-f4j3",
+          "GHSA-r635-g3xr-vw7x",
+          "GHSA-v775-f652-7rv6"
+        ],
+        "apps": [
+          "MagicMirrorOrg/MagicMirror",
+          "advplyr/audiobookshelf",
+          "louislam/dockge"
+        ]
+      },
+      {
+        "name": "npm:follow-redirects",
+        "versions": [
+          "1.15.5",
+          "1.16.0",
+          "1.16.1"
+        ],
+        "ids": [
+          "GHSA-8r9p-f939-6h3c",
+          "GHSA-cxjh-pqwp-8mfp",
+          "GHSA-mrwp-f3q8-3g9p",
+          "GHSA-q3jh-wrc6-jgq8",
+          "GHSA-r4q5-vmmm-2653"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "advplyr/audiobookshelf",
+          "jellyfin/jellyfin-web"
+        ]
+      },
+      {
+        "name": "npm:mysql2",
+        "versions": [
+          "3.12.0",
+          "3.24.6"
+        ],
+        "ids": [
+          "GHSA-3f6p-5ww8-9rcr",
+          "GHSA-f763-mv98-7rv9",
+          "GHSA-rgwj-5xj2-c3m3"
+        ],
+        "apps": [
+          "louislam/dockge",
+          "louislam/uptime-kuma",
+          "thedevs-network/kutt"
+        ]
+      },
+      {
+        "name": "npm:parse5",
+        "versions": [
+          "7.3.0"
+        ],
+        "ids": [
+          "GHSA-wp8c-jm64-5g84"
+        ],
+        "apps": [
+          "SillyTavern/SillyTavern",
+          "louislam/uptime-kuma",
+          "node-red/node-red"
+        ]
+      },
+      {
+        "name": "npm:path-to-regexp",
+        "versions": [
+          "0.1.10",
+          "0.1.12",
+          "0.1.7"
+        ],
+        "ids": [
+          "GHSA-37ch-88jc-xwx2",
+          "GHSA-9wv6-86v2-598j",
+          "GHSA-rhx6-c78j-4q9w"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "advplyr/audiobookshelf",
+          "louislam/dockge"
+        ]
+      },
+      {
+        "name": "npm:protobufjs",
+        "versions": [
+          "6.11.3",
+          "6.11.6",
+          "7.2.6",
+          "7.3.0"
+        ],
+        "ids": [
+          "GHSA-2pr8-phx7-x9h3",
+          "GHSA-66ff-xgx4-vchm",
+          "GHSA-685m-2w69-288q",
+          "GHSA-75px-5xx7-5xc7",
+          "GHSA-85hq-9rm8-3w8q",
+          "GHSA-f38q-mgvj-vph7",
+          "GHSA-fx83-v9x8-x52w",
+          "GHSA-h755-8qp9-cq85",
+          "GHSA-jggg-4jg4-v7c6",
+          "GHSA-jvwf-75h9-cwgg",
+          "GHSA-q6x5-8v7m-xcrf",
+          "GHSA-vr58-973w-rrxh",
+          "GHSA-wcpc-wj8m-hjx6",
+          "GHSA-xq3m-2v4x-88gg"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "SillyTavern/SillyTavern",
+          "webtorrent/webtorrent-desktop"
+        ]
+      },
+      {
+        "name": "npm:proxy-addr",
+        "versions": [
+          "2.0.7"
+        ],
+        "ids": [
+          "GHSA-jqcg-44mw-7w3h"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "advplyr/audiobookshelf",
+          "louislam/dockge"
+        ]
+      },
+      {
+        "name": "pypi:anyio",
+        "versions": [
+          "4.10.0",
+          "4.14.0",
+          "4.9.0"
+        ],
+        "ids": [
+          "GHSA-3w57-8xmc-8v26",
+          "GHSA-5p39-cfhj-2xmp",
+          "GHSA-82r6-8w77-94w6",
+          "PYSEC-2026-4023",
+          "PYSEC-2026-4024",
+          "PYSEC-2026-4025"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "darrenburns/posting",
+          "open-webui/open-webui"
+        ]
+      },
+      {
+        "name": "pypi:certifi",
+        "versions": [
+          "2025.8.3",
+          "2026.6.17",
+          "2026.7.22"
+        ],
+        "ids": [
+          "GHSA-6q48-6c7w-9gw2",
+          "PYSEC-2026-4320"
+        ],
+        "apps": [
+          "darrenburns/posting",
+          "getredash/redash",
+          "open-webui/open-webui"
+        ]
+      },
+      {
+        "name": "pypi:filelock",
+        "versions": [
+          "3.20.3",
+          "3.29.4",
+          "4.2.9"
+        ],
+        "ids": [
+          "GHSA-22wc-j8c9-7gxg",
+          "GHSA-386w-3w6q-9c53",
+          "GHSA-567q-5qvw-pf92",
+          "GHSA-57mc-wxv7-332q",
+          "GHSA-5qxg-3g64-7g62",
+          "GHSA-69hj-f68j-2879",
+          "GHSA-69rv-9gxw-r2jh",
+          "GHSA-6hxh-7x44-pwfg",
+          "GHSA-6w8w-m5rc-xhvp",
+          "GHSA-7mx6-8qvh-pvc4",
+          "GHSA-8f2v-28m2-26xx",
+          "GHSA-8gxc-gmm5-cjc4",
+          "GHSA-8mx5-7m5m-r77g",
+          "GHSA-9vhv-jxww-xfm5",
+          "GHSA-c7vg-7rqj-fjhq",
+          "GHSA-cwqr-hh33-gh44",
+          "GHSA-cx2x-xp53-fq3w",
+          "GHSA-f37p-fqrx-f498",
+          "GHSA-f65c-c2qh-wf3m",
+          "GHSA-fff3-xpx8-wvvv",
+          "GHSA-fmp2-7mgr-gp5h",
+          "GHSA-fq56-3cx3-fjxp",
+          "GHSA-gqj6-5294-r46r",
+          "GHSA-gvhc-qmqx-22pq",
+          "GHSA-h4mc-mqxc-5vrm",
+          "GHSA-hjx8-83j4-9x3q",
+          "GHSA-j77v-qg7h-37qr",
+          "GHSA-j8f7-rjxc-mr56",
+          "GHSA-jcf5-mpj4-xfg8",
+          "GHSA-jcqr-c9r9-vgjh",
+          "GHSA-jw9g-h6rh-jp8v",
+          "GHSA-q5j8-xrw5-8mhf",
+          "GHSA-qg3h-xpfc-449f",
+          "GHSA-qhq2-c99f-cqjv",
+          "GHSA-rfpc-qcw5-3pc4",
+          "GHSA-v4x8-3wr5-3wq8",
+          "GHSA-v72p-9mx4-gh3c",
+          "GHSA-vggp-mrgc-7g8j",
+          "GHSA-x3f4-g3q6-f985"
+        ],
+        "apps": [
+          "ArchiveBox/ArchiveBox",
+          "PostHog/posthog",
+          "open-webui/open-webui"
+        ]
+      },
+      {
+        "name": "pypi:idna",
+        "versions": [
+          "3.10"
+        ],
+        "ids": [
+          "GHSA-65pc-fj4g-8rjx",
+          "PYSEC-2026-215"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "darrenburns/posting",
+          "getredash/redash"
+        ]
+      },
+      {
+        "name": "pypi:mako",
+        "versions": [
+          "1.3.10",
+          "1.3.12",
+          "1.3.9"
+        ],
+        "ids": [
+          "GHSA-2h4p-vjrc-8xpq",
+          "GHSA-5639-2j2p-m4mx",
+          "GHSA-v92g-xgxw-vvmm",
+          "PYSEC-2026-2617",
+          "PYSEC-2026-4243",
+          "PYSEC-2026-88"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "getredash/redash",
+          "open-webui/open-webui"
+        ]
+      },
+      {
+        "name": "pypi:opentelemetry-api",
+        "versions": [
+          "1.37.0",
+          "1.44.0"
+        ],
+        "ids": [
+          "GHSA-mf5v-w3w3-f6cg",
+          "GHSA-xcq7-p3pf-p88h"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "open-webui/open-webui",
+          "saleor/saleor"
+        ]
+      },
+      {
+        "name": "pypi:orjson",
+        "versions": [
+          "3.11.9",
+          "3.13.0"
+        ],
+        "ids": [
+          "GHSA-8w9h-qcf8-jg86",
+          "GHSA-gxwc-9pfr-x84p",
+          "GHSA-x24x-6cph-g679",
+          "GHSA-xx49-6mph-j9xm",
+          "PYSEC-2026-4403",
+          "PYSEC-2026-4404",
+          "PYSEC-2026-4405",
+          "PYSEC-2026-4406"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "mealie-recipes/mealie",
+          "open-webui/open-webui"
+        ]
+      },
+      {
+        "name": "pypi:pyasn1",
+        "versions": [
+          "0.6.2",
+          "0.6.3"
+        ],
+        "ids": [
+          "GHSA-2qm8-x737-gmw5",
+          "GHSA-8ppf-4f7h-5ppj",
+          "GHSA-9m75-vc3g-4x39",
+          "GHSA-fm9c-5rcf-2q5p",
+          "GHSA-hm4w-wwcw-mr6r",
+          "GHSA-jr27-m4p2-rc6r",
+          "GHSA-m4p7-r5rc-7g4j",
+          "GHSA-mm57-4v3p-rchx",
+          "PYSEC-2026-2263",
+          "PYSEC-2026-3455",
+          "PYSEC-2026-3456",
+          "PYSEC-2026-3457"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "mitmproxy/mitmproxy",
+          "open-webui/open-webui"
+        ]
+      },
+      {
+        "name": "pypi:setuptools",
+        "versions": [
+          "75.3.2",
+          "80.9.0",
+          "81.0.0"
+        ],
+        "ids": [
+          "GHSA-5rjg-fvgr-3xxf",
+          "GHSA-h35f-9h28-mq5c",
+          "GHSA-xmj3-9gf7-h52w",
+          "PYSEC-2025-49",
+          "PYSEC-2026-3447"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "getredash/redash",
+          "open-webui/open-webui"
+        ]
+      },
+      {
+        "name": "npm:@protobufjs/utf8",
+        "versions": [
+          "1.1.0"
+        ],
+        "ids": [
+          "GHSA-q6x5-8v7m-xcrf"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "webtorrent/webtorrent-desktop"
+        ]
+      },
+      {
+        "name": "npm:@xmldom/xmldom",
+        "versions": [
+          "0.7.9",
+          "0.8.13",
+          "0.9.5"
+        ],
+        "ids": [
+          "GHSA-27p8-2357-5qqv",
+          "GHSA-2v35-w6hq-6mfw",
+          "GHSA-3px3-54cx-rmw9",
+          "GHSA-4w3w-2rp5-g8jm",
+          "GHSA-6gmq-8vp8-gcm6",
+          "GHSA-6h8r-xr42-gp59",
+          "GHSA-6mj3-qw4j-hgrw",
+          "GHSA-8344-3jmq-59r6",
+          "GHSA-93r5-fhx6-vmg9",
+          "GHSA-965w-775f-mr7g",
+          "GHSA-c7q8-3ch8-vqpv",
+          "GHSA-f6ww-3ggp-fr8h",
+          "GHSA-g53g-w8rj-fmg7",
+          "GHSA-j759-j44w-7fr8",
+          "GHSA-w2rr-34g9-rvrj",
+          "GHSA-wh4c-j3r5-mjhp",
+          "GHSA-x4fp-j954-r2f4",
+          "GHSA-x6wf-f3px-wcqx"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "jellyfin/jellyfin-web"
+        ]
+      },
+      {
+        "name": "npm:braces",
+        "versions": [
+          "2.3.2",
+          "3.0.2"
+        ],
+        "ids": [
+          "GHSA-grv7-fg5c-xmjg"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "webtorrent/webtorrent-desktop"
+        ]
+      },
+      {
+        "name": "npm:cron-parser",
+        "versions": [
+          "4.9.0"
+        ],
+        "ids": [
+          "GHSA-r9w7-75q6-r884"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "thedevs-network/kutt"
+        ]
+      },
+      {
+        "name": "npm:electron",
+        "versions": [
+          "27.3.11",
+          "44.4.5"
+        ],
+        "ids": [
+          "GHSA-2p8c-gr87-2676",
+          "GHSA-3c8v-cfp5-9885",
+          "GHSA-3qxv-5xgr-q7w9",
+          "GHSA-4f78-qhmw-8j8m",
+          "GHSA-4p4r-m79c-wq3v",
+          "GHSA-532v-xpq5-8h95",
+          "GHSA-5c9j-mhmv-5xgx",
+          "GHSA-5rqw-r77c-jp79",
+          "GHSA-6r2x-8pq8-9489",
+          "GHSA-8337-3p73-46f4",
+          "GHSA-9899-m83m-qhpj",
+          "GHSA-98mx-cjp9-gchm",
+          "GHSA-997q-gvvc-jwmx",
+          "GHSA-9f4c-93c8-jc8g",
+          "GHSA-9pf5-hg6p-4pwp",
+          "GHSA-9qh4-3jw8-366w",
+          "GHSA-9w97-2464-8783",
+          "GHSA-9wfr-w7mm-pc7f",
+          "GHSA-f2r8-jv7c-xqmp",
+          "GHSA-f37v-82c4-4x64",
+          "GHSA-f3pv-wv63-48x8",
+          "GHSA-ff2p-hmqr-hxm4",
+          "GHSA-fw47-9c62-h3vw",
+          "GHSA-gr2m-v5gq-v685",
+          "GHSA-h3v5-h239-pg29",
+          "GHSA-h7rp-cf8h-j98x",
+          "GHSA-hq2x-r82h-9wj4",
+          "GHSA-j84w-jfhq-vhvj",
+          "GHSA-jfqx-fxh3-c62j",
+          "GHSA-jjp3-mq3x-295m",
+          "GHSA-jm7p-cc5g-qwxx",
+          "GHSA-jr5w-w6x2-84p9",
+          "GHSA-m55f-7gqj-fr98",
+          "GHSA-mwmh-mq4g-g6gr",
+          "GHSA-p2rr-rvmm-c5fp",
+          "GHSA-pfmc-3mgc-p6fp",
+          "GHSA-r5p7-gp4j-qhrx",
+          "GHSA-v3j7-r9gq-3gjw",
+          "GHSA-v64r-4m7r-3mvq",
+          "GHSA-v93f-fgjr-hjrj",
+          "GHSA-vmqv-hx8q-j7mg",
+          "GHSA-vv43-5jgx-7qv8",
+          "GHSA-x562-297c-g43g",
+          "GHSA-x8rc-wpg4-grpf",
+          "GHSA-xj5x-m3f3-5x3h",
+          "GHSA-xwr5-m59h-vwqr"
+        ],
+        "apps": [
+          "MagicMirrorOrg/MagicMirror",
+          "webtorrent/webtorrent-desktop"
+        ]
+      },
+      {
+        "name": "npm:es5-ext",
+        "versions": [
+          "0.10.53",
+          "0.10.62"
+        ],
+        "ids": [
+          "GHSA-4gmj-3p3h-gm8h"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "jellyfin/jellyfin-web"
+        ]
+      },
+      {
+        "name": "npm:fast-xml-parser",
+        "versions": [
+          "4.4.1",
+          "5.8.0"
+        ],
+        "ids": [
+          "GHSA-474x-hrwr-fgx4",
+          "GHSA-7cfw-w2rf-f3jc",
+          "GHSA-8gc5-j5rx-235r",
+          "GHSA-fj3w-jwp8-x2g3",
+          "GHSA-gh4j-gqv2-49f6",
+          "GHSA-jmr7-xgp7-cmfj",
+          "GHSA-jp2q-39xq-3w4g",
+          "GHSA-m7jm-9gc2-mpf2"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "louislam/uptime-kuma"
+        ]
+      },
+      {
+        "name": "npm:file-type",
+        "versions": [
+          "16.5.4"
+        ],
+        "ids": [
+          "GHSA-5v7r-6r5c-r473"
+        ],
+        "apps": [
+          "SillyTavern/SillyTavern",
+          "webtorrent/webtorrent-desktop"
+        ]
+      },
+      {
+        "name": "npm:form-data",
+        "versions": [
+          "2.3.3",
+          "2.5.1",
+          "4.0.0"
+        ],
+        "ids": [
+          "GHSA-fjxv-7rqg-78g4",
+          "GHSA-hmw2-7cc7-3qxx"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "advplyr/audiobookshelf"
+        ]
+      },
+      {
+        "name": "npm:ip",
+        "versions": [
+          "1.1.5",
+          "2.0.0"
+        ],
+        "ids": [
+          "GHSA-2p57-rm9w-gvfp",
+          "GHSA-78xj-cgh5-2h22"
+        ],
+        "apps": [
+          "advplyr/audiobookshelf",
+          "webtorrent/webtorrent-desktop"
+        ]
+      },
+      {
+        "name": "npm:jose",
+        "versions": [
+          "2.0.6",
+          "4.15.4"
+        ],
+        "ids": [
+          "GHSA-hhhv-q57g-882q"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "advplyr/audiobookshelf"
+        ]
+      },
+      {
+        "name": "npm:moment",
+        "versions": [
+          "2.29.4",
+          "2.30.1"
+        ],
+        "ids": [
+          "GHSA-4p3w-j4w9-5jqw"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "advplyr/audiobookshelf"
+        ]
+      },
+      {
+        "name": "npm:mongodb",
+        "versions": [
+          "4.17.2",
+          "6.20.0"
+        ],
+        "ids": [
+          "GHSA-77w5-j825-v4qm",
+          "GHSA-c5cf-gf4q-92vj",
+          "GHSA-qmhq-mh7j-xr7c"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "louislam/uptime-kuma"
+        ]
+      },
+      {
+        "name": "npm:picomatch",
+        "versions": [
+          "2.3.1"
+        ],
+        "ids": [
+          "GHSA-3v7f-55p6-f55p",
+          "GHSA-c2c7-rcm5-vvqj"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "webtorrent/webtorrent-desktop"
+        ]
+      },
+      {
+        "name": "npm:socket.io-parser",
+        "versions": [
+          "4.2.4",
+          "4.2.6"
+        ],
+        "ids": [
+          "GHSA-2m8v-j782-fhvr",
+          "GHSA-677m-j7p3-52f9"
+        ],
+        "apps": [
+          "advplyr/audiobookshelf",
+          "louislam/dockge"
+        ]
+      },
+      {
+        "name": "npm:tar-fs",
+        "versions": [
+          "2.1.2",
+          "2.1.3"
+        ],
+        "ids": [
+          "GHSA-8cj5-5rvv-wf4v",
+          "GHSA-vj76-c3g6-qr5v"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "advplyr/audiobookshelf"
+        ]
+      },
+      {
+        "name": "npm:tmp",
+        "versions": [
+          "0.0.33",
+          "0.2.1"
+        ],
+        "ids": [
+          "GHSA-52f5-9888-hmc6",
+          "GHSA-ph9p-34f9-6g65"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "webtorrent/webtorrent-desktop"
+        ]
+      },
+      {
+        "name": "npm:trim-newlines",
+        "versions": [
+          "1.0.0"
+        ],
+        "ids": [
+          "GHSA-7p7h-4mm5-852v"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "webtorrent/webtorrent-desktop"
+        ]
+      },
+      {
+        "name": "npm:validator",
+        "versions": [
+          "10.11.0",
+          "13.11.0",
+          "13.9.0"
+        ],
+        "ids": [
+          "GHSA-9965-vmph-33xx",
+          "GHSA-qgmg-gppg-76g5",
+          "GHSA-vghf-hv5q-vc2g"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "advplyr/audiobookshelf"
+        ]
+      },
+      {
+        "name": "npm:xml2js",
+        "versions": [
+          "0.4.23",
+          "0.4.4"
+        ],
+        "ids": [
+          "GHSA-776f-qx25-q3cc"
+        ],
+        "apps": [
+          "HabitRPG/habitica",
+          "webtorrent/webtorrent-desktop"
+        ]
+      },
+      {
+        "name": "npm:yaml",
+        "versions": [
+          "1.10.2",
+          "2.3.4"
+        ],
+        "ids": [
+          "GHSA-48c2-rrv3-qjmp"
+        ],
+        "apps": [
+          "jellyfin/jellyfin-web",
+          "louislam/dockge"
+        ]
+      },
+      {
+        "name": "pypi:cryptography",
+        "versions": [
+          "46.0.7",
+          "48.0.1"
+        ],
+        "ids": [
+          "GHSA-537c-gmf6-5ccf",
+          "GHSA-g6cj-pr64-35w5",
+          "GHSA-jwv3-5hgf-82ww",
+          "GHSA-m2h6-j472-rp4c",
+          "PYSEC-2026-3552",
+          "PYSEC-2026-3553",
+          "PYSEC-2026-3554"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "open-webui/open-webui"
+        ]
+      },
+      {
+        "name": "pypi:dnspython",
+        "versions": [
+          "2.8.0"
+        ],
+        "ids": [
+          "GHSA-45c3-73f7-pv4m",
+          "GHSA-vvf4-9x63-8xvv"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "getredash/redash"
+        ]
+      },
+      {
+        "name": "pypi:fsspec",
+        "versions": [
+          "2025.3.0",
+          "2026.1.0"
+        ],
+        "ids": [
+          "GHSA-27vj-qcqg-25rc",
+          "PYSEC-2026-4217"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "open-webui/open-webui"
+        ]
+      },
+      {
+        "name": "pypi:h2",
+        "versions": [
+          "4.3.0"
+        ],
+        "ids": [
+          "GHSA-6hr6-w5qg-qmwg",
+          "PYSEC-2026-3628"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "open-webui/open-webui"
+        ]
+      },
+      {
+        "name": "pypi:hpack",
+        "versions": [
+          "4.1.0"
+        ],
+        "ids": [
+          "GHSA-8v8h-hg4w-mvq2",
+          "PYSEC-2026-4053"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "open-webui/open-webui"
+        ]
+      },
+      {
+        "name": "pypi:multidict",
+        "versions": [
+          "6.7.1",
+          "6.8.0"
+        ],
+        "ids": [
+          "GHSA-54p9-h82j-f925",
+          "PYSEC-2026-4244"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "open-webui/open-webui"
+        ]
+      },
+      {
+        "name": "pypi:oauthlib",
+        "versions": [
+          "3.3.1"
+        ],
+        "ids": [
+          "GHSA-3jp2-3mrg-2vxc",
+          "GHSA-7984-qgvg-3j9c",
+          "GHSA-hj66-6f7g-4r5v",
+          "GHSA-xpv3-w29h-x7cv",
+          "PYSEC-2026-4113",
+          "PYSEC-2026-4114"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "open-webui/open-webui"
+        ]
+      },
+      {
+        "name": "pypi:paramiko",
+        "versions": [
+          "3.5.1"
+        ],
+        "ids": [
+          "GHSA-r374-rxx8-8654",
+          "PYSEC-2026-2858"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "getredash/redash"
+        ]
+      },
+      {
+        "name": "pypi:semver",
+        "versions": [
+          "3.0.4",
+          "3.1.0"
+        ],
+        "ids": [
+          "GHSA-3qgw-g8j9-rcg4"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "getredash/redash"
+        ]
+      },
+      {
+        "name": "pypi:soupsieve",
+        "versions": [
+          "2.7",
+          "2.8.4"
+        ],
+        "ids": [
+          "GHSA-2wc2-fm75-p42x",
+          "GHSA-4j63-6c4x-wfg4",
+          "GHSA-6655-6qjp-jx7x",
+          "GHSA-7g44-g9rc-x53w",
+          "GHSA-836r-79rf-4m37",
+          "GHSA-gjv8-xp57-g29c",
+          "GHSA-j934-xhv5-fg8f",
+          "GHSA-mmhr-3c5m-f64f",
+          "PYSEC-2026-3071",
+          "PYSEC-2026-3072",
+          "PYSEC-2026-4170",
+          "PYSEC-2026-4171"
+        ],
+        "apps": [
+          "PostHog/posthog",
+          "open-webui/open-webui"
+        ]
+      },
+      {
+        "name": "pypi:transformers",
+        "versions": [
+          "5.13.1",
+          "5.5.4"
+        ],
+        "ids": [
+          "GHSA-p9cj-vqc4-6qf6",
+          "GHSA-x9r9-c232-4q39",
+          "GHSA-xrqw-3rrv-vx5w",
+          "PYSEC-2026-3929",
+          "PYSEC-2026-4174"
+        ],
+        "apps": [
+          "open-webui/open-webui",
+          "paperless-ngx/paperless-ngx"
+        ]
+      }
+    ]
+  },
+  "run_gaps": [],
+  "scores_recomputed": 742,
+  "scores_not_reproduced": [],
+  "failed_requests": 0
+}

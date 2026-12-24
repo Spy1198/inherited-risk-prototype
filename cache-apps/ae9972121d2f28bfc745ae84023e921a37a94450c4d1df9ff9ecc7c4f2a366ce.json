@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fjsdelivr%2Fglobalping-typescript", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/jsdelivr/globalping-typescript"}, "openIssuesCount": 0, "starsCount": 6, "forksCount": 2, "license": "MIT", "description": "The official TS/JS client for the Globalping API", "homepage": ""}}

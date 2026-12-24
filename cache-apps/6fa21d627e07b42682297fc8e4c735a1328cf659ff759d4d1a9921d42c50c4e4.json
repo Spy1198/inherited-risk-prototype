@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fsindresorhus%2Funlimited-timeout", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/sindresorhus/unlimited-timeout"}, "openIssuesCount": 0, "starsCount": 48, "forksCount": 4, "license": "MIT", "description": "setTimeout and setInterval that work with delays longer than 24.8 days", "homepage": ""}}

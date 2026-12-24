@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fmodal-labs%2Fmodal-client", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/modal-labs/modal-client"}, "openIssuesCount": 32, "starsCount": 546, "forksCount": 161, "license": "Apache-2.0", "description": "SDK libraries for Modal", "homepage": "https://modal.com/docs"}}

@@ -1,0 +1,42 @@
+{
+  "criteria": [
+    "An application people run, not a library or framework",
+    "Public GitHub repository with a uv.lock or package-lock.json (v2 or v3) at its root, so the exact shipped versions are known",
+    "A range of purposes, to avoid thirty apps built on the same stack",
+    "Half Python, half npm",
+    "Chosen by hand, before looking up any score or advisory for them: the first 10 on 23 Dec 2026, the other 20 on 24 Dec 2026 (after seeing results for the first 10). A convenience sample, not a random one",
+    "zulip/zulip was picked but replaced by PostHog/posthog: its lockfile keeps the runtime packages in a dependency group, which the reader doesn't cover"
+  ],
+  "apps": [
+    {"repo": "paperless-ngx/paperless-ngx", "purpose": "document archive", "commit": "c4b1c264c9e68609b7550378259f257a07f64c1f", "lockfile": "uv.lock"},
+    {"repo": "mealie-recipes/mealie", "purpose": "recipe manager", "commit": "8dc0bd1c5f23de0b0d6ac0662f693e2f49197599", "lockfile": "uv.lock"},
+    {"repo": "sissbruecker/linkding", "purpose": "bookmark manager", "commit": "33a9c58f57225a81d820ebd47bae653264fcbc59", "lockfile": "uv.lock"},
+    {"repo": "wger-project/wger", "purpose": "workout tracker", "commit": "d4ce46b9e8ea22bddc4173e06c246b31abed52c3", "lockfile": "uv.lock"},
+    {"repo": "darrenburns/posting", "purpose": "terminal API client", "commit": "0ce7d887c90a02c24562bc9650add5037e393029", "lockfile": "uv.lock"},
+    {"repo": "louislam/uptime-kuma", "purpose": "uptime monitor", "commit": "fd85f261cc8704c6c0553747c4bc79caa5ac2fe6", "lockfile": "package-lock.json"},
+    {"repo": "advplyr/audiobookshelf", "purpose": "audiobook server", "commit": "a77c777f792148efb6cca180c3dae3c80e61677b", "lockfile": "package-lock.json"},
+    {"repo": "thedevs-network/kutt", "purpose": "link shortener", "commit": "d29825d2eed1db60df30443a092d3dcf3c551901", "lockfile": "package-lock.json"},
+    {"repo": "MagicMirrorOrg/MagicMirror", "purpose": "smart mirror display", "commit": "f138f5b690ceab6450f55c852ac81d268363f563", "lockfile": "package-lock.json"},
+    {"repo": "jgraph/drawio-desktop", "purpose": "desktop diagram editor", "commit": "144bbc6a186a0126f0cfa0b62ceda6a97a7f1815", "lockfile": "package-lock.json"},
+    {"repo": "open-webui/open-webui", "purpose": "AI chat interface", "commit": "8f8ff29b4c6e869049ccc915b2d73ab5ff3f03d4", "lockfile": "uv.lock"},
+    {"repo": "pretalx/pretalx", "purpose": "conference planning", "commit": "4df507af0960c244b99fcb388c20e799cf01e7bb", "lockfile": "uv.lock"},
+    {"repo": "rommapp/romm", "purpose": "game library", "commit": "741cea06efe33907bedf83cfa4bdc45f1d609cbe", "lockfile": "uv.lock"},
+    {"repo": "tconbeer/harlequin", "purpose": "terminal SQL editor", "commit": "96c2b011247b1a9a011b21c3cb7afe9e358353e5", "lockfile": "uv.lock"},
+    {"repo": "ArchiveBox/ArchiveBox", "purpose": "web archive", "commit": "61bff671f8e9bcc7c582a3969d6020928738e78e", "lockfile": "uv.lock"},
+    {"repo": "mitmproxy/mitmproxy", "purpose": "traffic inspector", "commit": "484d8a5b4f1354834435fcb6cb57e81d542a9e98", "lockfile": "uv.lock"},
+    {"repo": "beetbox/beets", "purpose": "music library", "commit": "c7422d1933b294f9d39ebd19ed47cc201473be1d", "lockfile": "uv.lock"},
+    {"repo": "getredash/redash", "purpose": "data dashboards", "commit": "4b6a2fad4c304960cc3a3c97d38184a86f6335fc", "lockfile": "uv.lock"},
+    {"repo": "PostHog/posthog", "purpose": "product analytics", "commit": "91bf421c3992a75773e7b2a5194978f76b57fa22", "lockfile": "uv.lock"},
+    {"repo": "saleor/saleor", "purpose": "online shop backend", "commit": "30e96205b5ec2045a8f298aea62f831a296eecfe", "lockfile": "uv.lock"},
+    {"repo": "node-red/node-red", "purpose": "automation editor", "commit": "3d7a7c4b7432a52189bce4fc53fbdd8b8e281252", "lockfile": "package-lock.json"},
+    {"repo": "jellyfin/jellyfin-web", "purpose": "media server web client", "commit": "447b302d1ca15a2d3a0d1bfca7ac97eda37ddd02", "lockfile": "package-lock.json"},
+    {"repo": "wekan/wekan", "purpose": "kanban board", "commit": "9a56c5b2f67ccbe0a2b5a763a39979c8245258f5", "lockfile": "package-lock.json"},
+    {"repo": "homebridge/homebridge", "purpose": "smart home bridge", "commit": "c6675469c22832557c05e0570dea3ff690a18bbc", "lockfile": "package-lock.json"},
+    {"repo": "alextselegidis/easyappointments", "purpose": "appointment booking", "commit": "b81e68d732db079dea595b3a94cdb3ad2420c340", "lockfile": "package-lock.json"},
+    {"repo": "HabitRPG/habitica", "purpose": "habit tracker", "commit": "cf2457b35e3102af31e25ec55dffef6862238d5b", "lockfile": "package-lock.json"},
+    {"repo": "SillyTavern/SillyTavern", "purpose": "chat front end for language models", "commit": "591f1ebe607ef8939317be695b4c6235b98ae4fc", "lockfile": "package-lock.json"},
+    {"repo": "webtorrent/webtorrent-desktop", "purpose": "torrent client", "commit": "6b671e8dfccf092ed49ae2a8cc2d171e1c6eec3b", "lockfile": "package-lock.json"},
+    {"repo": "nextcloud/server", "purpose": "file sync server", "commit": "44203b7228cc9eb44ba304ed739068aee8457def", "lockfile": "package-lock.json"},
+    {"repo": "louislam/dockge", "purpose": "container manager", "commit": "0329dabb5003f206d4fd9f7403a6af26d7138497", "lockfile": "package-lock.json"}
+  ]
+}

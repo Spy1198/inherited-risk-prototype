@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fterricain%2Faioboto3", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/terricain/aioboto3"}, "openIssuesCount": 26, "starsCount": 1001, "forksCount": 100, "license": "Apache-2.0", "description": "Wrapper to use boto3 resources with the aiobotocore async backend", "homepage": ""}}

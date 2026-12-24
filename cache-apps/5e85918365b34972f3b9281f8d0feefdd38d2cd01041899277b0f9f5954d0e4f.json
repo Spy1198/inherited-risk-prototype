@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fsaml-toolkits%2Fpython3-saml", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/saml-toolkits/python3-saml"}, "openIssuesCount": 55, "starsCount": 759, "forksCount": 307, "license": "MIT", "description": "", "homepage": ""}}

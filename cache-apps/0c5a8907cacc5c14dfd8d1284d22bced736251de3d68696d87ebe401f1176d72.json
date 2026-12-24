@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fpanva%2Fopenid-client", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/panva/openid-client"}, "openIssuesCount": 0, "starsCount": 2458, "forksCount": 408, "license": "MIT", "description": "OAuth 2 / OpenID Connect Client API for JavaScript Runtimes", "homepage": ""}}

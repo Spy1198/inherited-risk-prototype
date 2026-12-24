@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fraphaelm%2Fdjango-scopes", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/raphaelm/django-scopes"}, "openIssuesCount": 13, "starsCount": 262, "forksCount": 16, "license": "Apache-2.0", "description": "Safely separate multiple tenants in a Django database", "homepage": ""}}

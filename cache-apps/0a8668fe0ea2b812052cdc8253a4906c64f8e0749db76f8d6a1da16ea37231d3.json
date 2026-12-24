@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fkludex%2Fuvicorn", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/kludex/uvicorn"}, "openIssuesCount": 106, "starsCount": 11223, "forksCount": 1117, "license": "BSD-3-Clause", "description": "An ASGI web server, for Python. \ud83e\udd84", "homepage": "https://uvicorn.dev"}}

@@ -1,0 +1,32 @@
+| App | Kind | Own score | Median dependency | Dependencies below the app | Below 5 | No Scorecard | Runtime packages | With advisories |
+|---|---|---|---|---|---|---|---|---|
+| saleor/saleor | Python | 8.2 | 6.45 | 48 of 62 | 23 | 10 | 147 | 3 |
+| mealie-recipes/mealie | Python | 7.7 | 5.7 | 29 of 35 | 10 | 13 | 111 | 2 |
+| rommapp/romm | Python | 7.7 | 6.2 | 26 of 34 | 4 | 13 | 122 | 2 |
+| homebridge/homebridge | npm | 6.9 | 5.3 | 5 of 7 | 3 | 2 | 51 | 0 |
+| nextcloud/server | npm | 6.8 | 4.7 | 16 of 21 | 11 | 18 | 415 | 4 |
+| open-webui/open-webui | Python | 6.5 | 5.8 | 37 of 58 | 17 | 21 | 248 | 25 |
+| jellyfin/jellyfin-web | npm | 6.4 | 3.8 | 34 of 44 | 27 | 16 | 357 | 14 |
+| MagicMirrorOrg/MagicMirror | npm | 6.4 | 5.6 | 13 of 19 | 6 | 5 | 221 | 12 |
+| paperless-ngx/paperless-ngx | Python | 6.4 | 5.55 | 30 of 48 | 20 | 18 | 194 | 2 |
+| beetbox/beets | Python | 6.1 | 6.4 | 6 of 12 | 4 | 2 | 21 | 0 |
+| louislam/uptime-kuma | npm | 6.0 | 5.2 | 50 of 72 | 32 | 16 | 551 | 15 |
+| mitmproxy/mitmproxy | Python | 5.9 | 5.95 | 10 of 22 | 9 | 4 | 45 | 2 |
+| node-red/node-red | npm | 5.8 | 4.8 | 38 of 56 | 29 | 1 | 411 | 10 |
+| getredash/redash | Python | 5.7 | 5.2 | 33 of 55 | 23 | 13 | 104 | 12 |
+| SillyTavern/SillyTavern | npm | 5.7 | 4.7 | 43 of 63 | 34 | 33 | 614 | 14 |
+| ArchiveBox/ArchiveBox | Python | 5.5 | 5.05 | 20 of 34 | 17 | 10 | 121 | 3 |
+| HabitRPG/habitica | npm | 5.4 | 4.5 | 38 of 69 | 36 | 1 | 1455 | 89 |
+| advplyr/audiobookshelf | npm | 5.3 | 5.6 | 9 of 19 | 9 | 1 | 253 | 34 |
+| wger-project/wger | Python | 5.3 | 4.8 | 17 of 32 | 17 | 7 | 99 | 2 |
+| darrenburns/posting | Python | 4.7 | 5.9 | 2 of 8 | 2 | 5 | 52 | 7 |
+| jgraph/drawio-desktop | npm | 4.7 | 3.9 | 5 of 8 | 5 | 1 | 80 | 1 |
+| sissbruecker/linkding | Python | 4.6 | 4.55 | 5 of 10 | 6 | 2 | 28 | 1 |
+| wekan/wekan | npm | 4.6 | 5 | 25 of 55 | 27 | 9 | 599 | 0 |
+| pretalx/pretalx | Python | 4.4 | 4.7 | 11 of 29 | 17 | 4 | 61 | 2 |
+| webtorrent/webtorrent-desktop | npm | 4.4 | 3.2 | 22 of 37 | 25 | 0 | 567 | 33 |
+| alextselegidis/easyappointments | npm | 4.3 | 3.8 | 8 of 14 | 11 | 0 | 21 | 0 |
+| louislam/dockge | npm | 3.9 | 4.5 | 10 of 24 | 15 | 5 | 473 | 22 |
+| tconbeer/harlequin | Python | 3.8 | 5.2 | 1 of 11 | 5 | 7 | 47 | 0 |
+| thedevs-network/kutt | npm | 3.8 | 5.7 | 6 of 29 | 13 | 3 | 243 | 4 |
+| PostHog/posthog | Python | 3.7 | 5.8 | 20 of 160 | 49 | 45 | 459 | 42 |

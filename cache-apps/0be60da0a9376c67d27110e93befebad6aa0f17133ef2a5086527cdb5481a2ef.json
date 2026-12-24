@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fadvplyr%2Faudiobookshelf", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/advplyr/audiobookshelf"}, "openIssuesCount": 1351, "starsCount": 15348, "forksCount": 1340, "license": "GPL-3.0", "description": "Self-hosted audiobook and podcast server", "homepage": "https://audiobookshelf.org"}}

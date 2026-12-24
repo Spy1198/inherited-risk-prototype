@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Flouislam%2Fnode-sqlite3", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/louislam/node-sqlite3"}, "openIssuesCount": 4, "starsCount": 11, "forksCount": 8, "license": "BSD-3-Clause", "description": "node-sqlite3 fork with CentOS 7 support", "homepage": ""}}

@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fsystran%2Ffaster-whisper", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/systran/faster-whisper"}, "openIssuesCount": 49, "starsCount": 27511, "forksCount": 2398, "license": "MIT", "description": "Faster Whisper transcription with CTranslate2", "homepage": ""}}

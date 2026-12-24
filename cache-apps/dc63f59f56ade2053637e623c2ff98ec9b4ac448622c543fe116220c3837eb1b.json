@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fkludex%2Fstarlette", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/kludex/starlette"}, "openIssuesCount": 33, "starsCount": 12853, "forksCount": 1501, "license": "BSD-3-Clause", "description": "The little ASGI framework that shines. \ud83c\udf1f", "homepage": "https://starlette.dev"}}

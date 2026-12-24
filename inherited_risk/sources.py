@@ -17,7 +17,12 @@ DEPSDEV = "https://api.deps.dev/v3"
 SCORECARD = "https://api.securityscorecards.dev/projects"
 OSV_BATCH = "https://api.osv.dev/v1/querybatch"
 
-GITHUB_URL = re.compile(r"^https?://(?:www\.)?github\.com/([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+?)(?:\.git)?/?$")
+# npm metadata also uses git+https://, git+ssh://git@, git:// and /tree/... links.
+GITHUB_URL = re.compile(
+    r"^(?:git\+)?(?:https?|ssh|git)://(?:git@)?(?:www\.)?github\.com/"
+    r"([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+?)(?:\.git)?(?:/tree/[^#]*)?/?(?:#.*)?$"
+)
+OSV_ECOSYSTEM = {"pypi": "PyPI", "npm": "npm"}
 
 
 def _q(s: str) -> str:
@@ -91,8 +96,8 @@ class VersionInfo:
     gaps: list[str]
 
 
-def version_info(client: Client, name: str, version: str) -> VersionInfo:
-    r = client.get(f"{DEPSDEV}/systems/pypi/packages/{_q(name)}/versions/{_q(version)}")
+def version_info(client: Client, name: str, version: str, system: str = "pypi") -> VersionInfo:
+    r = client.get(f"{DEPSDEV}/systems/{system}/packages/{_q(name)}/versions/{_q(version)}")
     if r.status != 200 or not r.body:
         return VersionInfo(None, "none", [], [f"deps.dev version lookup failed (HTTP {r.status})"])
     advisories = [a.get("id", "") for a in r.body.get("advisoryKeys") or []]
@@ -122,11 +127,16 @@ class Scorecard:
     source: str  # "scorecard-api", "scorecard-api-lowercase", "deps.dev" or "none"
     low_checks: list[str]
     gaps: list[str]
+    checks: dict[str, int] = field(default_factory=dict)  # every check's score; -1 means no result
 
 
 def _low_checks(checks: list[dict], low: int) -> list[str]:
     """Checks scoring 0..low. A score of -1 means the check could not run, so it is not "low"."""
     return sorted(c["name"] for c in checks if c.get("score") is not None and 0 <= c["score"] <= low)
+
+
+def _all_checks(checks: list[dict]) -> dict[str, int]:
+    return {c["name"]: c["score"] for c in checks if c.get("score") is not None}
 
 
 def scorecard(client: Client, repo: str | None, low: int = 3) -> Scorecard:
@@ -139,26 +149,34 @@ def scorecard(client: Client, repo: str | None, low: int = 3) -> Scorecard:
     for rid, source in tries:
         r = client.get(f"{SCORECARD}/{rid}")
         if r.status == 200 and r.body and r.body.get("score") is not None:
-            checks = _low_checks(r.body.get("checks", []), low)
-            return Scorecard(float(r.body["score"]), r.body.get("date"), source, checks, gaps)
+            raw = r.body.get("checks", [])
+            return Scorecard(
+                float(r.body["score"]), r.body.get("date"), source, _low_checks(raw, low), gaps, _all_checks(raw)
+            )
         gaps.append(f"Scorecard API: HTTP {r.status} for {rid}")
     # Fall back to deps.dev's copy, which can be months older.
     r = client.get(f"{DEPSDEV}/projects/{_q(repo.lower())}")
     sc = (r.body or {}).get("scorecard") if r.status == 200 else None
     if sc and sc.get("overallScore") is not None:
         date = (sc.get("date") or "")[:10] or None
-        return Scorecard(float(sc["overallScore"]), date, "deps.dev", _low_checks(sc.get("checks", []), low), gaps)
+        raw = sc.get("checks", [])
+        return Scorecard(
+            float(sc["overallScore"]), date, "deps.dev", _low_checks(raw, low), gaps, _all_checks(raw)
+        )
     gaps.append("no Scorecard result in deps.dev either")
     return Scorecard(None, None, "none", [], gaps)
 
 
-def osv_batch(client: Client, packages: list[tuple[str, str]]) -> tuple[dict[tuple[str, str], list[str]], list[str]]:
+def osv_batch(
+    client: Client, packages: list[tuple[str, str]], system: str = "pypi"
+) -> tuple[dict[tuple[str, str], list[str]], list[str]]:
     """OSV ids per (name, version), from one /v1/querybatch call per 500 packages."""
     out: dict[tuple[str, str], list[str]] = {}
     gaps: list[str] = []
+    ecosystem = OSV_ECOSYSTEM[system]
     for i in range(0, len(packages), 500):
         chunk = packages[i : i + 500]
-        payload = {"queries": [{"package": {"name": n, "ecosystem": "PyPI"}, "version": v} for n, v in chunk]}
+        payload = {"queries": [{"package": {"name": n, "ecosystem": ecosystem}, "version": v} for n, v in chunk]}
         r = client.post(OSV_BATCH, payload)
         if r.status != 200 or not r.body:
             gaps.append(f"OSV querybatch failed (HTTP {r.status}) for {len(chunk)} packages")

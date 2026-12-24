@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Frommapp%2Fromm", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/rommapp/romm"}, "openIssuesCount": 205, "starsCount": 14660, "forksCount": 826, "license": "AGPL-3.0", "description": "A beautiful, powerful, self-hosted ROM manager and player.", "homepage": "https://romm.app"}}

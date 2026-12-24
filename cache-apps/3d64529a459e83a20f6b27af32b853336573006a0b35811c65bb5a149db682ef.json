@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fadobe%2Fcss-tools", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/adobe/css-tools"}, "openIssuesCount": 9, "starsCount": 88, "forksCount": 24, "license": "MIT", "description": "CSS parser / stringifier for Node.js", "homepage": ""}}

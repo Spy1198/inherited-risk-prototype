@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fauthlib%2Fjoserfc", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/authlib/joserfc"}, "openIssuesCount": 9, "starsCount": 188, "forksCount": 39, "license": "BSD-3-Clause", "description": "Implementations of JOSE RFCs in Python", "homepage": "https://jose.authlib.org"}}

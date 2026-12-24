@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fvovanec%2Fsupervisor_checks", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/vovanec/supervisor_checks"}, "openIssuesCount": 2, "starsCount": 89, "forksCount": 19, "license": "MIT", "description": "Framework to build health checks for Supervisor-based services.", "homepage": ""}}

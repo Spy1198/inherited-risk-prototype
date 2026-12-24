@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fposthog%2Fpixelhog", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/posthog/pixelhog"}, "openIssuesCount": 0, "starsCount": 4, "forksCount": 0, "license": "MIT", "description": "Fast visual regression primitives for Python, implemented in Rust.", "homepage": ""}}

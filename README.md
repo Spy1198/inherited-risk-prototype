@@ -1,23 +1,96 @@
 # inherited-risk-prototype
 
-A small, tested pipeline that asks one question about one project:
-**does a repository with a decent OpenSSF Scorecard score inherit risk from
-weaker or vulnerable dependencies?**
+**Do well-run open source projects depend on weaker ones?** This repo measures
+that for 30 applications people actually run, such as Nextcloud, Open WebUI and
+Node-RED. It joins [OpenSSF Scorecard](https://scorecard.dev) scores,
+[deps.dev](https://deps.dev) and [OSV](https://osv.dev) vulnerabilities, using
+the exact versions in each app's lockfile.
 
-It takes a Python project's dependencies, resolves the full tree with
-[deps.dev](https://deps.dev), finds each package's source repository, and joins
-in its [Scorecard](https://scorecard.dev) result and its [OSV](https://osv.dev)
-vulnerabilities. The output is one CSV row per package, plus a list of every
-gap in the data.
+I built it as groundwork for the OpenSSF BEAR mentorship "Measuring Inherited
+Supply Chain Risk Across Open Source Ecosystems", with Claude Code's help on the
+code and this write-up.
 
-I built it as groundwork for the OpenSSF BEAR mentorship
-"Measuring Inherited Supply Chain Risk Across Open Source Ecosystems", on my own
-project, [Scouter](https://github.com/Spy1198/Scouter), so I could check every
-row by hand. One project is not a study; see "What this is not".
+## Results for 30 apps (24 Dec 2026)
 
-## Run it
+15 Python and 15 npm apps, with 1,432 direct dependencies between them.
+A package that several apps use is counted once for each app.
+
+![Each app's own Scorecard score next to the median score of its direct dependencies](out-apps/chart.svg)
+
+**1. Usually yes.** 20 of the 30 apps score higher than their median direct
+dependency. 617 of 1,147 (54%) scored dependencies are below the app that uses
+them.
+
+**2. A good score of its own is only partly reassuring.** Below 5 is this repo's
+line for "weak". Apps scoring 6 or more have fewer weak dependencies, but still
+157 of 412 (38%). For the other apps it is 349 of 735 (47%).
+
+**3. npm dependencies score lower here than Python ones.** 283 of 537 (53%) are
+below 5, against 223 of 610 (37%) for Python. Counting each package version only
+once gives nearly the same result: 54% and 40%.
+
+**4. Most packages with known vulnerabilities are indirect.** 357 runtime
+packages have an OSV advisory (285 if each version is counted once), and 279 (78%)
+of the 357 come in through another package. 5 apps have none.
+An advisory means that version is affected, not that the app can be attacked.
+
+**5. A fifth of the picture is missing.** 285 (20%) of the direct dependencies
+have no Scorecard result. They are reported as unknown, never as safe.
+
+Overall, 506 of 1,147 (44%) scored dependencies are below 5. Every app is in
+[`out-apps/table.md`](out-apps/table.md), and every package, with its gaps, is in
+[`out-apps/packages.csv`](out-apps/packages.csv).
+
+### Comparing scores fairly
+
+A Scorecard run on your own computer covers 18 checks, but the public results
+usually contain 14. Comparing the two totals directly would be wrong. So the app
+and its dependencies are both recalculated from the same 14 checks
+(`inherited_risk/fair.py`). As a check, the same formula reproduces all 742
+published scores it was tried on.
+
+### Limits
+
+- **The apps were picked by hand**, so this describes these 30 apps, not Python,
+  npm or open source as a whole. The first 10 were chosen on 23 December and the
+  other 20 a day later, after I had seen the first results but before looking up
+  the new apps. The rules are in `apps.json`.
+- Only the lockfile in the repository's root folder is read. An app with a Python
+  back end and an npm front end is counted for one of them.
+- Scorecard measures how a repository is run, not how safe its code is. A low score
+  is often a volunteer without time for reviews. It is not a judgement of anyone.
+- Indirect dependencies are checked for vulnerabilities but not scored.
+- Packages installed from git or a URL are skipped and listed as gaps.
+
+### Related work
+
+Applicants for the same mentorship have posted other pilot analyses in
+[ossf/wg-bear](https://github.com/ossf/wg-bear/issues). This one looks at
+applications, uses their exact locked versions, and compares scores on the same
+checks.
+
+### Run it
 
 Python 3.11+, standard library only (pytest and ruff for development).
+
+```bash
+python -m inherited_risk.apps    # downloads the 30 lockfiles; other answers come from cache-apps/
+python report.py                 # prints the numbers above, writes the table and the chart
+python -m pytest -q tests        # offline
+```
+
+`score_apps.py` measures the apps' own scores. It needs Docker and a GitHub token,
+and its results are already in `app-scorecards/`.
+
+- One request at a time, 1 s apart, with a User-Agent that says what it is.
+- Every 200 and 404 is cached. A 429, a 5xx or a network error is **not**, so a
+  later run retries it.
+
+## The first test: my own project, Scouter (16 Dec 2026)
+
+Before the 30 apps, I ran an earlier version on my own project,
+[Scouter](https://github.com/Spy1198/Scouter), so I could check every row by hand.
+It resolves the dependency tree with deps.dev instead of a lockfile.
 
 ```bash
 python -m inherited_risk.pipeline \
@@ -26,15 +99,9 @@ python -m inherited_risk.pipeline \
     --unpinned lxml@README.md --unpinned openpyxl@README.md \
     --unpinned pillow@imported-not-declared \
     --out out --cache cache
-python -m pytest -q tests        # 13 offline tests
 ```
 
-- One request at a time, 1 s apart, with a User-Agent that says what it is.
-- Every 200 and 404 is cached in `cache/`, so `--offline` replays a run exactly
-  (this repo's `out/` replays with 0 live requests). A 429, a 5xx or a network
-  error is **not** cached, so a later run retries it.
-
-## Results for Scouter (16 Dec 2026)
+`--offline` replays that run from `cache/` with 0 live requests.
 
 Roots: `discord.py[speed]==2.7.1` from `requirements-bot.txt`; `requests`,
 `beautifulsoup4`, `lxml`, `openpyxl` from the README's unpinned `pip install`
@@ -72,7 +139,7 @@ This is the mentorship's "Thresholds" question, live.
   Five score 6.4–6.8 with the same low checks (Branch-Protection,
   CII-Best-Practices, …); two have no Scorecard result.
 
-## Data gaps (all kept in the output, none hidden)
+### Data gaps (all kept in the output, none hidden)
 
 - **6 of 22 packages (27%) have no Scorecard result**, and the pipeline marks
   them `unknown`, never safe (a package with no OSV answer is `unknown` too):
@@ -101,13 +168,10 @@ This is the mentorship's "Thresholds" question, live.
 - **Scouter itself is not in the public Scorecard API** (404). Its 6.3 is from my
   own run, not something this pipeline fetched.
 
-## What this is not
+## What comes next
 
-One small project with 22 dependencies. No claim about ecosystems, and no
-judgement of any maintainer: a low Scorecard check often means a solo
-maintainer without branch-protection reviewers, not an unsafe package.
-The mentorship work would add a fair sample, GUAC for the graph, Syft SBOMs
-instead of deps.dev resolution alone, and more ecosystems.
+The mentorship work would add a fair sample, GUAC for the graph, Syft SBOMs, and
+more ecosystems.
 
 ## Layout
 
@@ -115,9 +179,13 @@ instead of deps.dev resolution alone, and more ecosystems.
 |---|---|
 | `inherited_risk/http.py` | Cached, rate-limited client |
 | `inherited_risk/sources.py` | deps.dev, Scorecard and OSV readers; each returns data plus "gaps" |
+| `inherited_risk/apps.py` | The 30-app study: lockfiles → packages → Scorecard → OSV |
+| `inherited_risk/lockfiles.py` | Reads `uv.lock` and `package-lock.json` |
+| `inherited_risk/fair.py` | Recalculates scores on the 14 shared checks |
+| `score_apps.py`, `report.py` | The apps' own scores; the README's numbers and chart |
 | `inherited_risk/pipeline.py` | Roots → graph → repo → Scorecard → OSV → CSV |
-| `tests/test_pipeline.py` | Offline tests with a fake client |
-| `cache/` | Raw API answers from the 16 Dec run, for `--offline` replay |
+| `tests/` | Offline tests with a fake client |
+| `cache/`, `cache-apps/` | Raw API answers from the two runs |
 | `LANDSCAPE.md` | What exists for the BEAR mentorship (repo, issues, open questions) |
 
 Apache-2.0.

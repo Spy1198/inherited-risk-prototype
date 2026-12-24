@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fraspberrypifoundation%2Fblockly", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/raspberrypifoundation/blockly"}, "openIssuesCount": 321, "starsCount": 13644, "forksCount": 3895, "license": "Apache-2.0", "description": "The web-based visual programming editor.", "homepage": "https://blockly.com"}}

@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Frwap%2Fjquery-ui-touch-punch", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/rwap/jquery-ui-touch-punch"}, "openIssuesCount": 8, "starsCount": 109, "forksCount": 30, "license": "", "description": "A duck punch for adding touch events to jQuery UI", "homepage": "http://touchpunch.furf.com/"}}

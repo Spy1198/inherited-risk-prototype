@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fwbond%2Fpybars3", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/wbond/pybars3"}, "openIssuesCount": 26, "starsCount": 190, "forksCount": 48, "license": "LGPL-3.0", "description": "Handlebars.js template support for Python 3 and 2", "homepage": ""}}

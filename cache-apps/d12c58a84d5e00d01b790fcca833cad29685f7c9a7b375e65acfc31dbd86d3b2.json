@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fintake%2Fpython-snappy", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/intake/python-snappy"}, "openIssuesCount": 32, "starsCount": 492, "forksCount": 104, "license": "non-standard", "description": "Python bindings for the snappy google library", "homepage": ""}}

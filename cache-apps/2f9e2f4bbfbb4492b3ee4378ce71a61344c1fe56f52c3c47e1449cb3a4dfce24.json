@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Falexgorbatchev%2Fcrc", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/alexgorbatchev/crc"}, "openIssuesCount": 7, "starsCount": 366, "forksCount": 71, "license": "MIT", "description": "Blazingly fast CRC implementations for node.js and browser", "homepage": ""}}

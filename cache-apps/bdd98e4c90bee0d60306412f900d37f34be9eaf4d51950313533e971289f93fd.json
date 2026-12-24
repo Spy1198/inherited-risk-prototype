@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fpython-poetry%2Ftomlkit", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/python-poetry/tomlkit"}, "openIssuesCount": 69, "starsCount": 876, "forksCount": 257, "license": "MIT", "description": "Style-preserving TOML library for Python", "homepage": ""}}
