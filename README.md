@@ -41,6 +41,37 @@ Overall, 506 of 1,147 (44%) scored dependencies are below 5. Every app is in
 [`out-apps/table.md`](out-apps/table.md), and every package, with its gaps, is in
 [`out-apps/packages.csv`](out-apps/packages.csv).
 
+### BEAR's other two questions (30 Dec 2026)
+
+The findings above are about risk a project inherits. The same data also covers
+the other two questions the mentorship asks.
+
+**Which security gaps are common?** This table counts each direct dependency's
+repository once and shows how many score 0. It lists the checks that gave a result
+for at least 90% of them. All 14 are in [`out-apps/checks.md`](out-apps/checks.md).
+
+| Check | Python | npm |
+|---|---|---|
+| CII-Best-Practices | 94% of 351 | 96% of 392 |
+| Fuzzing | 74% of 351 | 96% of 391 |
+| SAST | 75% of 334 | 78% of 372 |
+| Security-Policy | 56% of 351 | 57% of 392 |
+| Maintained | 29% of 351 | 51% of 392 |
+| Code-Review | 21% of 350 | 29% of 390 |
+| License | 1% of 351 | 5% of 392 |
+| Binary-Artifacts | 1% of 351 | 1% of 392 |
+
+The biggest differences are upkeep and fuzzing, which is part of why npm scores
+lower in finding 3. A 0 on `Maintained` can also mean a small package that is
+simply finished.
+
+**Do many apps share the same weak spots?** Yes, but mostly indirectly. Only
+2 weak repositories are a direct dependency of five or more apps. Counting
+everything the apps install, 37 weak repositories reach five or more apps. One
+small npm package is a direct dependency of 2 apps, but 12 of the 15 npm apps
+install it. The 37 is a minimum, because an indirect package only has a score here
+if some app also uses it directly.
+
 ### Comparing scores fairly
 
 A Scorecard run on your own computer covers 18 checks, but the public results
@@ -65,9 +96,12 @@ published scores it was tried on.
 ### Related work
 
 Applicants for the same mentorship have posted other pilot analyses in
-[ossf/wg-bear](https://github.com/ossf/wg-bear/issues). This one looks at
-applications, uses their exact locked versions, and compares scores on the same
-checks.
+[ossf/wg-bear](https://github.com/ossf/wg-bear/issues), mostly starting from popular
+packages. This one starts from applications, uses their exact locked versions, and
+compares scores on the same checks. Two of them answer the last two questions for
+packages: [#106](https://github.com/ossf/wg-bear/issues/106) on the checks that fail
+most, and [#73](https://github.com/ossf/wg-bear/issues/73) on how stopping at direct
+dependencies hides shared weak spots. The results here point the same way.
 
 ### Run it
 
@@ -185,6 +219,7 @@ more ecosystems.
 | `score_apps.py`, `report.py` | The apps' own scores; the README's numbers and chart |
 | `inherited_risk/pipeline.py` | Roots → graph → repo → Scorecard → OSV → CSV |
 | `tests/` | Offline tests with a fake client |
+| `out-apps/` | The 30-app results: every package, the tables and the chart |
 | `cache/`, `cache-apps/` | Raw API answers from the two runs |
 | `LANDSCAPE.md` | What exists for the BEAR mentorship (repo, issues, open questions) |
 

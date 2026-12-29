@@ -49,7 +49,7 @@ query layer) + OSV (known vulnerabilities).
 About 25 applicant issues and PRs with pilot analyses (for example #40, #60,
 #61, #71, #76, #86, #94–#96, #99, #101, #104–#108; #30 was closed). I saw no
 maintainer review on #40. Adding one more pilot PR there would add noise, so
-this prototype stays in my own repository.
+the code stays in my own repository and the results go in one issue.
 
 ## How this prototype relates
 

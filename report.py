@@ -3,16 +3,22 @@
 
     python report.py
 
-Reads out-apps/summary.json and out-apps/packages.csv, prints the findings,
-and writes out-apps/table.md and out-apps/chart.svg. No network.
+Reads out-apps/summary.json, out-apps/packages.csv and the saved Scorecard
+results in cache-apps/, prints the findings, and writes out-apps/table.md,
+out-apps/checks.md and out-apps/chart.svg. No network.
 """
 
 import csv
 import json
+from collections import defaultdict
 from html import escape
 from pathlib import Path
 
+from inherited_risk import fair, sources
+from inherited_risk.http import Client
+
 OUT = Path("out-apps")
+CACHE = Path("cache-apps")
 NAMES = {"pypi": "Python", "npm": "npm"}
 
 
@@ -58,7 +64,68 @@ def findings(apps: list[dict], packages: list[dict]) -> dict[str, str]:
         once = {(p["package"], p["version"]): float(p["scorecard_score"]) for p in packages
                 if p["system"] == system and p["relation"] == "direct" and p["scorecard_score"]}
         out[f"below 5, {name}, each version once"] = percent(sum(s < 5 for s in once.values()), len(once))
+    direct, shipped = shared_weak(packages)
+    many = {name: sum(len(used_by) >= 5 for used_by in table.values())
+            for name, table in (("direct", direct), ("shipped", shipped))}
+    out["weak and shared, direct only"] = f"{many['direct']} weak repositories are a direct dependency"
+    out["weak and shared, whole lockfile"] = f"{many['shipped']} weak repositories reach five or more apps"
+    top = max((r for r in shipped if r.startswith("npm:")), key=lambda r: (len(shipped[r]), r))
+    out["most shared weak npm repository"] = (
+        f"a direct dependency of {len(direct[top])} apps, but {len(shipped[top])} of the "
+        f"{sum(a['system'] == 'npm' for a in apps)} npm apps install it")
     return out
+
+
+def shared_weak(packages: list[dict]) -> tuple[dict[str, set[str]], dict[str, set[str]]]:
+    """The apps each repository scoring below 5 reaches: as a direct dependency, and anywhere in the lockfile.
+
+    Only packages that some app uses directly have a score. An indirect package is matched to one of
+    them by exact version, or by name if that name always comes from one repository. So the second
+    result is a minimum.
+    """
+    by_version, by_name, score = {}, defaultdict(set), {}
+    for p in packages:
+        if p["scorecard_score"]:
+            repo = f"{p['system']}:{p['source_repo'].lower()}"
+            by_version[(p["system"], p["package"], p["version"])] = repo
+            by_name[(p["system"], p["package"])].add(repo)
+            score[repo] = float(p["scorecard_score"])
+    direct, shipped = defaultdict(set), defaultdict(set)
+    for p in packages:
+        names = by_name.get((p["system"], p["package"]), set())
+        repo = by_version.get((p["system"], p["package"], p["version"]))
+        if repo is None and len(names) == 1:
+            repo = next(iter(names))
+        if repo is None or score[repo] >= 5:
+            continue
+        shipped[repo].add(p["app"])
+        if p["relation"] == "direct":
+            direct[repo].add(p["app"])
+    return direct, shipped
+
+
+def check_results(packages: list[dict], client: Client) -> dict[str, list[dict[str, int]]]:
+    """The check scores of each direct dependency's repository, counted once per ecosystem."""
+    repos = {(p["system"], p["source_repo"].lower()): p["source_repo"] for p in packages
+             if p["relation"] == "direct" and p["scorecard_score"]}
+    out = {system: [] for system in NAMES}
+    for (system, _), repo in sorted(repos.items()):
+        out[system].append(sources.scorecard(client, repo).checks)
+    return out
+
+
+def checks_table(results: dict[str, list[dict[str, int]]], min_known: float = 0) -> str:
+    """Share of repositories scoring 0 on each shared check, out of those where the check gave a result."""
+    rows = []
+    for check in fair.COMMON:
+        known = {s: [r[check] for r in repos if r.get(check, -1) >= 0] for s, repos in results.items()}
+        if any(not known[s] or len(known[s]) < min_known * len(results[s]) for s in results):
+            continue
+        zero = {s: scores.count(0) / len(scores) for s, scores in known.items()}
+        cells = " | ".join(f"{100 * zero[s]:.0f}% of {len(known[s])}" for s in results)
+        rows.append((-sum(zero.values()), check, f"| {check} | {cells} |"))
+    head = "| Check | " + " | ".join(NAMES[s] for s in results) + " |"
+    return "\n".join([head, "|---" * (len(results) + 1) + "|", *(r[2] for r in sorted(rows))]) + "\n"
 
 
 def by_own_score(apps: list[dict]) -> list[dict]:
@@ -125,6 +192,7 @@ def main() -> None:
     for name, value in findings(apps, packages).items():
         print(f"{name}: {value}")
     (OUT / "table.md").write_text(markdown_table(apps))
+    (OUT / "checks.md").write_text(checks_table(check_results(packages, Client(CACHE, offline=True))))
     (OUT / "chart.svg").write_text(chart(apps))
 
 
