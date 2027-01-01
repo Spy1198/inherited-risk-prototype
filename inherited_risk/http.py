@@ -46,6 +46,11 @@ class Client:
     def get(self, url: str) -> Response:
         return self._request("GET", url, None)
 
+    def final_url(self, url: str) -> str | None:
+        """Where the URL ends up after redirects, or None if it can't be opened."""
+        r = self._request("HEAD", url, None)
+        return r.body if r.status == 200 else None
+
     def post(self, url: str, payload: object) -> Response:
         return self._request("POST", url, payload)
 
@@ -67,7 +72,9 @@ class Client:
             req.add_header("Content-Type", "application/json")
         try:
             with urllib.request.urlopen(req, timeout=self.timeout) as resp:
-                status, text = resp.status, resp.read().decode()
+                status = resp.status
+                # A HEAD answer has no body, so keep the address it ended at.
+                text = json.dumps(resp.geturl()) if method == "HEAD" else resp.read().decode()
         except urllib.error.HTTPError as e:
             status, text = e.code, e.read().decode(errors="replace")
         except (urllib.error.URLError, TimeoutError, OSError):

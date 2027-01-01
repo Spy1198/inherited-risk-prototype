@@ -28,7 +28,7 @@ CONTROLS = {"pypi": ("requests", "2.25.0"), "npm": ("lodash", "4.17.15")}
 
 PACKAGE_COLUMNS = [
     "app", "system", "package", "version", "relation", "declared", "exact_pin", "source_repo",
-    "scorecard_score", "scorecard_date", "scorecard_source", "low_checks", "advisories", "gaps",
+    "scorecard_repo", "scorecard_score", "scorecard_date", "scorecard_source", "low_checks", "advisories", "gaps",
 ]
 
 
@@ -109,10 +109,16 @@ def study(client: Client, apps: list[App], all_scorecards: bool = False, log=lam
         pkg = packages[key]
         info = sources.version_info(client, pkg.name, pkg.version, pkg.system)
         pkg.looked_up, pkg.repo = True, info.repo
-        pkg.sc = sources.scorecard(client, info.repo)
+        pkg.sc = sources.package_scorecard(client, pkg.name, pkg.system, info.repo)
         pkg.gaps = info.gaps + pkg.sc.gaps
         if i % 25 == 0 or i == len(wanted):
             log(f"Scorecard: {i}/{len(wanted)} packages")
+    # Packages from one repository can have different histories, so one of them may know an old name the others don't.
+    moved = {p.repo.lower(): p.sc for p in packages.values() if p.repo and p.score is not None}
+    for pkg in packages.values():
+        if pkg.repo and pkg.score is None and pkg.repo.lower() in moved:
+            pkg.sc = moved[pkg.repo.lower()]
+            pkg.gaps = list(pkg.sc.gaps)
     return {"packages": packages, "run_gaps": run_gaps}
 
 
@@ -197,6 +203,7 @@ def write_packages(apps: list[App], packages: dict, path: Path) -> None:
                 w.writerow([
                     app.repo, app.lock.system, name, version, "direct" if d else "transitive",
                     d.spec if d else "", "" if d is None else ("yes" if d.exact else "no"), p.repo or "",
+                    (sc.repo or "") if sc else "",
                     "" if p.score is None else f"{p.score:g}", (sc.date or "") if sc else "", sc.source if sc else "",
                     ";".join(sc.low_checks) if sc else "", ";".join(p.osv or []), " | ".join(gaps),
                 ])

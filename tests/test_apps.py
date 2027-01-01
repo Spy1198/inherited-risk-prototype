@@ -129,13 +129,16 @@ def test_github_url_forms(url):
 class FakeClient:
     """OSV answers come from a dict of name -> ids; everything else from a dict of URLs."""
 
-    def __init__(self, get, vulns):
-        self._get, self._vulns, self.failures = get, vulns, 0
+    def __init__(self, get, vulns, moves=None):
+        self._get, self._vulns, self._moves, self.failures = get, vulns, moves or {}, 0
         self.ecosystems = set()
 
     def get(self, url):
         status, body = self._get.get(url, (404, None))
         return Response(status, body)
+
+    def final_url(self, url):
+        return self._moves.get(url, url)
 
     def post(self, url, payload):
         self.ecosystems |= {q["package"]["ecosystem"] for q in payload["queries"]}
@@ -257,3 +260,81 @@ def test_app_is_compared_on_the_common_checks(tmp_path):
     assert (got["scored"], got["below_own"], got["two_or_more_below_own"], got["weak"]) == (2, 1, 1, 1)
     assert got["median"] == 6.0
     assert apps.compare_app(app, packages, None, 5.0) is None
+
+
+def _moved_client(moves):
+    """uvicorn's real case: its current repository has no Scorecard, its old one does."""
+    packages = f"{DD}/systems/pypi/packages/uvicorn"
+    return FakeClient({
+        packages: (200, {"versions": [
+            {"versionKey": {"version": "0.9"}, "publishedAt": "2020-01-01T00:00:00Z"},
+            {"versionKey": {"version": "0.54"}, "publishedAt": "2026-09-25T00:00:00Z"},
+        ]}),
+        f"{packages}/versions/0.54": _version("Kludex/uvicorn"),
+        f"{packages}/versions/0.9": _version("encode/uvicorn"),
+        f"{SC}/github.com/encode/uvicorn": (200, {"score": 7.3, "date": "2026-12-28", "checks": []}),
+    }, {}, moves)
+
+
+def test_score_is_found_under_the_name_before_a_move():
+    client = _moved_client({"https://github.com/encode/uvicorn": "https://github.com/Kludex/uvicorn"})
+    sc = sources.package_scorecard(client, "uvicorn", "pypi", "github.com/Kludex/uvicorn")
+    assert (sc.score, sc.repo) == (7.3, "github.com/encode/uvicorn")
+    assert sc.gaps[-1] == "scored under its old name, github.com/encode/uvicorn"
+
+
+def test_an_old_name_that_no_longer_redirects_is_not_used():
+    sc = sources.package_scorecard(_moved_client({}), "uvicorn", "pypi", "github.com/Kludex/uvicorn")
+    assert sc.score is None
+    assert "doesn't redirect" in sc.gaps[-1]
+
+
+def test_old_names_are_only_looked_up_without_a_score():
+    client = FakeClient({f"{SC}/github.com/o/r": (200, {"score": 5.0, "date": "2026-12-01", "checks": []})}, {})
+    client.final_url = None  # calling it would fail
+    assert sources.package_scorecard(client, "p", "pypi", "github.com/o/r").repo == "github.com/o/r"
+
+
+def test_earlier_repos_samples_the_whole_history():
+    url = f"{DD}/systems/npm/packages/p"
+    answers = {url: (200, {"versions": [
+        {"versionKey": {"version": str(i)}, "publishedAt": f"2026-01-{i:02}T00:00:00Z"} for i in range(1, 31)]})}
+    answers |= {f"{url}/versions/{i}": _version(f"o/r{i}") for i in range(1, 31)}
+    found = list(sources.earlier_repos(FakeClient(answers, {}), "p", "npm", "github.com/o/r30", releases=4))
+    assert found == ["github.com/o/r21", "github.com/o/r11", "github.com/o/r1"]
+
+
+def test_final_url_follows_redirects_and_is_cached(tmp_path, monkeypatch):
+    class Answer:
+        status = 200
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+        def geturl(self):
+            return "https://github.com/new/r"
+
+    monkeypatch.setattr(http.urllib.request, "urlopen", lambda *a, **k: Answer())
+    assert http.Client(tmp_path, delay=0).final_url("https://github.com/old/r") == "https://github.com/new/r"
+    offline = http.Client(tmp_path, offline=True)
+    assert offline.final_url("https://github.com/old/r") == "https://github.com/new/r"
+    assert offline.final_url("https://github.com/other/r") is None
+
+
+def test_an_old_name_is_shared_by_packages_from_the_same_repository():
+    both, old = _version("new/r"), f"{DD}/systems/npm/packages/a"
+    client = FakeClient({
+        f"{DD}/systems/npm/packages/a/versions/1.2.0": both,
+        f"{DD}/systems/npm/packages/%40s%2Fp/versions/3.0.0": both,
+        old: (200, {"versions": [{"versionKey": {"version": "0.1"}, "publishedAt": "2020-01-01T00:00:00Z"}]}),
+        f"{old}/versions/0.1": _version("old/r"),
+        f"{SC}/github.com/old/r": (200, {"score": 3.8, "date": "2026-11-09", "checks": []}),
+    }, {"lodash": ["GHSA-control"]}, {"https://github.com/old/r": "https://github.com/new/r"})
+    lock = lockfiles.parse("package-lock.json", NPM_LOCK)
+    own = sources.Scorecard(6.0, "2026-12-01", "scorecard-api", [], [])
+    found = apps.study(client, [apps.App("me/one", "x", lock, own)])["packages"]
+    assert found[("npm", "a", "1.2.0")].sc.repo == "github.com/old/r"
+    assert found[("npm", "@s/p", "3.0.0")].score == 3.8

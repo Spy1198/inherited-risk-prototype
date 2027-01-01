@@ -88,6 +88,24 @@ def test_source_repo_link_keeps_case_and_beats_related_project():
     assert (info.repo, info.repo_from, info.advisories) == ("github.com/Owner/Repo", "link", ["GHSA-x"])
 
 
+def test_sponsors_page_is_not_a_source_repo():
+    # deps.dev's answer for uvicorn 0.54.0, shortened
+    body = {
+        "links": [{"label": "SOURCE_REPO", "url": "https://github.com/sponsors/Kludex"}],
+        "attestations": [{"verified": True, "sourceRepository": "https://github.com/Kludex/uvicorn"}],
+        "relatedProjects": [
+            {"relationType": "SOURCE_REPO", "projectKey": {"id": "github.com/sponsors/kludex"}},
+            {"relationType": "SOURCE_REPO", "projectKey": {"id": "github.com/kludex/uvicorn"}},
+        ],
+    }
+    url = f"{DD}/systems/pypi/packages/uvicorn/versions/0.54.0"
+    info = sources.version_info(FakeClient({url: (200, body)}), "uvicorn", "0.54.0")
+    assert (info.repo, info.repo_from) == ("github.com/Kludex/uvicorn", "attestation")
+    del body["attestations"]
+    info = sources.version_info(FakeClient({url: (200, body)}), "uvicorn", "0.54.0")
+    assert (info.repo, info.repo_from) == ("github.com/kludex/uvicorn", "related")
+
+
 def test_missing_scorecard_is_unknown_not_safe():
     row = pipeline.Row("p", "1", sc=sources.Scorecard(None, None, "none", [], []), osv_checked=True)
     assert pipeline.is_weak(row, 5.0) == "unknown: no Scorecard"

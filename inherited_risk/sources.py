@@ -91,9 +91,17 @@ def depths(graph: Graph) -> dict[int, int]:
 @dataclass
 class VersionInfo:
     repo: str | None  # "github.com/Owner/Repo", original case when known
-    repo_from: str  # "link", "related" or "none"
+    repo_from: str  # "link", "attestation", "related" or "none"
     advisories: list[str]
     gaps: list[str]
+
+
+def github_repo(url: str | None) -> str | None:
+    """"github.com/Owner/Repo" for a repository link, or None. Sponsors pages look like one but aren't."""
+    m = GITHUB_URL.match(url or "")
+    if not m or m.group(1).lower() == "sponsors":
+        return None
+    return f"github.com/{m.group(1)}/{m.group(2)}"
 
 
 def version_info(client: Client, name: str, version: str, system: str = "pypi") -> VersionInfo:
@@ -105,12 +113,19 @@ def version_info(client: Client, name: str, version: str, system: str = "pypi") 
     # Scorecard API needs. relatedProjects ids are lower-cased.
     for link in r.body.get("links") or []:
         if link.get("label") == "SOURCE_REPO":
-            m = GITHUB_URL.match(link.get("url", ""))
-            if m:
-                return VersionInfo(f"github.com/{m.group(1)}/{m.group(2)}", "link", advisories, [])
+            repo = github_repo(link.get("url"))
+            if repo:
+                return VersionInfo(repo, "link", advisories, [])
+    # A verified attestation names the repository that published the file, in the right case.
+    for att in r.body.get("attestations") or []:
+        repo = github_repo(att.get("sourceRepository")) if att.get("verified") else None
+        if repo:
+            return VersionInfo(repo, "attestation", advisories, [])
     for rel in r.body.get("relatedProjects") or []:
         if rel.get("relationType") == "SOURCE_REPO":
             pid = rel["projectKey"]["id"]
+            if pid.startswith("github.com/sponsors/"):
+                continue
             if pid.startswith("github.com/"):
                 return VersionInfo(pid, "related", advisories, [])
             return VersionInfo(None, "none", advisories, [f"source repo is not on GitHub ({pid})"])
@@ -128,6 +143,7 @@ class Scorecard:
     low_checks: list[str]
     gaps: list[str]
     checks: dict[str, int] = field(default_factory=dict)  # every check's score; -1 means no result
+    repo: str | None = None  # the name the score was found under
 
 
 def _low_checks(checks: list[dict], low: int) -> list[str]:
@@ -151,7 +167,7 @@ def scorecard(client: Client, repo: str | None, low: int = 3) -> Scorecard:
         if r.status == 200 and r.body and r.body.get("score") is not None:
             raw = r.body.get("checks", [])
             return Scorecard(
-                float(r.body["score"]), r.body.get("date"), source, _low_checks(raw, low), gaps, _all_checks(raw)
+                float(r.body["score"]), r.body.get("date"), source, _low_checks(raw, low), gaps, _all_checks(raw), rid
             )
         gaps.append(f"Scorecard API: HTTP {r.status} for {rid}")
     # Fall back to deps.dev's copy, which can be months older.
@@ -161,10 +177,50 @@ def scorecard(client: Client, repo: str | None, low: int = 3) -> Scorecard:
         date = (sc.get("date") or "")[:10] or None
         raw = sc.get("checks", [])
         return Scorecard(
-            float(sc["overallScore"]), date, "deps.dev", _low_checks(raw, low), gaps, _all_checks(raw)
+            float(sc["overallScore"]), date, "deps.dev", _low_checks(raw, low), gaps, _all_checks(raw), repo.lower()
         )
     gaps.append("no Scorecard result in deps.dev either")
     return Scorecard(None, None, "none", [], gaps)
+
+
+def earlier_repos(client: Client, name: str, system: str, repo: str, releases: int = 6):
+    """Other GitHub repositories that earlier releases of a package name as their source, newest first.
+
+    Looks at a few releases spread over the package's history, because each one is a request.
+    """
+    r = client.get(f"{DEPSDEV}/systems/{system}/packages/{_q(name)}")
+    dated = [v for v in (r.body or {}).get("versions", []) if v.get("publishedAt")] if r.status == 200 else []
+    dated.sort(key=lambda v: v["publishedAt"], reverse=True)
+    last = len(dated) - 1
+    picks = range(len(dated)) if len(dated) <= releases else [i * last // (releases - 1) for i in range(releases)]
+    seen = {repo.lower()}
+    for i in picks:
+        old = version_info(client, name, dated[i]["versionKey"]["version"], system).repo
+        if old and old.lower() not in seen:
+            seen.add(old.lower())
+            yield old
+
+
+def package_scorecard(client: Client, name: str, system: str, repo: str | None) -> Scorecard:
+    """The repository's Scorecard, or the one saved under a name it had before it moved.
+
+    The API keeps the score under the old name. An old name only counts if GitHub still redirects it
+    to the current repository, because someone else can take a name that was given up.
+    """
+    sc = scorecard(client, repo)
+    if sc.score is not None or not repo:
+        return sc
+    current = (client.final_url(f"https://{repo}") or f"https://{repo}").lower()
+    for old in earlier_repos(client, name, system, repo):
+        moved = scorecard(client, old)
+        if moved.score is None:
+            continue
+        if (client.final_url(f"https://{old}") or "").lower() != current:
+            sc.gaps.append(f"{old} has a Scorecard, but doesn't redirect to this repository")
+            continue
+        moved.gaps = [*sc.gaps, f"scored under its old name, {moved.repo}"]
+        return moved
+    return sc
 
 
 def osv_batch(

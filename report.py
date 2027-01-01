@@ -106,7 +106,8 @@ def shared_weak(packages: list[dict]) -> tuple[dict[str, set[str]], dict[str, se
 
 def check_results(packages: list[dict], client: Client) -> dict[str, list[dict[str, int]]]:
     """The check scores of each direct dependency's repository, counted once per ecosystem."""
-    repos = {(p["system"], p["source_repo"].lower()): p["source_repo"] for p in packages
+    # scorecard_repo is the old name if the score was found under one.
+    repos = {(p["system"], p["source_repo"].lower()): p.get("scorecard_repo") or p["source_repo"] for p in packages
              if p["relation"] == "direct" and p["scorecard_score"]}
     out = {system: [] for system in NAMES}
     for (system, _), repo in sorted(repos.items()):
