@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fgrafana%2Fpyroscope-rs", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/grafana/pyroscope-rs"}, "openIssuesCount": 44, "starsCount": 225, "forksCount": 59, "license": "Apache-2.0", "description": "Pyroscope Profiler for Rust. Profile your Rust applications.", "homepage": ""}}

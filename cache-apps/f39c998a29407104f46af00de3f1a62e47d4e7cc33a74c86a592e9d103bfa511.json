@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fjuliencrn%2Fusehooks.ts", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/juliencrn/usehooks.ts"}, "openIssuesCount": 144, "starsCount": 7851, "forksCount": 463, "license": "MIT", "description": "React hook library, ready to use, written in Typescript.", "homepage": "https://usehooks-ts.com"}}

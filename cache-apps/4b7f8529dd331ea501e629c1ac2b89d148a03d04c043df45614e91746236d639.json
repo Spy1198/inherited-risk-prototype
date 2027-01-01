@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fmehcode%2Fpython-xmlsec", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/mehcode/python-xmlsec"}, "openIssuesCount": 34, "starsCount": 105, "forksCount": 106, "license": "MIT", "description": "Python bindings for the XML Security Library.", "homepage": ""}}

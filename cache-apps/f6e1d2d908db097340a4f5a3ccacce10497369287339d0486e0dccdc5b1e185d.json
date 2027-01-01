@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fconcordusapps%2Fpython-xmlsec", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/concordusapps/python-xmlsec"}, "openIssuesCount": 3, "starsCount": 4, "forksCount": 5, "license": "MIT", "description": "Python bindings for the XML Security Library.", "homepage": ""}}

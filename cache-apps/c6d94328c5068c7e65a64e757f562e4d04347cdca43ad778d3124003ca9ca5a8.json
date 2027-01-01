@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/pypi/packages/meteorjson", "method": "GET", "status": 200, "body": {"packageKey": {"system": "PYPI", "name": "meteorjson"}, "versions": [{"versionKey": {"system": "PYPI", "name": "meteorjson", "version": "3.13.0"}, "publishedAt": "2026-12-09T17:06:08Z", "isDefault": true, "isDeprecated": false, "deprecatedReason": ""}]}}

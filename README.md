@@ -10,38 +10,59 @@ I built it as groundwork for the OpenSSF BEAR mentorship "Measuring Inherited
 Supply Chain Risk Across Open Source Ecosystems", with Claude Code's help on the
 code and this write-up.
 
-## Results for 30 apps (24 Dec 2026)
+## Results for 30 apps (24 Dec 2026, corrected 2 Jan 2027)
 
 15 Python and 15 npm apps, with 1,432 direct dependencies between them.
 A package that several apps use is counted once for each app.
 
 ![Each app's own Scorecard score next to the median score of its direct dependencies](out-apps/chart.svg)
 
-**1. Usually yes.** 20 of the 30 apps score higher than their median direct
-dependency. 617 of 1,147 (54%) scored dependencies are below the app that uses
+**1. Usually yes.** 19 of the 30 apps score higher than their median direct
+dependency. 669 of 1,241 (54%) scored dependencies are below the app that uses
 them.
 
 **2. A good score of its own is only partly reassuring.** Below 5 is this repo's
 line for "weak". Apps scoring 6 or more have fewer weak dependencies, but still
-157 of 412 (38%). For the other apps it is 349 of 735 (47%).
+161 of 451 (36%). For the other apps it is 383 of 790 (48%).
 
-**3. npm dependencies score lower here than Python ones.** 283 of 537 (53%) are
-below 5, against 223 of 610 (37%) for Python. Counting each package version only
-once gives nearly the same result: 54% and 40%.
+**3. npm dependencies score lower here than Python ones.** 311 of 587 (53%) are
+below 5, against 233 of 654 (36%) for Python. Counting each package version only
+once gives nearly the same result: 54% and 38%.
 
 **4. Most packages with known vulnerabilities are indirect.** 357 runtime
 packages have an OSV advisory (285 if each version is counted once), and 279 (78%)
 of the 357 come in through another package. 5 apps have none.
 An advisory means that version is affected, not that the app can be attacked.
 
-**5. A fifth of the picture is missing.** 285 (20%) of the direct dependencies
+**5. Part of the picture is missing.** 191 (13%) of the direct dependencies
 have no Scorecard result. They are reported as unknown, never as safe.
 
-Overall, 506 of 1,147 (44%) scored dependencies are below 5. Every app is in
+Overall, 544 of 1,241 (44%) scored dependencies are below 5. Every app is in
 [`out-apps/table.md`](out-apps/table.md), and every package, with its gaps, is in
 [`out-apps/packages.csv`](out-apps/packages.csv).
 
-### BEAR's other two questions (30 Dec 2026)
+### What was corrected on 2 January 2027
+
+[YajatGupta07](https://github.com/YajatGupta07) checked the 285 dependencies that
+had no Scorecard result and
+[found scores for 88 of them](https://github.com/ossf/wg-bear/issues/133#issuecomment-8287605273).
+That led to three fixes:
+
+- **Moved repositories.** The API often keeps a score under a repository's old name:
+  `fastapi/fastapi` gives 404, `tiangolo/fastapi` gives 6.9. After a 404, the code now
+  looks for old names in earlier releases. It only uses one that GitHub still redirects
+  to the current repository. `scorecard_repo` in `packages.csv` shows the name used.
+- **Sponsors pages.** deps.dev sometimes gives a `github.com/sponsors/` page as the
+  source repository. Those are now skipped.
+- **Wrong 404s.** In December the API answered 404 for some repositories that do have a
+  score, and this repo saved those answers. All 404s were asked for again, and
+  14 repositories that used an older copy from deps.dev now have their API score.
+
+94 more dependencies have a score now. The main results hold: 44% are below 5, as before.
+One app, wger, is no longer above its median dependency, so finding 1 went from 20
+apps to 19.
+
+### BEAR's other two questions (30 Dec 2026, numbers updated 2 Jan 2027)
 
 The findings above are about risk a project inherits. The same data also covers
 the other two questions the mentorship asks.
@@ -52,14 +73,14 @@ for at least 90% of them. All 14 are in [`out-apps/checks.md`](out-apps/checks.m
 
 | Check | Python | npm |
 |---|---|---|
-| CII-Best-Practices | 94% of 351 | 96% of 392 |
-| Fuzzing | 74% of 351 | 96% of 391 |
-| SAST | 75% of 334 | 78% of 372 |
-| Security-Policy | 56% of 351 | 57% of 392 |
-| Maintained | 29% of 351 | 51% of 392 |
-| Code-Review | 21% of 350 | 29% of 390 |
-| License | 1% of 351 | 5% of 392 |
-| Binary-Artifacts | 1% of 351 | 1% of 392 |
+| CII-Best-Practices | 94% of 380 | 96% of 417 |
+| Fuzzing | 75% of 380 | 96% of 416 |
+| SAST | 74% of 363 | 78% of 397 |
+| Security-Policy | 55% of 380 | 55% of 417 |
+| Maintained | 27% of 380 | 48% of 417 |
+| Code-Review | 22% of 379 | 29% of 411 |
+| License | 1% of 380 | 5% of 417 |
+| Binary-Artifacts | 1% of 380 | 0% of 417 |
 
 The biggest differences are upkeep and fuzzing, which is part of why npm scores
 lower in finding 3. A 0 on `Maintained` can also mean a small package that is
@@ -77,7 +98,7 @@ if some app also uses it directly.
 A Scorecard run on your own computer covers 18 checks, but the public results
 usually contain 14. Comparing the two totals directly would be wrong. So the app
 and its dependencies are both recalculated from the same 14 checks
-(`inherited_risk/fair.py`). As a check, the same formula reproduces all 742
+(`inherited_risk/fair.py`). As a check, the same formula reproduces all 796
 published scores it was tried on.
 
 ### Limits

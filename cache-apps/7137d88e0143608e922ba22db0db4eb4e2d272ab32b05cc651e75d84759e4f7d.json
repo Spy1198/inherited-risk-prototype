@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fauxten%2Fchdb", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/auxten/chdb"}, "openIssuesCount": 61, "starsCount": 2944, "forksCount": 145, "license": "Apache-2.0", "description": "chDB is an in-process OLAP SQL Engine \ud83d\ude80 powered by ClickHouse ", "homepage": "https://clickhouse.com/chdb"}}

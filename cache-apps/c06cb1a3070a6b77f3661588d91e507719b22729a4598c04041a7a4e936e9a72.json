@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/npm/packages/%40jellyfin%2Fux-web", "method": "GET", "status": 200, "body": {"packageKey": {"system": "NPM", "name": "@jellyfin/ux-web"}, "versions": [{"versionKey": {"system": "NPM", "name": "@jellyfin/ux-web", "version": "1.0.0"}, "publishedAt": "2025-04-10T04:27:42Z", "isDefault": true, "isDeprecated": false, "deprecatedReason": ""}]}}

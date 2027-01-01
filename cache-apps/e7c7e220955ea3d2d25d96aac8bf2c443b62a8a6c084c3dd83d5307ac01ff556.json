@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/projects/github.com%2Fjmorganca%2Follama-python", "method": "GET", "status": 200, "body": {"projectKey": {"id": "github.com/jmorganca/ollama-python"}, "openIssuesCount": 299, "starsCount": 10841, "forksCount": 1283, "license": "MIT", "description": "Ollama Python library", "homepage": "https://ollama.com"}}

@@ -1,16 +1,16 @@
 | Check | Python | npm |
 |---|---|---|
-| CII-Best-Practices | 94% of 351 | 96% of 392 |
-| Fuzzing | 74% of 351 | 96% of 391 |
-| Signed-Releases | 71% of 86 | 87% of 31 |
-| SAST | 75% of 334 | 78% of 372 |
-| Branch-Protection | 64% of 220 | 74% of 272 |
-| Token-Permissions | 68% of 312 | 64% of 292 |
-| Security-Policy | 56% of 351 | 57% of 392 |
-| Pinned-Dependencies | 56% of 317 | 43% of 293 |
-| Maintained | 29% of 351 | 51% of 392 |
-| Code-Review | 21% of 350 | 29% of 390 |
-| License | 1% of 351 | 5% of 392 |
-| Dangerous-Workflow | 1% of 313 | 1% of 292 |
-| Binary-Artifacts | 1% of 351 | 1% of 392 |
-| Packaging | 0% of 142 | 0% of 59 |
+| CII-Best-Practices | 94% of 380 | 96% of 417 |
+| Fuzzing | 75% of 380 | 96% of 416 |
+| Signed-Releases | 70% of 97 | 86% of 35 |
+| SAST | 74% of 363 | 78% of 397 |
+| Branch-Protection | 62% of 240 | 73% of 283 |
+| Token-Permissions | 67% of 340 | 65% of 317 |
+| Security-Policy | 55% of 380 | 55% of 417 |
+| Pinned-Dependencies | 55% of 346 | 42% of 319 |
+| Maintained | 27% of 380 | 48% of 417 |
+| Code-Review | 22% of 379 | 29% of 411 |
+| License | 1% of 380 | 5% of 417 |
+| Dangerous-Workflow | 1% of 341 | 1% of 317 |
+| Binary-Artifacts | 1% of 380 | 0% of 417 |
+| Packaging | 0% of 157 | 0% of 69 |
